@@ -1,0 +1,1001 @@
+employee_id,gender,age,department,job_role,job_level,location,work_mode,hire_date,exit_date,attrition,exit_reason,monthly_salary,last_hike_pct,performance_rating,job_satisfaction,overtime,distance_from_office_km,years_since_last_promotion,training_hours_last_year
+E0001,Female,33,Customer Support,Support Associate,L2,Pune,Office,2021-12-17,2026-01-08,Yes,Career growth,40000,9.2,3,3,Yes,27,3,47
+E0002,Male,31,HR,Recruiter,L2,Bengaluru,Hybrid,2018-12-22,,No,,61000,13.2,5,3,No,9,1,29
+E0003,Female,33,Engineering,Software Engineer,L2,Bengaluru,Remote,2023-10-07,2024-08-23,Yes,Better pay elsewhere,88000,7.3,3,2,Yes,12,2,38
+E0004,Male,30,Data & Analytics,Data Analyst,L1,Hyderabad,Office,2025-03-09,,No,,56000,12.2,3,2,Yes,13,1,28
+E0005,Female,25,Engineering,Software Engineer,L1,Bengaluru,Office,2022-08-09,,No,,60500,10,4,4,Yes,14,3,15
+E0006,Male,26,Engineering,Software Engineer,L1,Pune,Hybrid,2023-07-13,,No,,63500,13.8,4,1,No,16,1,26
+E0007,Female,25,Sales,Sales Executive,L1,Pune,Hybrid,2023-03-07,,No,,38000,7.6,3,3,No,16,3,7
+E0008,Male,21,Customer Support,Support Associate,L1,Bengaluru,Office,2026-02-18,,No,,25000,13.8,3,3,No,15,0,15
+E0009,Female,21,Engineering,Software Engineer,L1,Pune,Office,2026-02-25,,No,,59000,9.6,2,1,No,22,0,15
+E0010,Male,26,Finance,Accounts Executive,L2,Bengaluru,Hybrid,2024-03-03,2025-03-16,Yes,Better pay elsewhere,88000,13.7,3,4,Yes,4,2,10
+E0011,Male,28,Customer Support,Senior Support Associate,L1,Gurugram,Office,2024-10-26,,No,,26000,7.4,2,1,No,10,1,27
+E0012,Female,25,Engineering,Software Engineer,L1,Bengaluru,Hybrid,2022-08-31,,No,,73000,8.1,2,3,No,28,0,28
+E0013,Female,32,Finance,Financial Analyst,L2,Gurugram,Hybrid,2023-04-28,,No,,75500,10.3,4,4,No,16,2,15
+E0014,Male,37,Engineering,QA Engineer,L2,Bengaluru,Office,2017-09-05,,No,,97000,9.6,3,3,No,11,4,29
+E0015,Female,28,Data & Analytics,Data Analyst,L1,Pune,Hybrid,2022-06-09,,No,,57500,12.5,4,4,No,23,3,6
+E0016,Male,28,Engineering,QA Engineer,L2,Gurugram,Hybrid,2020-06-04,2024-09-26,Yes,Career growth,110000,12.2,5,3,Yes,7,3,36
+E0017,Female,29,Finance,Accounts Executive,L1,Gurugram,Hybrid,2019-08-12,2024-11-14,Yes,Better pay elsewhere,46000,15.9,5,1,No,1,3,0
+E0018,Female,30,Engineering,DevOps Engineer,L1,Pune,Hybrid,2023-11-27,,No,,66500,6.9,4,4,Yes,18,1,23
+E0019,Male,25,Engineering,Software Engineer,L1,Gurugram,Office,2025-05-17,2026-02-05,Yes,Higher studies,71000,5.9,1,3,No,4,0,32
+E0020,Female,34,Engineering,Software Engineer,L1,Bengaluru,Office,2022-02-19,,No,,60000,8,3,1,No,2,2,22
+E0021,Female,37,Marketing,Content Specialist,L3,Bengaluru,Hybrid,2023-03-04,,No,,102000,14.6,4,4,No,3,1,23
+E0022,Male,27,Marketing,Marketing Executive,L1,Bengaluru,Office,2020-10-29,,No,,45500,9.9,3,4,No,4,2,18
+E0023,Female,34,Engineering,Software Engineer,L1,Hyderabad,Hybrid,2024-01-15,,No,,70000,10.5,3,3,Yes,19,2,0
+E0024,Male,36,Engineering,Engineering Manager,L3,Hyderabad,Hybrid,2020-02-20,2025-06-05,Yes,Career growth,143500,12.6,4,2,No,6,2,22
+E0025,Male,21,Sales,Sales Executive,L1,Bengaluru,Hybrid,2026-01-30,,No,,38000,15,4,3,No,26,0,45
+E0026,Male,34,Marketing,Marketing Manager,L3,Pune,Office,2016-08-01,,No,,90500,11.1,5,2,No,15,0,16
+E0027,Male,32,Engineering,Engineering Manager,L3,Pune,Office,2016-07-17,,No,,119000,6.1,2,2,No,9,3,10
+E0028,Female,36,Engineering,QA Engineer,L2,Hyderabad,Office,2025-02-25,,No,,87000,15.3,3,3,No,6,1,40
+E0029,Male,28,Engineering,DevOps Engineer,L2,Pune,Hybrid,2022-06-25,2025-10-08,Yes,Work-life balance,84500,7,4,3,Yes,32,2,33
+E0030,Male,34,Customer Support,Team Lead,L3,Gurugram,Hybrid,2018-11-26,,No,,64000,6.2,3,4,Yes,12,3,23
+E0031,Female,32,Customer Support,Support Associate,L2,Pune,Office,2026-02-18,,No,,42500,12.2,3,4,No,27,0,29
+E0032,Female,35,Engineering,Software Engineer,L2,Pune,Office,2017-08-25,,No,,106000,15,5,2,No,14,1,20
+E0033,Female,37,Customer Support,Team Lead,L3,Gurugram,Hybrid,2021-02-01,2025-07-21,Yes,Better pay elsewhere,69000,10.7,3,2,Yes,3,2,7
+E0034,Female,37,HR,HR Executive,L2,Pune,Hybrid,2016-08-23,,No,,57500,5.5,2,2,No,24,0,21
+E0035,Prefer not to say,21,Sales,Sales Executive,L1,Bengaluru,Hybrid,2026-02-21,,No,,42500,9.6,4,3,No,15,0,30
+E0036,Female,36,Engineering,Engineering Manager,L3,Pune,Hybrid,2019-02-16,2025-05-04,Yes,Better pay elsewhere,154000,9.5,3,3,Yes,8,1,10
+E0037,Male,27,Customer Support,Support Associate,L2,Bengaluru,Office,2023-01-06,,No,,40000,13.2,5,1,No,12,1,34
+E0038,Male,33,Engineering,DevOps Engineer,L2,Pune,Office,2021-04-24,,No,,106500,5.7,2,3,No,1,0,25
+E0039,Male,34,Customer Support,Senior Support Associate,L2,Bengaluru,Hybrid,2020-03-29,,No,,45000,5.6,3,4,Yes,22,1,47
+E0040,Male,35,Engineering,Software Engineer,L1,Hyderabad,Office,2018-07-23,,No,,53500,5.7,4,3,No,7,3,35
+E0041,Male,32,Customer Support,Senior Support Associate,L2,Gurugram,Office,2017-12-08,,No,,41000,11.1,3,3,Yes,7,3,44
+E0042,Male,29,Sales,Sales Executive,L2,Bengaluru,Hybrid,2025-08-26,,No,,71000,9.5,4,3,No,1,0,0
+E0043,Female,25,Engineering,Software Engineer,L1,Bengaluru,Hybrid,2023-10-08,,No,,59000,6.6,3,4,No,21,1,40
+E0044,Female,26,Engineering,Software Engineer,L1,Hyderabad,Office,2025-08-13,2026-03-01,Yes,Manager issues,70500,11,4,3,Yes,2,0,19
+E0045,Male,30,Sales,Sales Executive,L1,Hyderabad,Remote,2019-03-27,,No,,47000,9,2,3,No,12,0,21
+E0046,Male,37,Customer Support,Senior Support Associate,L3,Pune,Office,2026-02-17,,No,,51500,8.3,3,3,No,7,0,36
+E0047,Male,33,Marketing,Marketing Executive,L1,Gurugram,Hybrid,2018-08-16,,No,,44000,12.5,5,4,No,16,4,15
+E0048,Female,29,Engineering,DevOps Engineer,L1,Hyderabad,Remote,2022-10-15,2025-10-09,Yes,Higher studies,74500,12.1,4,2,No,34,1,24
+E0049,Male,32,Customer Support,Senior Support Associate,L2,Gurugram,Office,2017-06-16,,No,,51000,15.9,5,3,Yes,15,3,26
+E0050,Male,30,Engineering,DevOps Engineer,L2,Bengaluru,Office,2024-01-22,2025-06-17,Yes,Terminated,83000,10.9,3,3,Yes,6,2,46
+E0051,Female,29,Sales,Sales Executive,L1,Pune,Office,2021-12-07,,No,,36500,13.8,4,4,No,29,2,15
+E0052,Female,25,Engineering,QA Engineer,L2,Pune,Remote,2022-05-11,,No,,88000,8,3,2,Yes,11,1,32
+E0053,Male,25,Engineering,QA Engineer,L2,Gurugram,Office,2025-12-12,2026-01-31,Yes,Better pay elsewhere,91000,9.8,3,4,No,16,0,34
+E0054,Female,29,Customer Support,Support Associate,L1,Hyderabad,Office,2022-12-05,2024-12-26,Yes,Health/family,27500,12,3,4,No,23,3,10
+E0055,Female,32,Marketing,Marketing Executive,L2,Bengaluru,Hybrid,2018-03-05,,No,,66000,8.7,4,3,Yes,21,3,23
+E0056,Male,31,Data & Analytics,Data Analyst,L2,Pune,Office,2025-09-05,,No,,76500,7.2,3,4,Yes,15,0,21
+E0057,Male,37,Engineering,DevOps Engineer,L3,Pune,Hybrid,2018-08-03,,No,,151000,7.9,5,2,No,9,2,15
+E0058,Female,28,Customer Support,Support Associate,L1,Gurugram,Hybrid,2021-07-17,2025-05-06,Yes,Career growth,29000,10.2,4,3,No,19,1,22
+E0059,Male,27,Engineering,QA Engineer,L1,Bengaluru,Office,2021-12-08,,No,,66500,12.9,3,2,No,6,1,10
+E0060,Female,26,Data & Analytics,Data Engineer,L1,Bengaluru,Remote,2025-04-09,,No,,55500,8.5,3,3,No,17,0,19
+E0061,Male,30,HR,HR Executive,L2,Gurugram,Office,2024-02-29,,No,,56500,11.8,3,4,No,33,1,15
+E0062,Female,35,Engineering,QA Engineer,L2,Pune,Remote,2022-01-18,,No,,102500,13.4,3,2,Yes,15,2,17
+E0063,Female,34,Sales,Account Manager,L3,Gurugram,Office,2018-05-01,,No,,105000,13.4,4,2,No,15,2,5
+E0064,Male,23,HR,Recruiter,L1,Pune,Office,2024-07-06,,No,,36500,12.3,5,1,No,15,1,20
+E0065,Female,23,Engineering,Software Engineer,L1,Hyderabad,Office,2024-09-06,,No,,71500,10.4,3,4,Yes,1,1,31
+E0066,Female,36,Engineering,QA Engineer,L3,Bengaluru,Remote,2024-04-05,,No,,136000,14,3,3,No,1,1,7
+E0067,Male,33,Customer Support,Senior Support Associate,L2,Hyderabad,Hybrid,2019-06-22,2025-07-15,Yes,Career growth,45000,5.5,2,3,No,7,2,34
+E0068,Male,22,Engineering,QA Engineer,L1,Pune,Hybrid,2025-09-18,2025-11-10,Yes,Better pay elsewhere,53500,9.6,3,3,No,15,0,32
+E0069,Male,36,Data & Analytics,Data Analyst,L2,Gurugram,Hybrid,2023-04-28,,No,,86000,7.5,3,2,No,22,0,12
+E0070,Male,30,Engineering,Software Engineer,L1,Gurugram,Hybrid,2025-12-16,,No,,64000,9.3,3,3,Yes,26,0,29
+E0071,Female,27,Sales,Sales Executive,L1,Pune,Hybrid,2024-10-13,,No,,50000,9.1,3,4,No,18,1,19
+E0072,Female,35,Engineering,Engineering Manager,L3,Gurugram,Remote,2021-10-23,,No,,153500,10.5,5,3,No,14,0,30
+E0073,Male,33,Engineering,Software Engineer,L2,Pune,Remote,2019-10-10,,No,,108500,12.3,3,3,Yes,17,0,21
+E0074,Male,30,Engineering,QA Engineer,L2,Pune,Office,2024-12-06,,No,,86000,10.2,4,4,No,1,0,0
+E0075,Male,25,Customer Support,Support Associate,L1,Gurugram,Office,2024-07-11,2025-08-25,Yes,Better pay elsewhere,26500,6.4,2,3,No,24,1,18
+E0076,Male,21,Engineering,Software Engineer,L1,Hyderabad,Hybrid,2026-02-22,,No,,55500,11.5,4,2,No,14,0,29
+E0077,Male,28,Customer Support,Senior Support Associate,L1,Hyderabad,Office,2019-05-01,2025-08-29,Yes,Career growth,32000,11.9,5,3,No,9,1,31
+E0078,Female,29,Engineering,Software Engineer,L1,Hyderabad,Office,2019-06-09,2024-08-03,Yes,Career growth,65000,11.6,4,3,No,20,0,37
+E0079,Female,24,Customer Support,Senior Support Associate,L1,Bengaluru,Office,2023-11-09,,No,,32500,9.3,3,3,Yes,11,2,38
+E0080,Female,25,Engineering,DevOps Engineer,L1,Hyderabad,Hybrid,2022-08-14,,No,,63500,10.4,2,4,No,18,1,20
+E0081,Female,31,Customer Support,Support Associate,L2,Bengaluru,Hybrid,2023-03-12,,No,,51000,4.6,2,3,No,12,2,19
+E0082,Male,34,Customer Support,Support Associate,L2,Pune,Office,2019-01-26,,No,,50500,10.4,2,2,Yes,16,1,33
+E0083,Female,39,Data & Analytics,Analytics Manager,L4,Pune,Remote,2024-06-26,,No,,135500,9.7,4,3,No,23,1,28
+E0084,Male,38,Finance,Finance Manager,L4,Hyderabad,Hybrid,2022-03-14,,No,,147000,7.9,3,3,No,10,4,15
+E0085,Female,23,Finance,Accounts Executive,L1,Gurugram,Office,2024-09-26,,No,,57500,12.6,3,2,No,3,1,25
+E0086,Male,22,Engineering,Software Engineer,L1,Gurugram,Remote,2025-12-11,,No,,59000,10.2,3,4,No,13,0,28
+E0087,Male,33,Sales,Sales Executive,L2,Pune,Office,2020-05-19,,No,,57500,8.4,3,3,No,6,1,4
+E0088,Male,25,Engineering,Software Engineer,L1,Bengaluru,Remote,2022-09-11,2025-11-25,Yes,Health/family,67000,6.8,1,3,No,8,3,30
+E0089,Female,29,Engineering,Software Engineer,L1,Bengaluru,Office,2020-12-24,,No,,74000,7.6,2,4,No,16,0,27
+E0090,Female,30,Finance,Accounts Executive,L2,Hyderabad,Hybrid,2021-07-13,,No,,78000,10.7,3,3,No,2,1,19
+E0091,Female,33,Engineering,Software Engineer,L1,Hyderabad,Hybrid,2024-12-21,2025-07-17,Yes,Career growth,65000,9.8,3,1,No,14,1,8
+E0092,Female,25,Customer Support,Support Associate,L1,Hyderabad,Office,2022-11-20,2024-11-30,Yes,Better pay elsewhere,32000,13.3,5,2,Yes,13,2,31
+E0093,Male,35,Engineering,Software Engineer,L2,Bengaluru,Hybrid,2019-12-29,2025-11-02,Yes,Work-life balance,101000,9.7,3,2,No,19,3,36
+E0094,Female,29,Finance,Finance Manager,L3,Bengaluru,Remote,2018-05-07,,No,,121000,11.5,4,4,No,8,2,22
+E0095,Female,30,Customer Support,Support Associate,L1,Hyderabad,Hybrid,2021-09-02,,No,,25000,10.6,4,3,Yes,11,3,6
+E0096,Female,28,Engineering,QA Engineer,L1,Pune,Hybrid,2024-10-16,2025-04-18,Yes,Work-life balance,67000,13.8,5,4,Yes,20,1,24
+E0097,Female,28,Engineering,Software Engineer,L1,Gurugram,Hybrid,2025-02-21,2025-12-05,Yes,Health/family,56000,13.6,3,2,No,20,1,35
+E0098,Female,33,Engineering,QA Engineer,L2,Gurugram,Remote,2023-05-23,,No,,114000,10.8,3,3,No,19,2,5
+E0099,Male,21,Finance,Accounts Executive,L1,Pune,Hybrid,2026-03-01,,No,,57500,10.3,3,2,Yes,13,0,39
+E0100,Male,23,Finance,Accounts Executive,L1,Gurugram,Hybrid,2024-08-15,,No,,49500,4.5,2,3,Yes,17,1,12
+E0101,Female,26,Customer Support,Senior Support Associate,L1,Bengaluru,Office,2024-11-18,,No,,26500,11,4,2,No,7,1,34
+E0102,Female,28,Engineering,DevOps Engineer,L2,Pune,Remote,2022-12-24,,No,,110000,4,2,3,Yes,10,1,14
+E0103,Female,32,Sales,Sales Executive,L1,Hyderabad,Hybrid,2018-08-04,2024-09-03,Yes,Better pay elsewhere,38500,9.7,3,3,Yes,18,3,30
+E0104,Male,32,Customer Support,Support Associate,L2,Bengaluru,Hybrid,2019-02-12,,No,,44000,13.4,4,3,No,21,2,39
+E0105,Male,31,Engineering,DevOps Engineer,L2,Bengaluru,Office,2017-10-17,,No,,96500,12.6,4,3,No,20,0,31
+E0106,Male,28,Engineering,Software Engineer,L1,Bengaluru,Office,2020-01-05,,No,,55000,14.8,3,2,Yes,16,3,34
+E0107,Male,38,Engineering,Engineering Manager,L3,Pune,Hybrid,2019-11-05,2025-07-20,Yes,Better pay elsewhere,142000,9.7,2,2,No,18,3,22
+E0108,Male,32,Marketing,Marketing Executive,L2,Hyderabad,Hybrid,2017-05-16,,No,,73500,4.2,2,3,No,11,4,17
+E0109,Female,26,Data & Analytics,Data Analyst,L1,Bengaluru,Hybrid,2024-04-04,2025-08-11,Yes,Career growth,69500,12.4,3,3,No,13,1,5
+E0110,Male,22,Customer Support,Senior Support Associate,L1,Pune,Hybrid,2025-12-16,2026-02-01,Yes,Work-life balance,26500,9.2,4,2,Yes,22,0,12
+E0111,Male,21,Marketing,Marketing Executive,L1,Bengaluru,Remote,2026-02-12,2026-03-29,Yes,Better pay elsewhere,40500,7.6,3,3,Yes,4,0,19
+E0112,Male,27,Engineering,Software Engineer,L1,Pune,Office,2020-11-06,,No,,65500,9.3,4,1,Yes,22,5,33
+E0113,Female,26,Customer Support,Support Associate,L1,Bengaluru,Office,2025-11-12,,No,,24500,9.2,4,2,Yes,1,0,28
+E0114,Male,28,Customer Support,Support Associate,L2,Gurugram,Office,2024-01-30,2024-06-23,Yes,Work-life balance,47500,8.2,3,1,Yes,24,1,8
+E0115,Male,26,Engineering,Software Engineer,L2,Pune,Remote,2024-05-12,2024-07-12,Yes,Work-life balance,114000,10,4,1,Yes,12,1,47
+E0116,Female,43,Customer Support,Team Lead,L4,Bengaluru,Office,2019-06-28,,No,,66000,11.3,5,3,No,20,2,26
+E0117,Male,28,Marketing,Marketing Executive,L1,Gurugram,Office,2021-02-17,,No,,41000,8.6,3,3,No,5,2,28
+E0118,Male,25,Finance,Accounts Executive,L1,Bengaluru,Hybrid,2022-09-26,,No,,53500,13.7,4,3,No,19,0,18
+E0119,Male,31,Finance,Accounts Executive,L2,Bengaluru,Hybrid,2020-03-02,2025-08-10,Yes,Better pay elsewhere,82000,8.7,3,2,No,16,0,12
+E0120,Female,23,Engineering,Software Engineer,L1,Hyderabad,Hybrid,2025-01-10,,No,,66000,6,1,4,Yes,3,1,18
+E0121,Male,33,Finance,Finance Manager,L3,Bengaluru,Office,2020-06-10,,No,,108000,6.4,3,4,No,21,2,11
+E0122,Male,31,Data & Analytics,Data Analyst,L1,Bengaluru,Hybrid,2019-07-25,2026-02-23,Yes,Work-life balance,61000,8,3,2,Yes,2,1,12
+E0123,Male,33,Finance,Accounts Executive,L2,Bengaluru,Hybrid,2024-05-09,,No,,72500,9.9,3,4,Yes,13,0,29
+E0124,Female,32,Engineering,QA Engineer,L2,Pune,Hybrid,2023-07-16,,No,,93500,9.3,4,4,No,1,2,26
+E0125,Female,33,Engineering,DevOps Engineer,L3,Gurugram,Hybrid,2024-10-17,,No,,149500,9.1,5,4,Yes,5,1,18
+E0126,Female,35,Engineering,Engineering Manager,L3,Pune,Hybrid,2018-06-08,,No,,121000,7.5,3,4,Yes,1,2,28
+E0127,Female,32,Engineering,Software Engineer,L1,Pune,Office,2018-12-05,,No,,72500,10.5,3,3,Yes,11,2,7
+E0128,Female,30,Marketing,Content Specialist,L2,Hyderabad,Office,2020-05-08,2024-11-07,Yes,Manager issues,80500,7.2,3,4,No,17,2,13
+E0129,Female,24,Customer Support,Support Associate,L1,Gurugram,Office,2024-11-04,,No,,27000,17,5,4,No,7,1,42
+E0130,Female,26,Finance,Accounts Executive,L1,Gurugram,Remote,2024-06-23,2026-02-12,Yes,Work-life balance,58500,6.5,3,3,No,19,1,41
+E0131,Male,26,Engineering,Software Engineer,L1,Hyderabad,Hybrid,2023-12-28,,No,,60500,9.7,2,3,Yes,14,2,31
+E0132,Male,29,Customer Support,Support Associate,L2,Bengaluru,Office,2024-04-23,2025-03-25,Yes,Career growth,46500,9.1,3,3,Yes,13,1,18
+E0133,Male,29,Customer Support,Support Associate,L1,Bengaluru,Office,2024-06-18,,No,,26500,9,3,4,No,23,1,10
+E0134,Male,29,Engineering,Software Engineer,L1,Bengaluru,Hybrid,2020-01-30,,No,,54500,7.9,3,3,Yes,13,0,24
+E0135,Female,40,Sales,Account Manager,L4,Gurugram,Office,2016-06-28,,No,,132500,10.2,4,3,Yes,1,3,25
+E0136,Female,37,Finance,Financial Analyst,L3,Bengaluru,Hybrid,2019-02-18,,No,,110000,7.4,2,2,No,11,1,8
+E0137,Female,32,Customer Support,Support Associate,L2,Bengaluru,Office,2021-03-23,,No,,44500,11.3,3,1,Yes,20,2,31
+E0138,Male,24,Data & Analytics,Data Engineer,L1,Bengaluru,Hybrid,2024-09-22,,No,,66500,6.4,3,3,No,3,1,18
+E0139,Male,26,Customer Support,Support Associate,L1,Bengaluru,Hybrid,2024-10-08,2024-11-23,Yes,Better pay elsewhere,30000,12.8,3,2,No,7,1,22
+E0140,Female,23,Engineering,Software Engineer,L1,Hyderabad,Office,2025-09-24,,No,,66000,8.3,3,1,Yes,23,0,27
+E0141,Male,29,Engineering,Software Engineer,L1,Pune,Hybrid,2020-08-05,,No,,71000,11.6,4,3,Yes,11,4,42
+E0142,Male,37,Sales,Sales Manager,L3,Bengaluru,Hybrid,2024-08-06,,No,,85500,7.1,3,3,No,21,1,23
+E0143,Male,34,Marketing,Marketing Manager,L3,Pune,Hybrid,2020-04-10,2025-09-21,Yes,Better pay elsewhere,93000,15,3,1,No,17,1,21
+E0144,Male,25,Engineering,Software Engineer,L1,Gurugram,Hybrid,2024-06-19,,No,,67500,9.4,3,2,Yes,1,1,14
+E0145,Male,24,Engineering,Software Engineer,L1,Gurugram,Hybrid,2023-05-25,2025-12-24,Yes,Higher studies,63000,6.5,4,2,No,15,2,29
+E0146,Male,37,Sales,Sales Manager,L4,Bengaluru,Hybrid,2020-07-12,,No,,104500,7.3,1,3,No,7,1,25
+E0147,Male,27,Customer Support,Support Associate,L1,Hyderabad,Office,2024-06-12,,No,,33500,8.9,3,4,Yes,1,1,37
+E0148,Male,29,Finance,Financial Analyst,L3,Bengaluru,Hybrid,2020-09-26,,No,,91000,11.5,4,4,No,13,2,11
+E0149,Female,27,Engineering,QA Engineer,L2,Gurugram,Hybrid,2022-10-24,,No,,89500,10.1,2,3,No,25,1,41
+E0150,Male,37,Customer Support,Senior Support Associate,L3,Gurugram,Office,2025-12-19,,No,,63000,6.5,2,4,No,13,0,15
+E0151,Male,33,Finance,Accounts Executive,L1,Bengaluru,Hybrid,2025-11-08,,No,,50500,7.2,3,4,Yes,21,0,8
+E0152,Male,34,Engineering,Software Engineer,L2,Pune,Hybrid,2024-03-20,,No,,102500,12.2,4,3,Yes,7,0,19
+E0153,Female,23,Customer Support,Support Associate,L1,Pune,Office,2024-04-05,,No,,33500,14.2,4,3,No,9,1,3
+E0154,Male,29,Engineering,Software Engineer,L1,Bengaluru,Hybrid,2025-04-04,,No,,64000,6.1,4,2,No,21,0,14
+E0155,Female,23,Engineering,QA Engineer,L1,Bengaluru,Hybrid,2024-10-28,,No,,55500,10,3,4,No,24,0,21
+E0156,Male,39,Sales,Sales Manager,L4,Bengaluru,Hybrid,2021-10-02,,No,,129500,10.5,5,2,No,11,1,3
+E0157,Female,35,Marketing,Content Specialist,L2,Gurugram,Office,2023-09-02,2025-10-15,Yes,Relocation,70500,9.3,4,1,No,5,2,13
+E0158,Female,26,Engineering,QA Engineer,L3,Hyderabad,Remote,2023-12-21,,No,,111000,10.7,4,4,Yes,22,1,12
+E0159,Female,33,Engineering,DevOps Engineer,L2,Pune,Hybrid,2023-08-09,2024-07-19,Yes,Better pay elsewhere,108500,9.3,3,2,No,7,2,25
+E0160,Male,31,Customer Support,Support Associate,L1,Bengaluru,Office,2019-10-29,,No,,25500,8,3,2,No,7,2,36
+E0161,Female,31,Finance,Accounts Executive,L1,Bengaluru,Hybrid,2022-05-11,,No,,46000,6,3,4,Yes,1,2,21
+E0162,Female,25,Sales,Sales Executive,L2,Pune,Office,2022-09-30,,No,,74500,7.9,3,4,Yes,13,3,34
+E0163,Female,33,Engineering,Software Engineer,L2,Pune,Hybrid,2016-04-19,,No,,103000,13.1,3,3,Yes,31,1,10
+E0164,Female,25,Sales,Sales Executive,L1,Hyderabad,Hybrid,2024-02-09,,No,,47000,13.4,5,1,Yes,16,2,29
+E0165,Female,28,Engineering,Software Engineer,L1,Bengaluru,Office,2025-12-06,,No,,65500,9.7,2,2,Yes,2,0,29
+E0166,Female,27,Engineering,Software Engineer,L1,Bengaluru,Hybrid,2022-05-24,,No,,54000,9.3,4,2,No,23,2,12
+E0167,Male,35,Engineering,Engineering Manager,L3,Hyderabad,Hybrid,2025-01-02,,No,,152000,9.4,3,3,No,7,1,30
+E0168,Male,27,Engineering,DevOps Engineer,L1,Gurugram,Hybrid,2025-06-09,,No,,67000,6.9,3,3,No,6,0,35
+E0169,Male,30,Engineering,DevOps Engineer,L2,Hyderabad,Remote,2019-01-18,,No,,112500,8.3,3,3,Yes,30,1,10
+E0170,Female,30,Sales,Account Manager,L3,Pune,Remote,2017-06-30,,No,,77500,8.5,4,4,No,9,1,15
+E0171,Female,24,Customer Support,Senior Support Associate,L1,Gurugram,Office,2025-06-13,,No,,29500,12.3,3,4,No,10,0,25
+E0172,Male,24,Engineering,QA Engineer,L2,Bengaluru,Hybrid,2025-06-14,,No,,98500,11.9,4,2,No,14,0,25
+E0173,Male,27,Finance,Financial Analyst,L2,Bengaluru,Hybrid,2025-04-14,,No,,87000,6.6,5,4,No,32,0,12
+E0174,Male,32,Data & Analytics,Analytics Manager,L3,Bengaluru,Hybrid,2016-05-21,2025-04-30,Yes,Better pay elsewhere,121500,9.4,3,2,No,17,1,10
+E0175,Male,40,Sales,Sales Executive,L1,Bengaluru,Office,2022-03-12,,No,,43000,18.2,5,3,No,17,4,8
+E0176,Male,28,Finance,Finance Manager,L3,Hyderabad,Remote,2025-06-21,2025-12-19,Yes,Better pay elsewhere,123000,11,5,1,Yes,17,0,20
+E0177,Male,26,Sales,Sales Executive,L1,Pune,Hybrid,2021-10-08,2024-12-09,Yes,Better pay elsewhere,36500,9.2,3,2,No,10,0,31
+E0178,Female,34,Sales,Account Manager,L3,Pune,Hybrid,2019-05-21,,No,,76000,7.9,4,2,No,13,1,12
+E0179,Female,35,Engineering,Software Engineer,L2,Gurugram,Hybrid,2025-02-20,,No,,110500,9.9,4,3,No,7,1,37
+E0180,Female,21,HR,HR Executive,L1,Gurugram,Office,2026-02-28,,No,,39500,6.1,3,4,Yes,6,0,4
+E0181,Female,26,Engineering,QA Engineer,L2,Gurugram,Hybrid,2022-12-21,,No,,113500,6.2,3,2,No,24,1,35
+E0182,Female,28,Engineering,QA Engineer,L1,Gurugram,Office,2019-08-14,,No,,70000,9,3,3,Yes,1,3,24
+E0183,Male,22,Engineering,QA Engineer,L1,Gurugram,Hybrid,2025-09-24,,No,,73500,10.4,3,3,Yes,18,0,4
+E0184,Female,32,Customer Support,Senior Support Associate,L2,Hyderabad,Office,2021-11-18,2026-01-23,Yes,Work-life balance,51000,12.9,4,2,Yes,20,2,35
+E0185,Female,39,Finance,Financial Analyst,L3,Pune,Office,2025-08-16,,No,,117000,10.2,3,3,No,7,0,26
+E0186,Male,26,Marketing,Marketing Executive,L1,Pune,Hybrid,2023-12-14,,No,,39500,7,3,4,No,15,1,30
+E0187,Male,26,Engineering,QA Engineer,L2,Bengaluru,Office,2022-08-14,,No,,86500,7.7,4,2,No,4,1,10
+E0188,Female,29,Marketing,Marketing Executive,L1,Bengaluru,Hybrid,2025-02-27,2025-12-16,Yes,Better pay elsewhere,49500,8.1,3,3,No,16,1,34
+E0189,Male,24,Marketing,Marketing Executive,L1,Hyderabad,Hybrid,2024-02-16,,No,,52500,14.1,5,3,No,20,1,0
+E0190,Female,38,Engineering,Engineering Manager,L3,Hyderabad,Office,2020-06-17,,No,,132000,12.6,5,2,Yes,19,1,30
+E0191,Female,32,Engineering,QA Engineer,L2,Hyderabad,Remote,2017-12-05,,No,,100000,11.2,4,3,No,20,3,13
+E0192,Female,34,Data & Analytics,Data Analyst,L2,Gurugram,Hybrid,2024-12-10,,No,,100000,11.6,4,3,Yes,19,1,31
+E0193,Male,37,Engineering,QA Engineer,L3,Pune,Hybrid,2017-03-27,,No,,151500,10.3,3,3,No,22,1,14
+E0194,Female,26,Finance,Accounts Executive,L1,Pune,Office,2022-02-11,,No,,49500,9.9,3,3,Yes,21,1,0
+E0195,Male,28,Customer Support,Support Associate,L1,Bengaluru,Office,2022-06-03,2025-05-01,Yes,Career growth,25000,9.8,3,3,No,10,2,27
+E0196,Male,30,Engineering,QA Engineer,L2,Hyderabad,Office,2018-02-06,2025-10-22,Yes,Work-life balance,104500,9,4,4,Yes,10,1,40
+E0197,Female,30,Sales,Sales Executive,L2,Gurugram,Remote,2020-06-19,,No,,73000,10.1,5,3,No,16,1,13
+E0198,Male,24,Finance,Accounts Executive,L1,Gurugram,Office,2024-02-15,2024-07-01,Yes,Relocation,49500,10.9,3,2,No,12,2,19
+E0199,Male,30,HR,HR Executive,L2,Bengaluru,Office,2025-09-24,,No,,68500,9.4,3,4,No,17,0,22
+E0200,Female,22,Customer Support,Support Associate,L1,Bengaluru,Office,2025-07-31,2026-01-01,Yes,Career growth,28500,12.9,5,3,No,1,0,19
+E0201,Male,28,HR,HR Executive,L1,Pune,Hybrid,2024-06-20,,No,,35500,10.4,4,4,No,10,0,39
+E0202,Female,29,Engineering,DevOps Engineer,L1,Bengaluru,Hybrid,2019-04-27,2025-01-29,Yes,Work-life balance,68500,11.2,5,2,No,18,0,14
+E0203,Female,26,Data & Analytics,Data Analyst,L1,Pune,Office,2021-09-21,,No,,53500,12.2,5,4,No,19,2,34
+E0204,Female,36,Customer Support,Senior Support Associate,L2,Gurugram,Office,2018-07-06,2025-05-25,Yes,Relocation,50000,10.3,3,4,Yes,26,1,22
+E0205,Female,29,Sales,Sales Executive,L2,Pune,Office,2020-05-28,,No,,55500,11.7,3,3,No,20,1,42
+E0206,Female,32,Engineering,Software Engineer,L1,Gurugram,Hybrid,2022-03-28,,No,,64000,6.3,1,4,Yes,16,1,24
+E0207,Female,23,Engineering,Software Engineer,L1,Pune,Office,2024-08-21,,No,,71000,10.1,3,4,No,5,0,0
+E0208,Female,26,Sales,Sales Executive,L2,Gurugram,Hybrid,2025-02-18,,No,,68500,14.5,5,4,No,15,0,16
+E0209,Male,32,Customer Support,Support Associate,L1,Gurugram,Office,2022-06-13,2025-02-14,Yes,Better pay elsewhere,27500,10.8,4,3,Yes,9,1,12
+E0210,Male,28,Sales,Sales Executive,L2,Hyderabad,Hybrid,2025-04-26,,No,,78000,11.9,4,1,No,16,0,21
+E0211,Male,35,Customer Support,Senior Support Associate,L3,Bengaluru,Office,2018-12-18,2025-10-10,Yes,Work-life balance,54000,11.5,5,2,No,15,0,23
+E0212,Male,32,Engineering,Software Engineer,L2,Gurugram,Remote,2019-10-30,2025-10-10,Yes,Work-life balance,110500,7.5,3,2,Yes,4,1,23
+E0213,Male,22,Engineering,Software Engineer,L1,Bengaluru,Hybrid,2025-05-11,,No,,70000,4.3,1,3,No,15,0,24
+E0214,Male,35,Finance,Accounts Executive,L2,Bengaluru,Remote,2023-10-17,,No,,93000,8.1,3,2,No,22,1,11
+E0215,Prefer not to say,40,Sales,Sales Executive,L2,Hyderabad,Hybrid,2024-12-18,,No,,63500,8.6,2,3,Yes,9,1,26
+E0216,Female,29,Finance,Financial Analyst,L2,Pune,Hybrid,2025-01-06,,No,,91500,9.1,3,4,No,18,0,0
+E0217,Female,22,Finance,Accounts Executive,L1,Gurugram,Hybrid,2025-12-29,,No,,44000,11.9,3,4,No,1,0,40
+E0218,Male,24,Customer Support,Support Associate,L1,Pune,Hybrid,2023-09-18,2025-10-01,Yes,Terminated,30500,10.7,2,1,No,19,2,18
+E0219,Female,32,Sales,Sales Executive,L2,Bengaluru,Hybrid,2023-05-12,,No,,66500,10,3,4,Yes,13,2,17
+E0220,Male,33,Customer Support,Senior Support Associate,L2,Bengaluru,Office,2025-04-09,2025-11-03,Yes,Higher studies,41000,10.3,3,2,Yes,10,0,25
+E0221,Prefer not to say,29,Marketing,Marketing Executive,L1,Pune,Office,2023-08-04,,No,,40000,3.2,2,4,No,16,1,42
+E0222,Male,31,Finance,Accounts Executive,L2,Pune,Hybrid,2021-11-21,,No,,84500,6.3,4,4,No,30,1,4
+E0223,Female,30,HR,HR Executive,L1,Hyderabad,Office,2022-11-29,2025-05-08,Yes,Career growth,44000,11.4,4,3,No,12,3,26
+E0224,Male,32,Engineering,DevOps Engineer,L3,Pune,Hybrid,2021-10-03,,No,,134000,10.3,4,2,Yes,22,1,26
+E0225,Female,23,Sales,Sales Executive,L1,Gurugram,Hybrid,2024-07-27,,No,,37000,7.1,3,3,No,15,1,26
+E0226,Male,37,Customer Support,Team Lead,L3,Bengaluru,Office,2016-05-04,,No,,68000,10.6,4,3,No,15,4,30
+E0227,Female,31,Customer Support,Support Associate,L2,Bengaluru,Office,2017-08-29,,No,,42000,12.1,5,4,No,1,0,45
+E0228,Female,28,HR,Recruiter,L2,Bengaluru,Hybrid,2019-07-07,,No,,61000,6.3,3,2,No,31,0,32
+E0229,Male,34,HR,Recruiter,L2,Gurugram,Hybrid,2022-06-02,,No,,53500,10.9,3,3,No,9,0,14
+E0230,Female,32,Engineering,Software Engineer,L1,Bengaluru,Hybrid,2022-05-04,,No,,57000,7.9,3,3,No,13,2,31
+E0231,Male,28,Finance,Accounts Executive,L1,Bengaluru,Hybrid,2020-01-03,,No,,45000,9.7,3,4,No,5,4,24
+E0232,Female,29,Marketing,Content Specialist,L1,Hyderabad,Hybrid,2024-06-14,2024-08-04,Yes,Career growth,49500,9.4,3,2,Yes,7,1,24
+E0233,Male,28,Engineering,Software Engineer,L2,Bengaluru,Remote,2026-02-08,,No,,109000,10.3,4,2,No,12,0,7
+E0234,Female,22,Sales,Sales Executive,L1,Bengaluru,Hybrid,2025-12-22,,No,,44500,8.9,3,2,No,22,0,8
+E0235,Male,30,Engineering,Software Engineer,L2,Gurugram,Hybrid,2024-01-20,2025-09-17,Yes,Relocation,106000,6,3,2,Yes,27,0,25
+E0236,Female,30,Sales,Sales Executive,L2,Bengaluru,Hybrid,2019-03-14,,No,,72000,10.8,3,3,Yes,19,1,34
+E0237,Male,29,Customer Support,Support Associate,L1,Hyderabad,Office,2023-12-13,2025-12-23,Yes,Career growth,24000,8.3,4,3,Yes,6,1,13
+E0238,Male,28,Marketing,Content Specialist,L3,Gurugram,Hybrid,2020-01-27,,No,,107500,13.2,4,3,No,13,1,29
+E0239,Male,36,Engineering,QA Engineer,L3,Pune,Hybrid,2018-12-08,2026-03-07,Yes,Higher studies,125500,9.4,5,3,Yes,1,2,17
+E0240,Female,30,Finance,Financial Analyst,L2,Bengaluru,Office,2019-08-20,,No,,84500,13.9,4,2,Yes,2,0,11
+E0241,Female,27,Engineering,QA Engineer,L1,Gurugram,Hybrid,2025-03-24,,No,,58000,11,4,4,Yes,27,1,28
+E0242,Male,33,Customer Support,Support Associate,L2,Hyderabad,Office,2021-10-14,,No,,41500,9.1,3,3,No,25,1,20
+E0243,Female,26,Engineering,QA Engineer,L1,Hyderabad,Office,2024-10-18,2025-05-20,Yes,Work-life balance,73500,8.6,2,2,Yes,14,0,10
+E0244,Male,28,Sales,Sales Executive,L1,Bengaluru,Hybrid,2023-08-06,,No,,46500,11.2,4,4,No,17,1,27
+E0245,Male,30,Engineering,QA Engineer,L2,Gurugram,Remote,2023-03-31,,No,,96000,7,2,3,No,18,3,8
+E0246,Male,35,Engineering,QA Engineer,L2,Hyderabad,Hybrid,2019-03-25,,No,,98000,7.7,3,3,Yes,21,2,5
+E0247,Female,27,Customer Support,Support Associate,L1,Gurugram,Office,2024-06-08,,No,,31000,11.5,4,3,No,11,1,15
+E0248,Male,28,Sales,Sales Executive,L2,Hyderabad,Hybrid,2020-10-21,2025-12-06,Yes,Better pay elsewhere,63500,11.6,3,3,No,15,3,28
+E0249,Female,22,Engineering,Software Engineer,L1,Bengaluru,Remote,2025-08-11,,No,,73000,6.7,2,2,No,6,0,39
+E0250,Male,26,Sales,Sales Executive,L1,Hyderabad,Office,2025-03-20,,No,,49000,8.7,4,4,Yes,12,1,33
+E0251,Male,35,Engineering,Software Engineer,L2,Hyderabad,Office,2022-09-16,,No,,108000,9.2,3,3,Yes,15,3,19
+E0252,Female,26,Customer Support,Support Associate,L1,Bengaluru,Office,2022-12-10,2024-10-02,Yes,Career growth,32500,4.5,2,4,No,19,3,31
+E0253,Female,26,Customer Support,Support Associate,L2,Hyderabad,Hybrid,2025-04-28,2025-10-24,Yes,Better pay elsewhere,40500,8.4,3,2,No,23,0,40
+E0254,Male,32,Data & Analytics,Data Analyst,L2,Gurugram,Remote,2018-05-26,,No,,99500,10.3,4,3,No,4,3,26
+E0255,Male,24,Data & Analytics,Data Analyst,L1,Bengaluru,Hybrid,2025-11-19,,No,,52000,8.4,4,3,No,9,0,22
+E0256,Male,30,Data & Analytics,Data Analyst,L2,Bengaluru,Hybrid,2017-10-28,,No,,95000,8.8,2,3,Yes,4,2,0
+E0257,Male,37,Sales,Account Manager,L3,Pune,Office,2016-12-10,2025-11-03,Yes,Health/family,81500,10.7,3,2,No,4,0,38
+E0258,Male,23,Customer Support,Support Associate,L1,Bengaluru,Hybrid,2026-01-08,,No,,29000,7.4,3,2,No,7,0,22
+E0259,Male,29,Customer Support,Support Associate,L1,Bengaluru,Office,2019-03-28,,No,,32500,8.8,3,3,No,12,0,14
+E0260,Male,30,Engineering,DevOps Engineer,L2,Gurugram,Hybrid,2021-11-29,,No,,102000,8.8,3,3,No,6,1,17
+E0261,Female,25,Engineering,Software Engineer,L1,Bengaluru,Hybrid,2024-11-28,2025-04-11,Yes,Better pay elsewhere,59500,9.9,4,3,Yes,17,1,9
+E0262,Female,26,Sales,Sales Executive,L2,Bengaluru,Hybrid,2021-10-13,2025-06-21,Yes,Manager issues,58000,13.8,3,1,No,18,0,23
+E0263,Male,27,Data & Analytics,Data Analyst,L2,Pune,Office,2024-10-03,,No,,102500,9.7,3,2,No,8,0,18
+E0264,Male,31,Customer Support,Support Associate,L2,Pune,Office,2016-06-25,2025-08-28,Yes,Career growth,50000,10.3,5,3,No,1,1,45
+E0265,Male,31,Engineering,Software Engineer,L1,Pune,Hybrid,2020-12-06,,No,,61500,12.9,3,4,No,2,4,20
+E0266,Male,25,Marketing,Marketing Executive,L1,Hyderabad,Remote,2022-06-24,2025-07-19,Yes,Better pay elsewhere,42000,6.7,2,2,No,1,3,30
+E0267,Male,23,Marketing,Marketing Executive,L1,Bengaluru,Office,2024-12-12,2025-03-25,Yes,Terminated,42500,7.6,2,1,No,19,1,17
+E0268,Female,29,Engineering,Software Engineer,L1,Hyderabad,Remote,2023-02-11,,No,,66000,12.6,3,3,No,5,1,13
+E0269,Female,26,Customer Support,Support Associate,L1,Bengaluru,Office,2025-01-31,2025-07-05,Yes,Career growth,31500,7.5,3,3,No,10,1,29
+E0270,Male,27,Engineering,Software Engineer,L1,Hyderabad,Office,2022-07-26,,No,,68500,14.2,4,2,Yes,13,2,36
+E0271,Male,22,Engineering,Software Engineer,L1,Pune,Remote,2025-10-29,2026-01-08,Yes,Better pay elsewhere,63000,7.9,3,4,No,16,0,24
+E0272,Male,34,Engineering,DevOps Engineer,L3,Bengaluru,Hybrid,2020-03-07,2024-08-30,Yes,Better pay elsewhere,114500,8.9,3,3,No,12,3,16
+E0273,Female,36,Engineering,Software Engineer,L2,Hyderabad,Hybrid,2017-04-25,,No,,95000,8.7,2,2,Yes,21,2,24
+E0274,Male,31,Sales,Sales Executive,L1,Pune,Hybrid,2023-03-17,,No,,44500,11.1,5,1,No,16,3,0
+E0275,Male,25,Customer Support,Support Associate,L1,Bengaluru,Office,2023-11-02,,No,,28000,10.4,3,2,No,20,2,9
+E0276,Male,28,Customer Support,Support Associate,L1,Pune,Office,2025-10-01,2025-11-25,Yes,Better pay elsewhere,25000,12.3,3,3,No,17,0,4
+E0277,Female,21,Engineering,Software Engineer,L1,Pune,Hybrid,2026-03-01,,No,,54000,9.1,3,1,No,1,0,19
+E0278,Female,25,Engineering,Software Engineer,L1,Gurugram,Hybrid,2023-10-30,,No,,71000,11,4,4,No,35,1,37
+E0279,Male,36,Engineering,QA Engineer,L2,Pune,Hybrid,2024-07-28,,No,,87000,8.3,3,4,No,1,1,22
+E0280,Male,33,Engineering,DevOps Engineer,L2,Gurugram,Hybrid,2017-08-17,,No,,99500,8.5,2,3,No,28,2,29
+E0281,Male,21,Engineering,DevOps Engineer,L2,Gurugram,Office,2026-02-25,,No,,100000,13.3,5,2,No,11,0,42
+E0282,Male,29,Marketing,Content Specialist,L2,Gurugram,Hybrid,2021-08-07,,No,,64000,12.8,4,1,No,20,2,23
+E0283,Female,31,Engineering,Software Engineer,L2,Pune,Remote,2025-10-15,,No,,93000,16.2,5,4,No,18,0,30
+E0284,Male,36,Data & Analytics,Analytics Manager,L3,Hyderabad,Office,2022-06-08,,No,,132000,7.5,3,3,No,17,1,22
+E0285,Female,36,Engineering,Engineering Manager,L3,Gurugram,Office,2021-01-04,,No,,129500,12.5,3,3,Yes,18,4,27
+E0286,Female,37,Finance,Finance Manager,L3,Bengaluru,Office,2021-10-14,,No,,118000,10.1,5,4,No,1,0,18
+E0287,Female,23,Engineering,Software Engineer,L1,Bengaluru,Remote,2025-11-05,2026-02-11,Yes,Better pay elsewhere,57500,11.7,3,3,No,1,0,29
+E0288,Male,33,Marketing,Content Specialist,L1,Hyderabad,Hybrid,2019-03-22,,No,,38500,13,4,3,No,22,2,13
+E0289,Male,22,HR,HR Executive,L1,Bengaluru,Hybrid,2025-04-14,,No,,43000,12.4,4,1,No,26,0,10
+E0290,Female,32,Data & Analytics,Data Analyst,L1,Gurugram,Remote,2025-05-14,,No,,58000,11.5,4,2,No,6,0,13
+E0291,Female,21,Engineering,Software Engineer,L1,Pune,Hybrid,2026-02-01,2026-03-20,Yes,Better pay elsewhere,67000,14.8,4,1,No,21,0,21
+E0292,Female,33,Marketing,Marketing Manager,L3,Hyderabad,Office,2016-11-18,,No,,107500,6.3,2,3,No,16,0,48
+E0293,Male,31,Engineering,Software Engineer,L1,Bengaluru,Remote,2022-10-24,,No,,73000,7.2,3,4,No,1,2,31
+E0294,Female,27,Engineering,DevOps Engineer,L2,Hyderabad,Hybrid,2026-02-19,,No,,95500,10.4,3,2,No,14,0,44
+E0295,Female,23,Data & Analytics,Data Analyst,L1,Hyderabad,Hybrid,2025-04-29,,No,,54500,15.9,5,1,No,11,0,30
+E0296,Female,33,Customer Support,Support Associate,L2,Bengaluru,Office,2025-12-23,,No,,42000,9.8,4,3,No,21,0,44
+E0297,Male,46,Sales,Account Manager,L4,Pune,Hybrid,2021-01-24,,No,,100000,10.1,3,4,Yes,6,1,34
+E0298,Male,26,Engineering,Software Engineer,L1,Gurugram,Office,2025-05-06,,No,,54000,17.8,4,4,No,9,0,34
+E0299,Male,34,Customer Support,Senior Support Associate,L3,Hyderabad,Hybrid,2018-05-30,,No,,53500,12.8,4,3,No,19,2,1
+E0300,Male,33,Engineering,QA Engineer,L2,Pune,Hybrid,2018-08-14,2025-07-10,Yes,Better pay elsewhere,106000,9.3,3,4,Yes,1,4,19
+E0301,Female,24,Customer Support,Support Associate,L1,Gurugram,Office,2024-02-08,2025-08-28,Yes,Better pay elsewhere,33000,8,3,2,No,16,2,38
+E0302,Female,39,Customer Support,Senior Support Associate,L3,Gurugram,Office,2021-06-02,2025-04-17,Yes,Better pay elsewhere,60000,7.4,3,1,No,24,0,36
+E0303,Female,28,Data & Analytics,Data Analyst,L1,Pune,Hybrid,2025-08-18,,No,,56000,10.3,3,3,Yes,14,0,41
+E0304,Male,28,Engineering,Software Engineer,L1,Bengaluru,Office,2020-01-25,2024-11-27,Yes,Better pay elsewhere,54500,7.9,2,4,No,1,2,26
+E0305,Female,28,Engineering,Software Engineer,L1,Bengaluru,Office,2025-03-25,2025-08-07,Yes,Manager issues,73000,11.6,4,2,No,3,1,20
+E0306,Male,37,Sales,Account Manager,L3,Pune,Hybrid,2022-04-16,,No,,97000,13.4,5,3,Yes,8,2,30
+E0307,Male,39,Data & Analytics,Data Analyst,L2,Bengaluru,Hybrid,2018-03-06,2025-08-19,Yes,Manager issues,93000,9.9,3,1,Yes,8,2,27
+E0308,Female,29,Marketing,Marketing Executive,L1,Hyderabad,Hybrid,2021-09-16,,No,,49500,9,2,4,No,9,2,10
+E0309,Male,21,Engineering,Software Engineer,L1,Pune,Office,2026-02-05,2026-03-30,Yes,Health/family,56000,8.2,3,2,No,9,0,20
+E0310,Male,30,Finance,Accounts Executive,L1,Bengaluru,Hybrid,2020-07-10,,No,,46000,7.1,3,2,No,6,1,0
+E0311,Female,23,Sales,Sales Executive,L1,Bengaluru,Hybrid,2024-08-07,,No,,37500,6.6,2,4,No,8,1,41
+E0312,Female,22,Data & Analytics,Data Analyst,L1,Hyderabad,Hybrid,2025-07-12,2025-09-18,Yes,Higher studies,62500,8.9,2,2,No,14,0,3
+E0313,Female,24,Customer Support,Support Associate,L1,Gurugram,Office,2023-04-18,2026-02-10,Yes,Better pay elsewhere,27000,6.8,4,2,Yes,11,2,0
+E0314,Male,24,Customer Support,Support Associate,L1,Bengaluru,Hybrid,2024-05-10,2026-01-20,Yes,Health/family,25500,9,4,2,No,14,1,10
+E0315,Male,31,Customer Support,Support Associate,L2,Bengaluru,Hybrid,2023-02-04,,No,,50000,6.9,1,3,No,16,1,21
+E0316,Female,26,Engineering,Software Engineer,L1,Bengaluru,Hybrid,2024-11-01,,No,,60500,7.3,3,3,No,18,1,4
+E0317,Male,23,Customer Support,Support Associate,L1,Bengaluru,Office,2025-12-10,2026-01-29,Yes,Better pay elsewhere,26500,9.1,3,4,No,17,0,21
+E0318,Female,27,Sales,Sales Executive,L1,Bengaluru,Hybrid,2025-11-29,,No,,45000,9.7,3,2,No,15,0,31
+E0319,Male,26,Customer Support,Senior Support Associate,L2,Gurugram,Office,2026-01-25,2026-03-15,Yes,Career growth,43500,13.1,3,4,Yes,14,0,42
+E0320,Male,26,Sales,Sales Executive,L1,Pune,Remote,2024-10-04,,No,,39500,5.1,2,2,No,7,1,28
+E0321,Female,25,Customer Support,Support Associate,L1,Pune,Office,2022-04-01,2026-03-18,Yes,Career growth,26000,7.4,4,2,Yes,28,2,20
+E0322,Female,25,Customer Support,Support Associate,L1,Bengaluru,Office,2023-12-09,,No,,32000,7.3,2,3,No,20,2,23
+E0323,Male,30,Engineering,DevOps Engineer,L2,Pune,Office,2020-02-01,,No,,101500,10.6,3,2,Yes,24,0,42
+E0324,Female,23,Engineering,QA Engineer,L1,Gurugram,Hybrid,2025-11-01,,No,,59500,8.7,4,1,Yes,1,0,18
+E0325,Male,26,Sales,Sales Executive,L1,Gurugram,Hybrid,2023-05-29,,No,,38000,9.2,3,3,No,1,2,43
+E0326,Male,23,Marketing,Marketing Executive,L1,Pune,Hybrid,2024-09-07,,No,,52500,7.4,3,3,No,12,1,23
+E0327,Female,27,Data & Analytics,Data Analyst,L2,Hyderabad,Remote,2021-09-06,,No,,98500,8.9,3,3,No,1,4,22
+E0328,Male,37,Engineering,DevOps Engineer,L3,Bengaluru,Hybrid,2021-05-23,2025-11-09,Yes,Manager issues,137000,14.2,4,2,Yes,21,3,40
+E0329,Female,24,Data & Analytics,Data Analyst,L1,Bengaluru,Hybrid,2025-12-20,2026-02-18,Yes,Better pay elsewhere,65500,7.6,3,3,Yes,24,0,55
+E0330,Female,28,Engineering,DevOps Engineer,L2,Hyderabad,Hybrid,2022-05-06,2024-11-30,Yes,Higher studies,98000,6.5,3,2,No,22,3,21
+E0331,Male,30,Data & Analytics,Data Analyst,L2,Pune,Office,2022-10-20,,No,,80000,5.7,3,2,No,24,2,25
+E0332,Female,25,Engineering,QA Engineer,L2,Pune,Office,2024-09-15,,No,,107500,8.4,3,4,Yes,23,1,27
+E0333,Male,39,Engineering,Engineering Manager,L4,Pune,Office,2024-04-14,,No,,171000,6.5,4,3,Yes,14,1,19
+E0334,Female,23,Engineering,Software Engineer,L1,Bengaluru,Remote,2024-08-17,,No,,67500,12.1,4,3,Yes,1,1,35
+E0335,Prefer not to say,34,Engineering,DevOps Engineer,L2,Bengaluru,Remote,2020-10-20,,No,,85000,12.9,3,4,No,8,1,20
+E0336,Female,33,Engineering,QA Engineer,L2,Bengaluru,Hybrid,2024-08-07,,No,,111500,8.7,3,4,No,4,1,19
+E0337,Female,36,Sales,Sales Manager,L3,Bengaluru,Hybrid,2018-03-04,2025-12-25,Yes,Career growth,81000,13.5,3,2,No,31,0,35
+E0338,Female,37,Sales,Sales Manager,L4,Bengaluru,Office,2018-11-30,,No,,110500,9.3,3,3,No,12,2,24
+E0339,Male,24,Engineering,Software Engineer,L1,Pune,Remote,2026-01-24,2026-03-12,Yes,Better pay elsewhere,53500,10,2,3,No,25,0,32
+E0340,Male,39,Engineering,Engineering Manager,L3,Hyderabad,Office,2017-03-26,,No,,126000,12.3,4,3,No,6,3,5
+E0341,Female,27,Sales,Sales Executive,L1,Hyderabad,Remote,2022-08-30,,No,,41000,6,2,4,Yes,18,2,16
+E0342,Female,32,Engineering,Software Engineer,L1,Pune,Office,2020-06-26,,No,,61000,7.6,3,3,No,9,2,16
+E0343,Male,26,Customer Support,Support Associate,L1,Gurugram,Office,2022-05-31,2025-07-22,Yes,Better pay elsewhere,33500,10.6,3,3,Yes,21,2,28
+E0344,Male,23,Sales,Sales Executive,L1,Gurugram,Hybrid,2025-10-03,,No,,41500,10.3,3,4,Yes,13,0,5
+E0345,Male,30,Finance,Accounts Executive,L2,Pune,Hybrid,2021-03-06,,No,,82000,7.8,2,4,No,6,2,4
+E0346,Male,26,HR,Recruiter,L1,Pune,Hybrid,2022-04-12,2024-08-11,Yes,Health/family,46000,6,2,1,Yes,12,0,30
+E0347,Male,37,Engineering,Software Engineer,L2,Bengaluru,Hybrid,2018-12-01,,No,,114500,7.1,3,3,No,7,4,22
+E0348,Male,27,Marketing,Marketing Executive,L1,Bengaluru,Hybrid,2023-03-21,,No,,41500,2.5,1,4,No,9,1,23
+E0349,Male,34,HR,HR Executive,L2,Hyderabad,Office,2019-01-25,2025-12-05,Yes,Work-life balance,68500,9,4,2,No,33,3,27
+E0350,Male,26,HR,Recruiter,L1,Bengaluru,Remote,2025-02-19,,No,,42000,8.2,3,1,No,19,0,52
+E0351,Male,23,Engineering,QA Engineer,L1,Bengaluru,Office,2025-07-17,2025-12-20,Yes,Manager issues,62500,8.1,2,1,No,20,0,31
+E0352,Female,33,Sales,Sales Executive,L2,Bengaluru,Office,2017-01-15,,No,,67500,8.7,3,3,No,15,3,29
+E0353,Prefer not to say,21,Engineering,QA Engineer,L1,Bengaluru,Hybrid,2026-02-18,,No,,66500,8.4,3,3,Yes,15,0,23
+E0354,Female,23,Customer Support,Support Associate,L1,Bengaluru,Hybrid,2025-04-02,2026-01-24,Yes,Career growth,24500,11.5,4,3,No,5,0,7
+E0355,Male,27,Data & Analytics,Data Analyst,L1,Bengaluru,Office,2024-06-14,2026-03-24,Yes,Career growth,63500,13,4,4,No,30,1,30
+E0356,Female,24,Engineering,Software Engineer,L1,Pune,Hybrid,2025-02-20,2025-08-12,Yes,Better pay elsewhere,60500,15.1,5,3,Yes,1,1,34
+E0357,Male,29,Sales,Sales Executive,L1,Gurugram,Hybrid,2022-08-25,2025-09-26,Yes,Better pay elsewhere,40000,12.1,3,1,Yes,12,1,5
+E0358,Male,31,Engineering,Software Engineer,L1,Bengaluru,Hybrid,2019-07-02,,No,,57500,11.5,4,3,No,10,1,25
+E0359,Male,23,Finance,Accounts Executive,L1,Pune,Office,2024-09-29,,No,,43500,7.3,3,4,No,2,1,13
+E0360,Female,35,Customer Support,Senior Support Associate,L3,Bengaluru,Office,2026-01-14,,No,,70000,6.4,3,2,No,8,0,19
+E0361,Male,24,Engineering,Software Engineer,L1,Gurugram,Hybrid,2023-09-08,,No,,61000,7.5,1,3,No,14,0,20
+E0362,Female,31,Engineering,QA Engineer,L1,Bengaluru,Hybrid,2021-06-05,,No,,67500,16.1,5,2,Yes,27,1,33
+E0363,Male,28,Finance,Financial Analyst,L2,Gurugram,Office,2023-01-23,,No,,84000,12.1,4,4,No,17,0,32
+E0364,Male,28,Engineering,Software Engineer,L1,Hyderabad,Hybrid,2019-06-09,,No,,62000,11.6,3,4,No,6,1,40
+E0365,Female,29,HR,HR Executive,L1,Gurugram,Hybrid,2023-04-16,2025-06-19,Yes,Work-life balance,43500,9.6,2,1,Yes,24,1,7
+E0366,Female,23,Engineering,Software Engineer,L1,Gurugram,Hybrid,2025-12-07,2026-02-25,Yes,Relocation,73000,6.8,2,3,Yes,13,0,12
+E0367,Female,37,Sales,Account Manager,L3,Gurugram,Hybrid,2016-11-23,2026-01-30,Yes,Better pay elsewhere,77000,11.3,3,3,No,16,3,23
+E0368,Male,40,Finance,Finance Manager,L4,Bengaluru,Hybrid,2018-07-14,2024-05-02,Yes,Higher studies,128000,8.8,3,3,No,4,3,16
+E0369,Male,30,Data & Analytics,Data Analyst,L2,Hyderabad,Hybrid,2020-09-04,2025-04-14,Yes,Terminated,99000,9.5,1,2,Yes,20,0,31
+E0370,Prefer not to say,23,Finance,Financial Analyst,L1,Pune,Office,2025-10-28,,No,,57500,9.3,4,3,No,7,0,38
+E0371,Female,29,Customer Support,Support Associate,L2,Pune,Office,2024-06-21,,No,,45500,10.5,3,1,No,10,1,18
+E0372,Male,25,Engineering,Software Engineer,L1,Pune,Office,2022-11-07,,No,,74000,8,3,4,No,8,1,25
+E0373,Female,30,Engineering,QA Engineer,L2,Hyderabad,Hybrid,2021-10-20,,No,,87000,11.8,4,1,No,23,3,5
+E0374,Female,27,Engineering,Software Engineer,L1,Gurugram,Remote,2023-02-20,,No,,71500,11.5,3,3,No,19,1,35
+E0375,Male,45,Marketing,Marketing Manager,L4,Bengaluru,Office,2017-03-03,,No,,128000,9.2,3,2,No,13,2,26
+E0376,Male,25,Sales,Sales Executive,L1,Gurugram,Remote,2023-12-14,,No,,38500,7.4,2,2,No,7,2,23
+E0377,Female,28,Engineering,DevOps Engineer,L2,Bengaluru,Hybrid,2020-09-20,2025-05-17,Yes,Manager issues,100000,7.3,3,4,No,17,4,11
+E0378,Male,30,Customer Support,Senior Support Associate,L3,Bengaluru,Office,2019-04-16,2025-11-12,Yes,Manager issues,70000,11.1,4,3,No,22,0,15
+E0379,Female,29,Engineering,QA Engineer,L1,Pune,Office,2026-01-07,2026-03-10,Yes,Better pay elsewhere,74000,12.8,3,4,No,14,0,20
+E0380,Male,32,Marketing,Content Specialist,L3,Gurugram,Hybrid,2018-04-02,,No,,83000,6.4,2,2,Yes,16,1,41
+E0381,Female,38,Engineering,Engineering Manager,L3,Gurugram,Hybrid,2020-09-24,,No,,144500,7.5,3,4,No,9,0,34
+E0382,Female,26,Sales,Sales Executive,L1,Pune,Hybrid,2023-05-19,,No,,38500,10.5,4,4,No,19,2,37
+E0383,Female,26,Customer Support,Support Associate,L1,Hyderabad,Office,2026-02-23,,No,,24500,14.1,4,4,No,12,0,27
+E0384,Male,34,Data & Analytics,Analytics Manager,L3,Bengaluru,Hybrid,2018-02-26,2025-01-31,Yes,Better pay elsewhere,144500,12.2,3,1,No,5,0,16
+E0385,Male,43,Customer Support,Team Lead,L4,Pune,Office,2021-10-19,2026-03-27,Yes,Manager issues,76000,13.2,4,4,Yes,21,0,31
+E0386,Female,29,Engineering,Software Engineer,L2,Gurugram,Office,2024-10-06,,No,,86500,4.7,1,3,No,15,1,10
+E0387,Female,34,HR,Recruiter,L2,Bengaluru,Office,2020-04-23,,No,,55000,9.6,3,4,No,23,3,2
+E0388,Female,30,Engineering,DevOps Engineer,L2,Gurugram,Office,2022-10-24,2025-03-01,Yes,Terminated,112500,2.9,1,3,No,15,1,27
+E0389,Male,29,Engineering,Software Engineer,L1,Hyderabad,Hybrid,2018-09-05,,No,,56000,11.5,3,3,No,27,0,10
+E0390,Female,22,Engineering,Software Engineer,L1,Bengaluru,Office,2025-11-10,,No,,72500,8.2,5,3,No,17,0,18
+E0391,Male,34,Engineering,DevOps Engineer,L2,Bengaluru,Office,2022-05-27,,No,,115000,6.7,3,3,Yes,19,2,1
+E0392,Female,27,Customer Support,Support Associate,L2,Hyderabad,Office,2024-01-26,2026-03-16,Yes,Career growth,49500,5.9,2,4,No,16,2,20
+E0393,Male,24,Customer Support,Support Associate,L1,Hyderabad,Office,2025-11-08,,No,,32000,13.5,3,4,Yes,17,0,30
+E0394,Male,31,Data & Analytics,Data Engineer,L2,Bengaluru,Hybrid,2023-10-04,,No,,78000,13.3,5,2,No,7,0,10
+E0395,Female,37,Engineering,DevOps Engineer,L2,Hyderabad,Office,2021-01-25,,No,,82500,12.7,4,4,No,13,0,29
+E0396,Female,25,HR,Recruiter,L1,Bengaluru,Remote,2022-05-28,,No,,47500,5.5,3,2,No,15,1,48
+E0397,Male,21,Engineering,Software Engineer,L1,Pune,Hybrid,2026-02-15,,No,,61000,7.9,3,2,Yes,21,0,29
+E0398,Female,26,Sales,Sales Executive,L2,Pune,Office,2024-04-25,,No,,61500,7.5,4,1,No,1,1,23
+E0399,Male,36,Engineering,QA Engineer,L2,Gurugram,Hybrid,2026-02-05,,No,,98000,9.4,5,2,Yes,4,0,15
+E0400,Female,26,Customer Support,Support Associate,L1,Pune,Office,2023-12-18,2025-07-14,Yes,Better pay elsewhere,31000,9.8,3,4,No,6,1,18
+E0401,Female,29,Marketing,Content Specialist,L1,Bengaluru,Hybrid,2019-08-03,,No,,40000,8.1,3,4,Yes,22,2,18
+E0402,Female,30,Customer Support,Support Associate,L2,Pune,Hybrid,2025-08-30,,No,,44500,10.2,4,1,Yes,32,0,6
+E0403,Female,27,HR,HR Executive,L1,Pune,Hybrid,2024-08-29,2025-11-16,Yes,Better pay elsewhere,35000,10,4,2,No,16,1,28
+E0404,Male,27,Customer Support,Support Associate,L2,Bengaluru,Office,2023-04-30,,No,,51000,7.2,3,4,No,19,0,32
+E0405,Male,40,Marketing,Marketing Manager,L3,Gurugram,Remote,2020-07-03,,No,,95500,12.3,3,4,No,26,1,24
+E0406,Male,27,Engineering,Software Engineer,L1,Pune,Office,2024-07-29,2024-11-16,Yes,Better pay elsewhere,72000,4.6,2,2,No,16,1,15
+E0407,Female,26,Customer Support,Support Associate,L1,Bengaluru,Office,2022-03-31,2025-09-07,Yes,Manager issues,25000,9,2,4,Yes,19,1,6
+E0408,Female,27,Sales,Sales Executive,L1,Bengaluru,Hybrid,2025-11-09,,No,,49500,10.8,3,4,No,12,0,20
+E0409,Male,31,HR,Recruiter,L3,Hyderabad,Office,2019-08-20,,No,,92500,5.4,1,2,No,13,2,28
+E0410,Male,28,Customer Support,Senior Support Associate,L1,Bengaluru,Hybrid,2020-01-27,,No,,26500,11.4,4,3,No,1,1,28
+E0411,Male,23,Engineering,Software Engineer,L1,Hyderabad,Office,2025-11-19,,No,,65000,10.5,4,3,No,3,0,9
+E0412,Female,29,Customer Support,Senior Support Associate,L2,Pune,Office,2018-08-05,2026-01-26,Yes,Better pay elsewhere,39000,11.5,3,3,No,1,2,9
+E0413,Male,27,Customer Support,Support Associate,L1,Bengaluru,Office,2021-11-18,2025-05-06,Yes,Work-life balance,25000,3.6,2,2,Yes,17,2,11
+E0414,Male,26,Sales,Sales Executive,L2,Hyderabad,Remote,2024-06-19,,No,,63000,7.8,5,4,No,15,1,5
+E0415,Female,22,Marketing,Marketing Executive,L1,Bengaluru,Hybrid,2025-10-27,,No,,45500,12.7,5,4,No,10,0,24
+E0416,Female,31,Finance,Accounts Executive,L2,Hyderabad,Hybrid,2018-05-15,,No,,90000,11.4,4,3,No,4,0,0
+E0417,Male,32,HR,Recruiter,L3,Pune,Hybrid,2017-12-12,2025-04-09,Yes,Health/family,99500,7.1,3,2,No,29,3,10
+E0418,Prefer not to say,28,Engineering,Software Engineer,L1,Gurugram,Hybrid,2022-06-06,,No,,66500,11.8,3,3,No,7,2,26
+E0419,Female,24,Customer Support,Support Associate,L1,Pune,Office,2025-09-06,2025-12-10,Yes,Career growth,25500,11.7,4,2,No,18,0,18
+E0420,Female,33,Engineering,Software Engineer,L2,Hyderabad,Hybrid,2023-05-20,,No,,109500,11.1,3,1,No,17,0,23
+E0421,Male,27,Marketing,Marketing Executive,L1,Hyderabad,Hybrid,2023-12-11,,No,,39000,14.8,4,3,No,13,2,31
+E0422,Female,23,Sales,Sales Executive,L1,Bengaluru,Hybrid,2024-10-21,2026-02-25,Yes,Relocation,36000,11.2,3,2,No,9,1,23
+E0423,Female,25,Marketing,Marketing Executive,L1,Hyderabad,Office,2024-11-27,,No,,46000,11.6,5,3,No,1,1,32
+E0424,Female,30,Marketing,Content Specialist,L2,Hyderabad,Hybrid,2021-05-30,,No,,79000,11.8,2,2,Yes,15,3,28
+E0425,Male,30,Customer Support,Support Associate,L2,Bengaluru,Office,2024-08-12,,No,,45500,15.4,4,4,No,28,0,25
+E0426,Male,33,Marketing,Marketing Executive,L2,Gurugram,Hybrid,2019-01-30,,No,,71500,9,4,4,No,22,0,19
+E0427,Male,38,Customer Support,Team Lead,L4,Gurugram,Hybrid,2018-09-20,,No,,70500,6.7,3,4,Yes,11,2,26
+E0428,Female,31,Engineering,Software Engineer,L2,Gurugram,Office,2020-03-04,2025-01-01,Yes,Better pay elsewhere,98500,9.1,4,1,No,12,1,27
+E0429,Female,31,Finance,Accounts Executive,L1,Gurugram,Office,2017-04-29,,No,,53000,5.5,1,3,No,24,0,9
+E0430,Female,36,Sales,Account Manager,L3,Gurugram,Hybrid,2020-02-20,,No,,92000,9.7,3,4,No,7,2,23
+E0431,Female,25,Sales,Sales Executive,L1,Bengaluru,Hybrid,2025-08-15,,No,,44000,6.6,3,4,No,1,0,17
+E0432,Male,23,Customer Support,Support Associate,L1,Bengaluru,Office,2025-04-30,,No,,24000,13,3,4,Yes,31,0,7
+E0433,Male,29,Engineering,QA Engineer,L2,Pune,Remote,2019-08-05,,No,,93500,2.5,3,2,Yes,17,2,42
+E0434,Female,40,Customer Support,Team Lead,L4,Bengaluru,Office,2025-10-29,,No,,68500,8.9,2,3,No,14,0,26
+E0435,Male,30,Customer Support,Senior Support Associate,L3,Gurugram,Office,2020-02-09,2025-07-04,Yes,Work-life balance,52000,11.9,4,3,Yes,16,1,4
+E0436,Female,25,Finance,Accounts Executive,L1,Bengaluru,Office,2025-02-12,2025-09-04,Yes,Better pay elsewhere,43500,7.9,3,2,Yes,17,1,24
+E0437,Male,30,Engineering,Software Engineer,L1,Hyderabad,Hybrid,2025-09-11,,No,,61500,5.4,2,1,No,2,0,8
+E0438,Male,34,Engineering,Software Engineer,L2,Gurugram,Remote,2022-03-04,2025-03-31,Yes,Better pay elsewhere,91000,7.5,3,2,Yes,11,0,31
+E0439,Male,23,Customer Support,Support Associate,L1,Pune,Hybrid,2025-04-12,2025-08-31,Yes,Terminated,25000,6.1,2,4,Yes,16,0,24
+E0440,Male,28,Engineering,QA Engineer,L1,Bengaluru,Hybrid,2021-02-02,,No,,56500,14.8,4,3,No,10,0,41
+E0441,Male,39,Customer Support,Support Associate,L2,Pune,Office,2025-02-16,2025-07-03,Yes,Better pay elsewhere,39000,10.8,5,3,No,27,0,28
+E0442,Male,27,Engineering,Software Engineer,L1,Gurugram,Hybrid,2022-10-29,2025-10-20,Yes,Better pay elsewhere,63000,11.6,5,4,No,7,3,17
+E0443,Prefer not to say,40,Sales,Account Manager,L3,Hyderabad,Hybrid,2019-10-21,,No,,75500,4.9,2,2,Yes,17,1,15
+E0444,Female,28,Engineering,Software Engineer,L1,Hyderabad,Hybrid,2023-09-28,,No,,61500,8.7,3,4,No,15,2,15
+E0445,Male,40,Data & Analytics,Data Analyst,L2,Bengaluru,Office,2025-05-05,,No,,87000,10.2,3,1,Yes,18,0,8
+E0446,Male,31,Customer Support,Senior Support Associate,L2,Bengaluru,Office,2026-01-09,,No,,49000,4.8,2,2,No,10,0,29
+E0447,Male,37,Sales,Sales Executive,L2,Hyderabad,Hybrid,2018-04-05,,No,,58500,10.8,3,1,No,21,1,10
+E0448,Female,27,Sales,Sales Executive,L1,Pune,Office,2024-06-28,,No,,48500,13.5,4,3,No,15,1,39
+E0449,Male,28,Engineering,Software Engineer,L2,Gurugram,Hybrid,2022-08-07,,No,,107500,15.1,5,3,Yes,22,3,29
+E0450,Male,34,Sales,Account Manager,L3,Hyderabad,Office,2021-06-21,,No,,86500,9.9,4,4,No,29,4,11
+E0451,Male,29,Sales,Sales Executive,L1,Gurugram,Remote,2023-02-15,,No,,47500,10.4,4,1,No,28,3,12
+E0452,Male,27,Engineering,DevOps Engineer,L2,Hyderabad,Hybrid,2021-05-30,,No,,88000,9.1,3,3,Yes,9,1,51
+E0453,Male,23,Customer Support,Support Associate,L1,Gurugram,Office,2025-08-22,,No,,26500,10,3,2,Yes,15,0,8
+E0454,Female,23,Sales,Sales Executive,L1,Hyderabad,Remote,2026-01-12,,No,,42000,17.7,4,3,Yes,16,0,26
+E0455,Male,31,Engineering,Software Engineer,L1,Pune,Hybrid,2022-02-26,,No,,64500,9.2,5,2,No,17,1,27
+E0456,Male,25,HR,HR Executive,L1,Gurugram,Office,2025-09-12,,No,,44500,9.8,3,2,No,22,0,12
+E0457,Female,31,Engineering,Software Engineer,L1,Bengaluru,Office,2017-02-15,,No,,56500,9.9,3,3,Yes,11,2,37
+E0458,Male,25,Sales,Sales Executive,L2,Gurugram,Office,2022-11-11,,No,,67000,2.1,1,1,Yes,16,1,38
+E0459,Male,27,Engineering,Software Engineer,L1,Hyderabad,Hybrid,2024-07-09,2024-10-26,Yes,Better pay elsewhere,62500,9,3,2,No,17,1,21
+E0460,Female,34,Customer Support,Support Associate,L2,Bengaluru,Hybrid,2023-05-09,,No,,39000,14.7,5,2,No,14,0,27
+E0461,Female,32,Customer Support,Support Associate,L2,Gurugram,Office,2018-10-01,,No,,41000,9.6,3,2,No,7,2,1
+E0462,Male,30,Finance,Accounts Executive,L2,Pune,Office,2020-10-13,,No,,79500,11.2,3,4,No,1,2,23
+E0463,Male,27,Sales,Sales Executive,L2,Pune,Hybrid,2023-07-06,,No,,55500,16.1,5,3,No,14,2,16
+E0464,Male,39,Sales,Account Manager,L3,Bengaluru,Hybrid,2017-06-04,,No,,104000,12.6,4,3,Yes,21,0,36
+E0465,Female,30,Engineering,Software Engineer,L1,Bengaluru,Hybrid,2025-07-27,,No,,56000,12.4,3,4,No,14,0,14
+E0466,Male,32,Customer Support,Support Associate,L1,Pune,Office,2019-08-24,2025-01-19,Yes,Terminated,33000,10.2,4,4,No,10,2,29
+E0467,Male,21,Engineering,DevOps Engineer,L1,Pune,Office,2026-01-31,2026-03-24,Yes,Higher studies,54000,10.4,3,2,Yes,3,0,9
+E0468,Female,28,Customer Support,Senior Support Associate,L2,Pune,Office,2025-08-29,,No,,44500,9.9,3,3,No,13,0,22
+E0469,Male,41,Engineering,Engineering Manager,L4,Gurugram,Hybrid,2016-06-01,,No,,140000,7.3,2,4,No,5,2,6
+E0470,Male,34,Sales,Sales Executive,L2,Bengaluru,Remote,2021-02-28,2025-08-12,Yes,Career growth,75500,6.9,1,2,Yes,13,1,30
+E0471,Male,26,Data & Analytics,Data Engineer,L1,Bengaluru,Hybrid,2021-08-17,,No,,60000,12.5,3,3,No,20,4,29
+E0472,Male,29,Marketing,Marketing Executive,L1,Bengaluru,Office,2021-06-21,,No,,48500,5.2,2,2,No,13,2,29
+E0473,Female,26,Customer Support,Support Associate,L1,Bengaluru,Office,2026-01-05,2026-03-20,Yes,Work-life balance,33500,7.8,3,3,Yes,9,0,21
+E0474,Male,43,Marketing,Marketing Manager,L4,Bengaluru,Hybrid,2021-08-28,,No,,113500,9.8,3,2,No,2,2,41
+E0475,Male,31,Customer Support,Senior Support Associate,L2,Bengaluru,Office,2017-01-22,,No,,49500,4.6,1,4,Yes,10,3,20
+E0476,Prefer not to say,24,Data & Analytics,Data Analyst,L1,Pune,Hybrid,2025-07-15,,No,,51000,6.9,1,3,No,12,0,23
+E0477,Male,31,Sales,Sales Executive,L2,Bengaluru,Hybrid,2023-03-29,,No,,66000,12.3,4,4,No,4,1,36
+E0478,Female,25,Finance,Accounts Executive,L1,Hyderabad,Remote,2023-02-27,,No,,55000,8.9,3,2,No,17,2,0
+E0479,Male,35,Engineering,Software Engineer,L1,Pune,Hybrid,2023-12-03,2024-06-11,Yes,Work-life balance,65500,9,2,3,No,1,2,24
+E0480,Female,37,Engineering,DevOps Engineer,L2,Gurugram,Office,2020-12-29,,No,,83000,11.3,4,1,No,21,0,41
+E0481,Male,36,Sales,Sales Manager,L3,Pune,Hybrid,2025-06-20,,No,,88500,7,3,2,Yes,11,0,13
+E0482,Male,35,Engineering,Software Engineer,L2,Hyderabad,Hybrid,2021-09-08,2025-07-15,Yes,Better pay elsewhere,110500,7.3,3,4,No,1,3,25
+E0483,Male,31,Customer Support,Support Associate,L2,Pune,Office,2024-01-23,2025-01-17,Yes,Health/family,50000,17.3,4,1,No,12,2,7
+E0484,Female,35,Customer Support,Team Lead,L3,Bengaluru,Office,2019-05-03,,No,,61500,6.8,4,2,Yes,11,2,17
+E0485,Male,28,Engineering,Software Engineer,L1,Bengaluru,Hybrid,2020-03-11,,No,,58500,12.5,3,1,No,12,2,13
+E0486,Male,28,Engineering,Software Engineer,L1,Gurugram,Hybrid,2022-06-27,,No,,73000,12.1,4,3,No,17,1,12
+E0487,Male,21,Engineering,Software Engineer,L1,Hyderabad,Hybrid,2026-02-05,,No,,54000,9.7,3,3,No,7,0,6
+E0488,Male,28,HR,HR Executive,L1,Bengaluru,Remote,2021-07-12,,No,,46000,7.7,2,3,No,16,2,27
+E0489,Female,39,Marketing,Marketing Manager,L4,Bengaluru,Office,2019-08-11,,No,,102000,13.1,3,3,Yes,15,3,14
+E0490,Male,31,HR,HR Executive,L1,Bengaluru,Office,2023-11-08,2025-10-17,Yes,Career growth,47000,6.2,1,3,No,34,1,19
+E0491,Female,32,Marketing,Content Specialist,L2,Pune,Hybrid,2023-11-20,2025-07-20,Yes,Health/family,76500,12.5,4,2,No,23,1,31
+E0492,Male,30,Finance,Accounts Executive,L2,Pune,Remote,2025-09-15,,No,,84500,10.4,3,4,No,1,0,21
+E0493,Female,31,Marketing,Content Specialist,L1,Bengaluru,Hybrid,2018-04-27,,No,,52000,15.2,4,3,Yes,9,1,41
+E0494,Male,29,Sales,Sales Executive,L2,Bengaluru,Hybrid,2024-07-18,,No,,68500,5.5,3,3,No,13,1,25
+E0495,Male,44,Sales,Account Manager,L4,Pune,Hybrid,2018-06-28,,No,,95000,11,4,3,No,6,2,15
+E0496,Female,26,Engineering,Software Engineer,L1,Pune,Hybrid,2024-09-20,,No,,65500,10.7,3,3,No,1,1,33
+E0497,Male,39,Customer Support,Support Associate,L2,Bengaluru,Hybrid,2016-05-09,,No,,46000,10.3,3,2,No,12,0,29
+E0498,Male,35,Engineering,Software Engineer,L2,Bengaluru,Hybrid,2019-07-26,2025-04-04,Yes,Manager issues,101000,5.9,3,2,No,22,2,18
+E0499,Male,26,Marketing,Marketing Executive,L1,Bengaluru,Hybrid,2021-11-14,,No,,47500,15.8,5,2,No,15,0,6
+E0500,Male,39,Sales,Sales Manager,L4,Pune,Office,2019-01-07,,No,,131500,12.1,5,1,No,3,0,0
+E0501,Female,26,Engineering,Software Engineer,L1,Pune,Hybrid,2022-08-10,,No,,56000,11,5,1,No,17,3,25
+E0502,Male,25,Customer Support,Support Associate,L1,Hyderabad,Office,2024-12-24,2025-03-23,Yes,Health/family,29000,4.5,2,1,No,24,1,26
+E0503,Female,33,Marketing,Marketing Executive,L2,Pune,Hybrid,2025-03-14,,No,,67500,11.3,3,3,No,12,1,24
+E0504,Male,26,Engineering,Software Engineer,L1,Gurugram,Hybrid,2021-09-24,2024-09-23,Yes,Health/family,56000,11,4,4,No,14,4,24
+E0505,Female,29,Marketing,Content Specialist,L1,Gurugram,Hybrid,2026-01-23,,No,,53500,14.8,4,2,No,6,0,28
+E0506,Male,27,Engineering,DevOps Engineer,L2,Gurugram,Office,2023-03-25,2025-03-10,Yes,Terminated,91500,7.6,2,1,Yes,21,1,12
+E0507,Male,34,Engineering,QA Engineer,L2,Pune,Hybrid,2022-12-16,,No,,91000,9,3,3,No,21,1,33
+E0508,Female,24,Engineering,Software Engineer,L2,Pune,Office,2023-10-22,2025-05-19,Yes,Higher studies,103500,9.7,2,2,Yes,14,0,0
+E0509,Female,34,Customer Support,Senior Support Associate,L2,Bengaluru,Office,2017-12-10,,No,,40000,9.6,3,4,No,5,3,42
+E0510,Male,29,Sales,Sales Executive,L2,Bengaluru,Hybrid,2019-10-07,,No,,56500,6.8,2,3,No,5,1,29
+E0511,Male,42,Engineering,QA Engineer,L3,Gurugram,Office,2024-11-05,,No,,114500,8.2,4,3,No,6,0,26
+E0512,Male,37,Engineering,Engineering Manager,L3,Gurugram,Hybrid,2023-03-24,,No,,118000,4.4,2,3,Yes,22,2,37
+E0513,Female,30,Engineering,DevOps Engineer,L2,Bengaluru,Office,2024-11-11,,No,,87500,8.4,3,4,No,16,1,10
+E0514,Male,34,Engineering,Engineering Manager,L3,Pune,Hybrid,2022-01-28,,No,,151500,11,3,4,No,15,2,39
+E0515,Female,39,Marketing,Marketing Manager,L4,Bengaluru,Hybrid,2018-09-17,,No,,135000,10.9,3,3,No,14,1,40
+E0516,Female,28,Customer Support,Support Associate,L1,Hyderabad,Hybrid,2025-05-25,,No,,32000,11.7,4,4,No,16,0,30
+E0517,Male,33,Sales,Sales Executive,L1,Pune,Office,2024-07-05,,No,,48000,11.1,4,3,No,20,1,33
+E0518,Male,30,Customer Support,Support Associate,L1,Bengaluru,Office,2024-12-18,,No,,30000,15.2,4,2,No,16,1,41
+E0519,Male,29,Engineering,QA Engineer,L2,Hyderabad,Hybrid,2021-07-01,2024-04-09,Yes,Relocation,84500,9.8,3,1,Yes,13,3,42
+E0520,Male,29,Engineering,Software Engineer,L1,Bengaluru,Office,2025-11-26,,No,,67000,13.9,4,2,No,15,0,19
+E0521,Male,36,HR,HR Manager,L3,Bengaluru,Office,2017-04-02,,No,,92000,6.9,3,4,No,5,3,38
+E0522,Female,28,Sales,Sales Executive,L1,Hyderabad,Hybrid,2020-08-26,,No,,45500,9.8,4,4,No,30,4,15
+E0523,Male,40,Sales,Account Manager,L3,Hyderabad,Office,2026-02-21,,No,,93500,8.7,3,1,No,8,0,26
+E0524,Female,37,Customer Support,Support Associate,L2,Bengaluru,Office,2021-03-22,,No,,50000,14,3,3,No,21,3,10
+E0525,Female,29,Sales,Sales Executive,L1,Gurugram,Hybrid,2024-10-28,,No,,47500,8.1,3,2,No,2,1,40
+E0526,Female,40,Customer Support,Team Lead,L3,Bengaluru,Office,2024-09-27,,No,,59500,12.1,3,4,No,14,1,23
+E0527,Male,29,Marketing,Content Specialist,L2,Pune,Hybrid,2021-10-01,,No,,70500,11.1,5,3,No,8,1,0
+E0528,Female,29,Finance,Accounts Executive,L1,Pune,Office,2018-10-10,2025-12-25,Yes,Better pay elsewhere,46500,11.9,3,2,No,22,1,11
+E0529,Male,28,Customer Support,Senior Support Associate,L2,Bengaluru,Office,2020-06-28,2024-11-07,Yes,Better pay elsewhere,42500,12.6,3,4,No,9,2,0
+E0530,Male,33,Customer Support,Senior Support Associate,L2,Bengaluru,Office,2025-11-11,,No,,39500,10.3,3,3,Yes,13,0,12
+E0531,Male,43,Engineering,Engineering Manager,L3,Pune,Office,2023-08-20,,No,,135000,9.2,2,4,Yes,14,2,3
+E0532,Female,31,Sales,Sales Manager,L3,Gurugram,Hybrid,2017-10-04,,No,,86000,13.2,4,3,No,2,0,29
+E0533,Male,27,Finance,Accounts Executive,L2,Gurugram,Hybrid,2021-11-09,,No,,92000,6.5,2,3,No,4,4,14
+E0534,Female,28,Finance,Accounts Executive,L2,Gurugram,Remote,2019-11-02,,No,,71500,6.3,2,3,No,24,5,46
+E0535,Female,29,Customer Support,Support Associate,L1,Bengaluru,Office,2018-04-15,2025-08-08,Yes,Better pay elsewhere,25000,7.9,4,3,No,21,4,15
+E0536,Male,31,Data & Analytics,Data Analyst,L1,Bengaluru,Remote,2019-07-15,,No,,63000,10.4,3,3,No,16,1,17
+E0537,Female,29,Customer Support,Support Associate,L1,Bengaluru,Office,2025-04-16,2025-12-24,Yes,Career growth,25500,7.1,3,2,Yes,16,0,18
+E0538,Female,27,Customer Support,Support Associate,L1,Pune,Office,2025-01-04,,No,,32500,8.6,2,1,No,5,1,23
+E0539,Female,31,Customer Support,Support Associate,L1,Hyderabad,Office,2016-07-06,,No,,31500,10.6,4,3,No,6,1,28
+E0540,Male,23,Engineering,Software Engineer,L1,Gurugram,Hybrid,2025-06-28,2026-03-05,Yes,Work-life balance,71500,7.9,2,2,Yes,14,0,18
+E0541,Female,34,Data & Analytics,Data Analyst,L1,Bengaluru,Hybrid,2019-09-18,,No,,59500,9.8,4,4,No,17,1,6
+E0542,Female,30,Sales,Sales Executive,L1,Hyderabad,Hybrid,2018-09-21,2025-06-30,Yes,Relocation,43500,6.2,1,3,No,12,1,18
+E0543,Female,34,Engineering,QA Engineer,L2,Hyderabad,Office,2023-11-01,2026-01-21,Yes,Better pay elsewhere,105000,10.5,3,4,No,14,2,26
+E0544,Male,28,Customer Support,Support Associate,L2,Bengaluru,Office,2022-05-06,2024-12-23,Yes,Relocation,51500,7.5,3,4,Yes,8,3,42
+E0545,Male,47,Engineering,Engineering Manager,L3,Pune,Office,2020-11-18,,No,,136500,12.9,4,3,No,8,3,30
+E0546,Male,25,Finance,Accounts Executive,L1,Gurugram,Office,2025-07-14,,No,,58000,11.3,3,2,No,19,0,33
+E0547,Male,41,Sales,Account Manager,L4,Pune,Hybrid,2019-04-23,,No,,99000,9.3,3,3,No,14,0,4
+E0548,Female,29,Engineering,DevOps Engineer,L3,Bengaluru,Remote,2019-11-02,2026-03-07,Yes,Career growth,135000,12.3,4,1,Yes,2,1,31
+E0549,Male,30,Customer Support,Support Associate,L1,Hyderabad,Office,2020-04-27,2025-12-24,Yes,Work-life balance,29000,10.6,4,3,Yes,1,1,7
+E0550,Male,30,Engineering,Software Engineer,L1,Gurugram,Hybrid,2017-06-12,,No,,70000,11.8,4,3,No,13,3,0
+E0551,Male,29,Customer Support,Senior Support Associate,L1,Hyderabad,Office,2023-11-25,,No,,28000,12.9,4,3,Yes,18,1,28
+E0552,Male,27,Sales,Sales Executive,L1,Bengaluru,Hybrid,2024-12-01,2025-10-17,Yes,Career growth,42000,11.3,3,2,No,15,1,35
+E0553,Male,28,Engineering,Software Engineer,L1,Hyderabad,Hybrid,2019-04-20,,No,,57500,8.5,3,2,Yes,15,2,0
+E0554,Female,40,Engineering,DevOps Engineer,L3,Pune,Office,2023-06-09,,No,,113000,11.9,5,3,No,24,2,29
+E0555,Female,24,Sales,Sales Executive,L1,Pune,Hybrid,2024-05-20,,No,,42000,9.9,5,2,Yes,29,1,17
+E0556,Male,34,Engineering,DevOps Engineer,L2,Pune,Hybrid,2017-09-19,,No,,88000,12,3,4,No,7,3,0
+E0557,Male,24,Sales,Sales Executive,L1,Pune,Remote,2025-09-30,,No,,38000,7.4,2,2,No,13,0,16
+E0558,Male,29,Marketing,Marketing Executive,L2,Gurugram,Hybrid,2021-09-30,,No,,76000,7.3,3,4,No,1,4,30
+E0559,Male,36,Engineering,Software Engineer,L1,Bengaluru,Office,2022-01-26,,No,,67500,9.9,3,4,Yes,17,4,38
+E0560,Male,28,HR,Recruiter,L1,Pune,Office,2022-09-07,,No,,39000,12.4,4,4,No,14,3,21
+E0561,Male,25,Customer Support,Support Associate,L1,Bengaluru,Hybrid,2025-12-11,,No,,24500,10.4,4,3,No,3,0,16
+E0562,Male,39,Engineering,DevOps Engineer,L3,Bengaluru,Office,2019-03-13,,No,,141500,11.3,5,3,No,13,2,37
+E0563,Male,32,Sales,Sales Executive,L2,Gurugram,Hybrid,2017-10-27,,No,,65000,10.9,4,4,Yes,23,2,17
+E0564,Male,30,Engineering,Software Engineer,L2,Gurugram,Office,2019-12-24,2025-07-29,Yes,Career growth,85500,13.9,4,2,Yes,18,2,19
+E0565,Male,21,Engineering,Software Engineer,L1,Pune,Remote,2026-02-22,,No,,71500,10.3,3,3,No,33,0,29
+E0566,Male,22,Engineering,Software Engineer,L1,Hyderabad,Hybrid,2025-03-31,,No,,66000,6.5,3,4,No,15,1,16
+E0567,Male,28,Sales,Sales Executive,L1,Gurugram,Office,2019-12-09,,No,,46000,7.7,3,1,No,23,2,26
+E0568,Male,30,Engineering,Software Engineer,L2,Pune,Hybrid,2020-02-12,,No,,97500,11.2,4,4,No,13,3,35
+E0569,Male,34,Customer Support,Senior Support Associate,L2,Pune,Office,2026-02-14,,No,,43500,8.1,3,1,No,20,0,43
+E0570,Female,30,Data & Analytics,Data Engineer,L2,Pune,Office,2023-05-15,,No,,92000,9.6,3,4,No,16,2,13
+E0571,Male,27,Marketing,Marketing Executive,L1,Gurugram,Hybrid,2020-07-14,,No,,47500,6.5,2,3,No,11,2,22
+E0572,Female,31,Marketing,Content Specialist,L2,Bengaluru,Office,2020-02-17,,No,,63000,8.5,3,1,No,14,2,31
+E0573,Male,24,Engineering,Software Engineer,L1,Hyderabad,Hybrid,2023-06-19,2024-06-15,Yes,Career growth,73000,11.3,3,4,Yes,1,1,11
+E0574,Female,36,Engineering,DevOps Engineer,L3,Hyderabad,Office,2025-03-05,,No,,154500,6.7,3,3,No,7,1,9
+E0575,Male,25,Customer Support,Support Associate,L1,Bengaluru,Office,2023-04-16,2025-09-04,Yes,Career growth,33000,6.2,3,3,No,9,2,43
+E0576,Female,31,Data & Analytics,Data Engineer,L2,Bengaluru,Hybrid,2022-07-18,2024-11-03,Yes,Health/family,99500,9.2,4,1,No,10,3,16
+E0577,Female,31,Engineering,DevOps Engineer,L3,Hyderabad,Hybrid,2023-07-06,,No,,117500,9.8,3,4,No,19,2,25
+E0578,Male,21,Customer Support,Support Associate,L1,Bengaluru,Office,2026-01-30,,No,,30000,11.2,4,2,No,16,0,20
+E0579,Male,32,Engineering,Software Engineer,L2,Hyderabad,Hybrid,2020-01-23,,No,,88500,10.5,3,3,Yes,5,2,2
+E0580,Female,32,Engineering,QA Engineer,L2,Bengaluru,Hybrid,2017-03-20,,No,,110000,9.8,3,1,No,14,2,21
+E0581,Male,31,Finance,Financial Analyst,L2,Pune,Hybrid,2020-11-02,,No,,83000,13.1,4,1,No,22,0,26
+E0582,Male,27,Customer Support,Support Associate,L1,Pune,Hybrid,2021-08-04,,No,,27000,6.4,1,3,No,9,1,33
+E0583,Prefer not to say,34,Engineering,Software Engineer,L2,Pune,Office,2016-07-25,2024-04-17,Yes,Career growth,111000,10.6,3,3,No,22,3,36
+E0584,Male,24,Sales,Sales Executive,L1,Pune,Hybrid,2024-12-08,2026-03-02,Yes,Higher studies,37000,5.9,3,2,No,15,0,39
+E0585,Female,29,Engineering,Software Engineer,L2,Bengaluru,Remote,2021-03-18,,No,,105000,6.8,3,3,No,9,2,10
+E0586,Female,22,Finance,Accounts Executive,L1,Bengaluru,Office,2025-05-11,,No,,52500,7.3,3,2,No,10,0,33
+E0587,Male,30,Engineering,Software Engineer,L2,Hyderabad,Hybrid,2023-08-27,,No,,83500,13.5,3,4,No,6,2,18
+E0588,Male,30,Engineering,QA Engineer,L2,Pune,Office,2017-08-20,2025-01-13,Yes,Better pay elsewhere,97000,7.8,2,4,Yes,4,1,31
+E0589,Male,26,Customer Support,Support Associate,L1,Hyderabad,Office,2022-11-16,2024-07-17,Yes,Terminated,31500,7.5,3,3,No,15,2,18
+E0590,Male,26,Customer Support,Support Associate,L2,Bengaluru,Office,2021-09-07,,No,,43000,6.2,2,3,Yes,20,4,28
+E0591,Female,26,Customer Support,Support Associate,L1,Bengaluru,Office,2024-07-11,2025-10-01,Yes,Work-life balance,24000,8.4,3,1,Yes,13,1,7
+E0592,Male,36,Engineering,QA Engineer,L3,Bengaluru,Office,2024-08-23,,No,,156000,10.2,3,2,Yes,14,1,9
+E0593,Male,34,Marketing,Marketing Executive,L2,Hyderabad,Office,2019-04-09,2024-05-17,Yes,Career growth,77000,12,4,4,No,5,1,2
+E0594,Female,31,Engineering,Software Engineer,L2,Hyderabad,Remote,2025-11-12,,No,,95000,12.2,3,3,No,2,0,22
+E0595,Female,29,Engineering,Software Engineer,L2,Gurugram,Hybrid,2021-02-06,2025-07-10,Yes,Work-life balance,94500,8.2,3,1,No,11,1,10
+E0596,Male,28,Customer Support,Support Associate,L2,Gurugram,Office,2023-10-26,,No,,40000,6.8,3,3,No,22,2,16
+E0597,Female,30,Data & Analytics,Data Analyst,L1,Hyderabad,Hybrid,2017-05-13,,No,,67000,6.8,2,2,No,1,2,36
+E0598,Male,43,Customer Support,Team Lead,L3,Bengaluru,Hybrid,2018-06-09,,No,,64500,0,1,1,Yes,15,0,21
+E0599,Male,35,Sales,Account Manager,L3,Pune,Hybrid,2016-09-01,,No,,79500,8.8,2,4,No,13,2,20
+E0600,Male,29,Marketing,Marketing Executive,L2,Hyderabad,Office,2021-03-16,,No,,83000,9.2,3,3,No,13,3,35
+E0601,Female,24,Customer Support,Support Associate,L1,Bengaluru,Hybrid,2025-02-02,,No,,24500,8.9,2,3,No,19,1,27
+E0602,Male,28,Marketing,Marketing Executive,L1,Pune,Office,2022-10-23,,No,,54000,8.7,3,2,No,11,2,35
+E0603,Male,24,Data & Analytics,Data Analyst,L1,Pune,Hybrid,2024-02-24,2025-04-18,Yes,Better pay elsewhere,66000,9.9,2,3,Yes,1,1,14
+E0604,Female,27,Marketing,Marketing Executive,L1,Pune,Hybrid,2024-05-07,2025-09-26,Yes,Health/family,50000,9.1,2,3,No,21,1,25
+E0605,Male,34,Engineering,DevOps Engineer,L3,Pune,Hybrid,2023-05-13,,No,,130000,9.8,3,3,Yes,1,2,23
+E0606,Male,37,Sales,Account Manager,L4,Pune,Hybrid,2021-03-17,2025-09-11,Yes,Career growth,96000,12.3,3,3,No,14,4,26
+E0607,Male,24,Engineering,Software Engineer,L1,Bengaluru,Office,2025-09-14,,No,,59000,11.7,3,3,No,1,0,17
+E0608,Male,29,Customer Support,Senior Support Associate,L2,Hyderabad,Hybrid,2024-05-27,,No,,40500,13.8,3,3,No,19,1,33
+E0609,Female,33,Engineering,Engineering Manager,L3,Gurugram,Office,2023-11-19,,No,,154500,9.2,4,3,No,11,1,43
+E0610,Female,23,Engineering,Software Engineer,L1,Bengaluru,Hybrid,2025-02-22,2025-04-10,Yes,Better pay elsewhere,54500,9.8,4,2,Yes,8,1,22
+E0611,Male,26,Customer Support,Support Associate,L1,Bengaluru,Office,2021-04-24,2025-12-07,Yes,Career growth,26500,7.8,3,4,No,11,3,31
+E0612,Female,26,Sales,Sales Executive,L2,Bengaluru,Hybrid,2025-10-03,,No,,60500,16,5,3,No,34,0,24
+E0613,Male,22,Engineering,Software Engineer,L1,Bengaluru,Office,2025-08-05,,No,,59500,13.9,3,4,Yes,11,0,23
+E0614,Female,41,Engineering,Software Engineer,L2,Pune,Hybrid,2021-11-18,2024-08-31,Yes,Career growth,88500,4.7,2,4,Yes,11,1,42
+E0615,Female,35,HR,Recruiter,L2,Bengaluru,Office,2022-12-08,,No,,72500,11.5,5,4,No,14,3,8
+E0616,Female,30,Marketing,Marketing Executive,L1,Pune,Remote,2017-08-18,,No,,53000,15.4,5,4,No,26,2,3
+E0617,Female,29,Engineering,Software Engineer,L1,Gurugram,Office,2018-05-31,2025-04-06,Yes,Manager issues,70000,10.4,4,2,No,3,3,7
+E0618,Female,37,Data & Analytics,Data Engineer,L3,Gurugram,Remote,2022-03-25,,No,,128000,8.6,1,2,Yes,16,0,20
+E0619,Male,28,Customer Support,Senior Support Associate,L1,Gurugram,Office,2024-10-22,2025-01-09,Yes,Better pay elsewhere,25500,5.6,3,3,Yes,18,1,27
+E0620,Male,27,Customer Support,Support Associate,L1,Hyderabad,Hybrid,2026-01-06,2026-03-04,Yes,Better pay elsewhere,31000,11.1,3,2,No,3,0,39
+E0621,Female,28,Customer Support,Support Associate,L1,Hyderabad,Office,2021-12-21,,No,,28500,10.6,3,4,Yes,1,2,9
+E0622,Male,27,Customer Support,Support Associate,L2,Gurugram,Office,2024-11-11,,No,,49500,7.5,4,1,Yes,5,1,13
+E0623,Male,27,Engineering,Software Engineer,L1,Hyderabad,Hybrid,2021-05-03,,No,,73500,7,2,4,No,4,1,26
+E0624,Male,30,Customer Support,Support Associate,L2,Pune,Hybrid,2024-06-09,2024-09-01,Yes,Better pay elsewhere,44500,6.7,3,4,No,13,1,27
+E0625,Prefer not to say,32,Finance,Accounts Executive,L2,Pune,Hybrid,2018-03-04,,No,,83500,13.5,4,4,No,17,3,21
+E0626,Female,31,Finance,Accounts Executive,L2,Gurugram,Remote,2024-12-14,,No,,85000,7.9,2,2,No,1,1,11
+E0627,Male,28,Data & Analytics,Data Analyst,L2,Bengaluru,Office,2019-07-12,,No,,80500,11.8,3,2,No,11,0,27
+E0628,Male,21,Engineering,Software Engineer,L1,Hyderabad,Remote,2026-02-07,2026-03-24,Yes,Work-life balance,54000,8.5,3,1,No,12,0,14
+E0629,Male,38,Customer Support,Senior Support Associate,L3,Gurugram,Hybrid,2023-09-18,,No,,60500,12.9,3,3,Yes,21,2,15
+E0630,Female,29,Marketing,Marketing Executive,L2,Hyderabad,Remote,2018-08-12,,No,,72000,11.4,3,4,Yes,12,1,32
+E0631,Female,33,Engineering,Software Engineer,L2,Pune,Office,2019-03-12,2025-05-02,Yes,Work-life balance,109500,8.2,4,3,No,32,0,19
+E0632,Female,38,Engineering,Engineering Manager,L3,Bengaluru,Office,2016-11-23,,No,,122000,8.9,5,4,No,6,0,36
+E0633,Female,28,Sales,Sales Executive,L1,Hyderabad,Hybrid,2023-10-24,2025-02-25,Yes,Manager issues,47000,6.8,3,1,No,27,2,39
+E0634,Male,27,Finance,Accounts Executive,L2,Bengaluru,Remote,2023-09-02,,No,,88500,8.9,3,3,No,12,2,6
+E0635,Female,37,Engineering,Engineering Manager,L3,Bengaluru,Office,2016-11-27,,No,,132500,7.3,3,4,Yes,14,2,5
+E0636,Female,33,Marketing,Marketing Executive,L2,Gurugram,Office,2016-07-06,,No,,83000,13.1,4,3,No,19,1,21
+E0637,Female,24,Engineering,Software Engineer,L1,Bengaluru,Hybrid,2025-01-29,,No,,65500,12.7,3,4,No,20,1,17
+E0638,Male,32,Sales,Account Manager,L3,Gurugram,Office,2018-10-02,2026-03-26,Yes,Work-life balance,76000,9.1,3,3,Yes,12,3,20
+E0639,Prefer not to say,29,Customer Support,Support Associate,L2,Gurugram,Office,2022-01-09,,No,,39000,5.1,1,1,No,25,2,19
+E0640,Male,24,HR,HR Executive,L2,Bengaluru,Hybrid,2025-09-30,2026-03-03,Yes,Higher studies,73500,8.3,1,3,No,10,0,39
+E0641,Female,30,Customer Support,Support Associate,L1,Pune,Office,2019-03-03,,No,,25000,9.7,4,4,Yes,21,1,34
+E0642,Female,35,Customer Support,Support Associate,L2,Hyderabad,Hybrid,2022-04-20,2024-07-04,Yes,Better pay elsewhere,50500,6,2,3,No,13,2,27
+E0643,Male,27,Engineering,Software Engineer,L1,Bengaluru,Remote,2020-06-21,,No,,56500,9.6,2,3,No,11,0,11
+E0644,Male,39,Engineering,Engineering Manager,L3,Hyderabad,Hybrid,2021-03-26,,No,,115000,8.1,3,4,No,15,0,22
+E0645,Female,25,Engineering,QA Engineer,L2,Hyderabad,Office,2022-05-04,,No,,86000,8.4,2,2,No,5,3,6
+E0646,Male,34,Engineering,Engineering Manager,L3,Hyderabad,Office,2017-05-08,,No,,154000,11.3,3,3,No,15,1,4
+E0647,Male,21,Engineering,QA Engineer,L1,Bengaluru,Office,2026-02-25,,No,,58500,12.6,4,3,Yes,12,0,31
+E0648,Male,33,Engineering,QA Engineer,L2,Bengaluru,Office,2022-02-19,2026-01-01,Yes,Career growth,83000,9.8,5,2,Yes,19,2,26
+E0649,Female,29,Engineering,Engineering Manager,L3,Pune,Office,2018-12-26,,No,,144000,5.7,3,2,No,14,2,16
+E0650,Female,32,Engineering,Software Engineer,L2,Bengaluru,Hybrid,2019-09-28,,No,,106000,7.3,2,3,Yes,26,1,15
+E0651,Female,40,Customer Support,Team Lead,L3,Bengaluru,Office,2020-04-03,,No,,56000,14.9,5,2,No,8,1,11
+E0652,Female,32,Sales,Account Manager,L3,Pune,Hybrid,2019-11-21,,No,,85500,10.5,3,3,No,22,0,14
+E0653,Male,32,Engineering,Software Engineer,L2,Gurugram,Office,2018-10-07,,No,,110000,11.9,3,3,No,1,2,9
+E0654,Female,27,Marketing,Marketing Executive,L1,Gurugram,Office,2021-09-26,,No,,52000,19.8,5,2,No,24,3,12
+E0655,Male,38,Engineering,Software Engineer,L2,Pune,Hybrid,2019-10-17,2024-09-14,Yes,Terminated,101000,5.8,3,2,No,1,3,10
+E0656,Male,26,HR,HR Executive,L1,Hyderabad,Office,2022-05-21,2025-06-26,Yes,Career growth,41500,6,3,4,No,1,3,31
+E0657,Male,34,Customer Support,Support Associate,L2,Bengaluru,Office,2016-09-14,,No,,37500,10.2,2,2,No,18,1,11
+E0658,Female,29,Engineering,Software Engineer,L1,Bengaluru,Hybrid,2022-12-17,,No,,70000,9.3,3,4,No,22,2,22
+E0659,Male,31,Customer Support,Support Associate,L2,Bengaluru,Office,2025-09-01,,No,,44500,11.9,3,3,Yes,11,0,65
+E0660,Male,32,Customer Support,Support Associate,L2,Hyderabad,Hybrid,2023-04-09,,No,,47000,8.9,3,4,Yes,4,2,32
+E0661,Male,32,Engineering,Engineering Manager,L3,Bengaluru,Hybrid,2016-07-28,,No,,135500,12.5,5,3,No,10,2,20
+E0662,Male,29,Engineering,Software Engineer,L2,Bengaluru,Hybrid,2020-01-13,2025-04-26,Yes,Manager issues,98500,8.4,3,3,Yes,18,4,12
+E0663,Male,36,Engineering,Engineering Manager,L3,Pune,Office,2023-03-19,,No,,113500,8.5,3,4,Yes,11,2,23
+E0664,Male,22,Engineering,Software Engineer,L1,Pune,Hybrid,2025-12-13,2026-02-01,Yes,Better pay elsewhere,60500,8.9,4,2,No,9,0,46
+E0665,Female,27,Customer Support,Support Associate,L1,Bengaluru,Remote,2021-04-05,2025-06-09,Yes,Better pay elsewhere,28500,9.2,3,2,Yes,17,3,29
+E0666,Male,37,Sales,Sales Manager,L4,Bengaluru,Hybrid,2024-07-19,,No,,98000,9.1,3,4,No,3,0,12
+E0667,Male,27,Sales,Sales Executive,L2,Gurugram,Remote,2021-03-22,,No,,63000,7.7,3,2,No,26,0,30
+E0668,Male,43,Engineering,DevOps Engineer,L3,Hyderabad,Hybrid,2017-01-05,,No,,133000,10.5,3,3,Yes,1,1,11
+E0669,Female,31,Engineering,DevOps Engineer,L2,Hyderabad,Office,2023-05-28,,No,,83000,15.9,4,3,No,8,2,46
+E0670,Female,21,Customer Support,Support Associate,L1,Hyderabad,Office,2026-02-01,2026-03-25,Yes,Career growth,28500,10,2,4,Yes,16,0,17
+E0671,Female,35,Customer Support,Support Associate,L2,Hyderabad,Office,2023-10-18,2025-09-07,Yes,Career growth,52000,8.1,3,4,No,10,2,8
+E0672,Male,27,Sales,Sales Executive,L1,Gurugram,Remote,2020-12-07,2025-01-14,Yes,Career growth,43000,13.6,5,4,Yes,12,1,0
+E0673,Male,26,Engineering,Software Engineer,L1,Gurugram,Hybrid,2024-02-23,2024-12-15,Yes,Manager issues,72500,6.7,3,3,No,8,2,21
+E0674,Female,30,Engineering,Software Engineer,L2,Bengaluru,Hybrid,2019-04-04,,No,,114000,9.6,3,3,No,16,2,16
+E0675,Female,32,Customer Support,Senior Support Associate,L1,Pune,Office,2022-02-21,,No,,24500,9,3,3,No,6,3,44
+E0676,Female,28,Engineering,Software Engineer,L1,Bengaluru,Hybrid,2021-11-26,2024-11-29,Yes,Career growth,74500,12.9,4,2,No,8,1,29
+E0677,Male,29,Engineering,DevOps Engineer,L2,Bengaluru,Office,2020-01-19,,No,,105000,6.3,2,3,No,4,1,34
+E0678,Male,25,Customer Support,Support Associate,L2,Hyderabad,Office,2024-01-13,2025-01-02,Yes,Better pay elsewhere,38500,12.9,2,3,No,1,0,18
+E0679,Female,31,Finance,Accounts Executive,L1,Hyderabad,Office,2023-12-21,,No,,47500,8,3,3,No,12,2,5
+E0680,Female,28,Sales,Sales Executive,L1,Hyderabad,Remote,2025-10-28,,No,,49500,9.6,4,3,No,13,0,6
+E0681,Female,26,Sales,Sales Executive,L1,Pune,Hybrid,2022-05-24,,No,,39500,6.3,2,3,No,1,2,15
+E0682,Female,25,Engineering,QA Engineer,L1,Hyderabad,Hybrid,2022-06-16,,No,,64000,6.6,3,2,No,12,1,15
+E0683,Female,32,Engineering,DevOps Engineer,L1,Hyderabad,Office,2017-07-14,,No,,74000,13.2,3,2,No,21,1,10
+E0684,Female,24,Customer Support,Support Associate,L1,Hyderabad,Hybrid,2023-05-28,,No,,31500,8.7,4,2,No,11,1,8
+E0685,Male,34,Engineering,Software Engineer,L2,Gurugram,Remote,2020-09-11,,No,,98500,6.8,2,3,No,21,1,38
+E0686,Male,42,Engineering,Engineering Manager,L3,Hyderabad,Office,2020-10-02,,No,,138500,10.1,4,3,Yes,17,4,27
+E0687,Female,36,Engineering,Engineering Manager,L3,Hyderabad,Hybrid,2021-04-08,2025-09-01,Yes,Better pay elsewhere,156000,5.5,3,3,No,11,3,34
+E0688,Male,41,Sales,Account Manager,L3,Bengaluru,Hybrid,2024-11-11,,No,,75000,11.3,3,3,Yes,6,1,35
+E0689,Male,33,Sales,Sales Executive,L2,Pune,Remote,2018-04-25,,No,,66500,14.7,5,3,No,11,2,10
+E0690,Female,26,Finance,Accounts Executive,L1,Bengaluru,Office,2021-06-14,,No,,48500,9.5,4,3,No,3,1,10
+E0691,Female,38,HR,HR Manager,L3,Hyderabad,Hybrid,2024-06-09,,No,,89500,8.9,2,3,No,16,1,3
+E0692,Female,28,Engineering,Software Engineer,L1,Gurugram,Hybrid,2020-02-07,,No,,64000,13.3,3,3,No,5,2,19
+E0693,Male,29,Engineering,Software Engineer,L1,Bengaluru,Hybrid,2023-07-01,,No,,54000,13.9,4,3,No,16,1,29
+E0694,Male,25,Marketing,Marketing Executive,L1,Hyderabad,Hybrid,2025-10-01,,No,,41500,7.2,5,4,No,10,0,21
+E0695,Female,28,Customer Support,Support Associate,L2,Bengaluru,Hybrid,2024-06-19,,No,,45000,5,2,4,No,21,1,26
+E0696,Male,32,Customer Support,Support Associate,L1,Gurugram,Office,2026-01-29,,No,,26000,4.3,3,2,No,6,0,25
+E0697,Male,29,Customer Support,Support Associate,L2,Hyderabad,Office,2019-07-07,2025-09-09,Yes,Better pay elsewhere,51500,12.5,3,3,Yes,26,2,14
+E0698,Male,30,Finance,Accounts Executive,L1,Hyderabad,Hybrid,2019-04-23,,No,,55500,9.1,3,3,No,1,3,13
+E0699,Male,39,Sales,Account Manager,L3,Pune,Hybrid,2019-11-21,2024-12-01,Yes,Better pay elsewhere,75000,6.3,3,2,No,19,1,27
+E0700,Male,30,Customer Support,Senior Support Associate,L2,Hyderabad,Office,2020-01-02,2025-04-20,Yes,Career growth,42500,11,3,3,No,17,2,18
+E0701,Male,32,Engineering,Engineering Manager,L3,Hyderabad,Remote,2021-06-22,2025-11-19,Yes,Better pay elsewhere,150000,12.9,4,2,No,1,0,25
+E0702,Male,33,Sales,Account Manager,L3,Hyderabad,Remote,2025-02-07,2025-10-05,Yes,Better pay elsewhere,84000,9.3,3,2,Yes,6,1,37
+E0703,Female,32,HR,HR Executive,L1,Bengaluru,Remote,2018-01-14,,No,,47000,13.2,4,3,No,22,2,32
+E0704,Male,41,HR,HR Manager,L4,Gurugram,Hybrid,2023-07-06,,No,,95000,8.8,3,4,No,1,2,32
+E0705,Female,32,Engineering,Software Engineer,L2,Bengaluru,Office,2021-10-31,,No,,87500,13.6,5,3,No,12,2,9
+E0706,Female,21,Sales,Sales Executive,L1,Gurugram,Hybrid,2026-03-01,,No,,47000,7.9,4,4,No,18,0,24
+E0707,Female,25,Engineering,Software Engineer,L1,Gurugram,Office,2024-10-06,,No,,64500,8.4,2,3,No,23,1,26
+E0708,Female,27,Data & Analytics,Data Analyst,L1,Bengaluru,Office,2025-01-03,,No,,50000,13.4,4,3,No,20,1,16
+E0709,Female,33,Engineering,Software Engineer,L2,Hyderabad,Office,2025-12-16,,No,,111000,6.7,3,3,No,1,0,33
+E0710,Male,39,Sales,Sales Manager,L3,Bengaluru,Remote,2023-12-09,,No,,95500,11.4,3,3,No,6,2,25
+E0711,Male,29,Engineering,DevOps Engineer,L2,Gurugram,Hybrid,2025-10-18,,No,,114000,14.7,3,1,No,19,0,26
+E0712,Male,25,Data & Analytics,Data Analyst,L1,Pune,Hybrid,2025-07-21,,No,,52500,7.5,3,3,No,4,0,17
+E0713,Male,26,Engineering,Software Engineer,L2,Pune,Hybrid,2022-07-07,2025-08-31,Yes,Manager issues,106500,8.7,4,1,Yes,15,3,0
+E0714,Female,37,Marketing,Content Specialist,L2,Hyderabad,Hybrid,2021-01-18,,No,,83000,4.4,2,3,Yes,21,1,14
+E0715,Male,37,Engineering,Software Engineer,L2,Pune,Office,2017-06-06,2024-07-13,Yes,Career growth,99000,9.5,3,2,Yes,3,4,6
+E0716,Male,29,Engineering,QA Engineer,L2,Bengaluru,Hybrid,2019-07-26,,No,,91000,5.6,2,4,No,1,0,53
+E0717,Male,31,Engineering,Software Engineer,L1,Gurugram,Hybrid,2025-05-20,,No,,58000,14.4,4,3,No,1,0,33
+E0718,Male,29,Marketing,Content Specialist,L1,Hyderabad,Hybrid,2019-05-17,,No,,48500,14.5,5,3,No,1,2,31
+E0719,Male,25,HR,HR Executive,L1,Bengaluru,Remote,2022-07-12,,No,,38000,9.2,4,1,No,17,3,21
+E0720,Male,28,Engineering,Software Engineer,L1,Pune,Remote,2020-10-28,2024-07-10,Yes,Career growth,69000,11.2,3,3,Yes,14,1,17
+E0721,Female,22,Engineering,Software Engineer,L1,Gurugram,Office,2025-07-27,,No,,72500,11.9,3,3,No,18,0,32
+E0722,Male,22,HR,HR Executive,L1,Hyderabad,Office,2025-10-14,,No,,34500,12.7,4,4,No,18,0,7
+E0723,Female,25,Engineering,Software Engineer,L1,Bengaluru,Remote,2024-02-28,,No,,69500,10.2,3,3,No,21,2,15
+E0724,Male,25,Sales,Sales Executive,L1,Hyderabad,Hybrid,2024-10-14,2025-03-11,Yes,Better pay elsewhere,41000,9.3,4,1,No,9,1,13
+E0725,Female,23,Engineering,Software Engineer,L1,Bengaluru,Office,2024-12-25,2025-04-19,Yes,Work-life balance,73000,6.4,3,3,No,22,1,43
+E0726,Male,24,Marketing,Marketing Executive,L1,Gurugram,Hybrid,2025-11-14,,No,,47500,6.3,2,3,No,21,0,9
+E0727,Male,31,Marketing,Marketing Executive,L1,Hyderabad,Hybrid,2021-07-31,2025-08-17,Yes,Work-life balance,41000,9.1,3,3,Yes,9,0,6
+E0728,Female,21,Engineering,Software Engineer,L1,Bengaluru,Office,2026-02-25,,No,,64500,10.4,2,4,No,14,0,22
+E0729,Male,35,Finance,Financial Analyst,L3,Bengaluru,Office,2023-10-04,2025-12-07,Yes,Career growth,108000,11,4,2,No,12,2,16
+E0730,Male,34,HR,HR Executive,L2,Pune,Hybrid,2020-07-10,2024-09-05,Yes,Better pay elsewhere,69500,3.2,2,3,No,8,4,17
+E0731,Female,26,Customer Support,Senior Support Associate,L1,Pune,Office,2021-09-08,2025-06-20,Yes,Better pay elsewhere,25500,8.6,4,1,No,22,1,22
+E0732,Female,25,Engineering,Software Engineer,L1,Bengaluru,Remote,2023-01-14,,No,,53000,9.2,3,4,No,14,1,23
+E0733,Male,29,Customer Support,Support Associate,L1,Bengaluru,Office,2018-04-28,,No,,33000,6,3,3,No,8,1,16
+E0734,Female,26,Marketing,Marketing Executive,L1,Bengaluru,Remote,2023-12-07,,No,,49500,3.2,3,2,No,23,1,29
+E0735,Male,27,Sales,Sales Executive,L1,Gurugram,Hybrid,2023-10-14,,No,,50000,6.2,3,3,No,22,1,18
+E0736,Female,33,Finance,Accounts Executive,L2,Gurugram,Office,2017-09-10,,No,,78000,10.8,3,3,No,15,1,28
+E0737,Female,22,Engineering,DevOps Engineer,L1,Hyderabad,Remote,2025-11-01,,No,,69000,5.7,1,3,No,19,0,30
+E0738,Female,33,Finance,Accounts Executive,L2,Bengaluru,Office,2024-02-27,,No,,73500,9.2,4,4,Yes,8,2,20
+E0739,Female,39,Sales,Sales Manager,L3,Gurugram,Office,2025-05-02,2025-08-15,Yes,Work-life balance,80000,10.9,5,2,No,10,0,26
+E0740,Male,32,Engineering,Software Engineer,L2,Hyderabad,Hybrid,2019-05-01,,No,,114000,10.7,3,2,No,13,0,27
+E0741,Male,29,Sales,Sales Executive,L1,Hyderabad,Hybrid,2023-03-04,,No,,49500,10,3,3,No,7,2,28
+E0742,Female,22,Engineering,Software Engineer,L1,Pune,Remote,2025-07-31,2026-01-06,Yes,Work-life balance,66000,8.3,3,3,Yes,13,0,52
+E0743,Male,29,Customer Support,Support Associate,L1,Gurugram,Office,2021-06-09,,No,,29000,6.7,3,2,No,3,0,17
+E0744,Male,27,Engineering,Software Engineer,L1,Pune,Hybrid,2023-05-02,2024-05-30,Yes,Manager issues,72500,7.4,1,1,Yes,24,0,43
+E0745,Female,29,HR,HR Executive,L2,Hyderabad,Hybrid,2021-08-03,,No,,68500,9.1,3,2,No,14,0,34
+E0746,Male,29,Sales,Sales Executive,L1,Bengaluru,Office,2018-09-13,2024-06-20,Yes,Better pay elsewhere,37500,14.2,4,3,No,6,1,17
+E0747,Female,36,Sales,Sales Manager,L4,Hyderabad,Hybrid,2017-03-20,2025-04-01,Yes,Manager issues,126500,9.1,4,1,No,13,0,50
+E0748,Male,37,Marketing,Marketing Executive,L2,Pune,Remote,2017-06-02,,No,,65500,12.7,4,4,Yes,4,4,31
+E0749,Male,33,Engineering,DevOps Engineer,L3,Bengaluru,Hybrid,2016-11-24,,No,,147500,10.6,4,4,Yes,35,2,26
+E0750,Female,34,Sales,Account Manager,L3,Hyderabad,Hybrid,2017-12-04,,No,,103000,10.9,5,2,No,28,1,22
+E0751,Male,40,Sales,Account Manager,L4,Bengaluru,Office,2020-12-01,,No,,126000,9.9,4,2,No,4,1,20
+E0752,Female,35,Finance,Financial Analyst,L2,Bengaluru,Office,2022-03-08,,No,,93000,13.9,3,3,Yes,19,1,23
+E0753,Male,28,Marketing,Marketing Executive,L2,Pune,Office,2024-09-24,2026-01-26,Yes,Work-life balance,72500,10.9,3,2,No,8,0,32
+E0754,Male,37,Marketing,Content Specialist,L2,Gurugram,Remote,2023-04-11,,No,,63500,11.6,4,1,No,12,2,21
+E0755,Male,21,Engineering,Software Engineer,L1,Hyderabad,Remote,2026-02-12,,No,,54500,11.2,3,3,No,16,0,21
+E0756,Male,28,Marketing,Marketing Executive,L2,Bengaluru,Remote,2021-12-11,,No,,65000,7.3,4,4,Yes,16,3,28
+E0757,Male,26,Engineering,QA Engineer,L2,Gurugram,Hybrid,2023-03-12,,No,,86000,8.4,3,4,Yes,11,1,13
+E0758,Female,29,Sales,Sales Executive,L1,Bengaluru,Hybrid,2021-05-06,,No,,41000,8.9,3,3,No,15,2,19
+E0759,Female,28,Sales,Sales Executive,L1,Gurugram,Office,2022-12-18,,No,,38000,11.7,3,4,No,10,1,19
+E0760,Female,38,Customer Support,Senior Support Associate,L3,Bengaluru,Office,2023-05-14,2025-09-05,Yes,Career growth,62500,7.5,2,4,Yes,12,2,18
+E0761,Female,32,HR,HR Manager,L3,Hyderabad,Hybrid,2021-10-20,,No,,86500,8.2,1,3,No,11,3,32
+E0762,Male,29,HR,HR Executive,L1,Bengaluru,Hybrid,2018-06-16,,No,,42500,5.8,2,3,No,9,0,11
+E0763,Male,32,Customer Support,Senior Support Associate,L2,Bengaluru,Office,2020-01-01,,No,,41500,5.1,3,2,No,13,3,1
+E0764,Male,33,Engineering,QA Engineer,L2,Bengaluru,Hybrid,2016-06-26,2026-01-21,Yes,Terminated,87500,4.7,1,2,Yes,30,2,40
+E0765,Female,21,Data & Analytics,Data Analyst,L1,Bengaluru,Hybrid,2026-02-26,,No,,51000,8.9,3,4,No,16,0,31
+E0766,Male,27,Engineering,DevOps Engineer,L1,Pune,Remote,2023-07-23,,No,,66500,3.8,3,2,No,2,2,12
+E0767,Male,29,Sales,Account Manager,L3,Gurugram,Office,2024-02-01,,No,,95000,9.6,4,3,Yes,10,2,20
+E0768,Female,30,Engineering,QA Engineer,L2,Bengaluru,Remote,2017-12-18,,No,,105000,7.6,2,4,Yes,26,1,26
+E0769,Female,36,Engineering,Engineering Manager,L3,Pune,Remote,2025-01-25,,No,,142500,12.5,4,4,Yes,13,1,11
+E0770,Male,28,Engineering,QA Engineer,L1,Bengaluru,Hybrid,2022-10-27,,No,,62500,9.4,2,3,No,2,2,19
+E0771,Male,25,Customer Support,Support Associate,L2,Gurugram,Hybrid,2025-12-24,,No,,38500,8.9,3,2,No,7,0,46
+E0772,Female,32,Finance,Accounts Executive,L1,Hyderabad,Office,2020-11-27,2026-01-26,Yes,Relocation,49000,7.9,3,2,No,14,2,37
+E0773,Male,27,Engineering,QA Engineer,L2,Bengaluru,Hybrid,2025-07-18,,No,,87500,6.5,4,4,Yes,1,0,30
+E0774,Male,28,Customer Support,Support Associate,L1,Gurugram,Remote,2025-06-17,2025-11-25,Yes,Manager issues,33000,9.7,3,3,No,13,0,12
+E0775,Male,26,Marketing,Marketing Executive,L1,Bengaluru,Office,2021-09-25,2026-02-03,Yes,Terminated,43000,5.3,2,4,No,11,4,10
+E0776,Female,30,Engineering,Software Engineer,L1,Hyderabad,Hybrid,2017-06-02,2025-11-20,Yes,Higher studies,53500,7.4,3,3,No,4,2,25
+E0777,Male,30,Engineering,Software Engineer,L2,Pune,Remote,2021-05-13,2024-05-04,Yes,Health/family,100000,8.1,3,3,No,4,2,22
+E0778,Male,31,Customer Support,Support Associate,L2,Gurugram,Hybrid,2020-12-24,,No,,41500,17.9,5,4,No,11,0,25
+E0779,Male,28,Customer Support,Support Associate,L1,Bengaluru,Hybrid,2019-06-13,,No,,28000,8.4,3,2,No,19,2,24
+E0780,Male,22,Engineering,Software Engineer,L1,Bengaluru,Office,2025-10-16,,No,,71500,10.3,3,4,Yes,16,0,13
+E0781,Male,21,Customer Support,Support Associate,L1,Pune,Hybrid,2026-03-01,,No,,28500,8.9,3,3,Yes,11,0,35
+E0782,Male,29,Marketing,Content Specialist,L1,Hyderabad,Hybrid,2020-11-09,,No,,45500,14.8,4,2,No,19,0,33
+E0783,Male,31,Engineering,DevOps Engineer,L2,Hyderabad,Hybrid,2024-07-08,,No,,101500,9.4,3,2,No,12,1,29
+E0784,Male,28,Sales,Sales Executive,L1,Gurugram,Office,2025-12-05,,No,,47000,9.7,3,4,No,33,0,26
+E0785,Female,24,Engineering,Software Engineer,L1,Bengaluru,Hybrid,2023-09-12,,No,,69000,10,3,4,No,13,2,31
+E0786,Male,28,Engineering,QA Engineer,L2,Pune,Hybrid,2021-01-30,,No,,91500,11.1,4,3,No,9,3,11
+E0787,Male,30,Customer Support,Support Associate,L2,Pune,Office,2018-05-15,,No,,44000,12.4,4,2,Yes,19,4,15
+E0788,Female,27,Engineering,Software Engineer,L1,Bengaluru,Office,2024-10-17,,No,,58500,11.1,3,3,Yes,19,1,28
+E0789,Male,31,Marketing,Content Specialist,L2,Bengaluru,Hybrid,2020-10-21,,No,,72500,9,4,3,No,13,0,11
+E0790,Female,45,Sales,Account Manager,L3,Pune,Hybrid,2018-09-28,2024-07-16,Yes,Work-life balance,86000,5.4,3,3,No,20,1,22
+E0791,Female,30,Engineering,Software Engineer,L2,Hyderabad,Office,2024-11-08,,No,,83500,4.1,2,2,No,23,1,11
+E0792,Male,29,Engineering,Software Engineer,L1,Gurugram,Remote,2019-06-22,,No,,54500,11.1,4,3,No,15,4,32
+E0793,Female,24,Finance,Financial Analyst,L2,Hyderabad,Office,2025-08-21,,No,,79500,9.2,3,4,No,4,0,30
+E0794,Male,30,Customer Support,Support Associate,L2,Gurugram,Office,2019-05-31,2024-12-09,Yes,Terminated,51000,6.8,2,1,Yes,14,2,44
+E0795,Male,34,Engineering,DevOps Engineer,L2,Hyderabad,Hybrid,2021-04-12,,No,,108500,8.9,3,3,Yes,23,2,15
+E0796,Male,21,Marketing,Marketing Executive,L1,Hyderabad,Office,2026-01-30,2026-03-20,Yes,Better pay elsewhere,53000,7.3,4,3,Yes,33,0,24
+E0797,Male,34,Finance,Financial Analyst,L2,Gurugram,Office,2019-04-15,,No,,84500,10.7,3,1,No,11,3,18
+E0798,Male,33,Finance,Accounts Executive,L2,Bengaluru,Hybrid,2016-11-29,,No,,87000,10.5,1,3,No,11,1,26
+E0799,Male,31,Sales,Sales Executive,L2,Gurugram,Hybrid,2022-02-14,,No,,66500,7.1,1,3,No,11,1,40
+E0800,Male,30,Marketing,Content Specialist,L2,Pune,Office,2018-10-31,2024-06-25,Yes,Health/family,61000,11.6,4,4,Yes,1,2,20
+E0801,Female,37,Engineering,Engineering Manager,L3,Gurugram,Hybrid,2019-05-15,,No,,142000,10.4,3,4,No,16,2,22
+E0802,Female,25,Customer Support,Support Associate,L1,Bengaluru,Office,2023-10-10,,No,,32500,13.4,3,4,Yes,9,1,16
+E0803,Female,24,Customer Support,Support Associate,L1,Hyderabad,Hybrid,2024-08-15,,No,,24000,9.2,3,3,Yes,14,1,15
+E0804,Male,29,Sales,Sales Executive,L2,Pune,Office,2019-06-21,,No,,59500,10.9,4,3,No,16,2,30
+E0805,Male,28,Sales,Sales Executive,L1,Pune,Office,2022-03-10,,No,,48500,7.7,3,3,No,13,1,31
+E0806,Male,28,Sales,Sales Executive,L1,Bengaluru,Hybrid,2022-10-20,,No,,37000,10.5,3,2,No,20,3,9
+E0807,Male,33,Engineering,Software Engineer,L1,Pune,Hybrid,2017-12-09,,No,,64000,10.1,3,2,No,6,2,41
+E0808,Male,30,Sales,Sales Executive,L1,Bengaluru,Hybrid,2025-09-07,,No,,39500,10.5,3,3,No,4,0,5
+E0809,Male,24,Engineering,Software Engineer,L1,Gurugram,Hybrid,2024-05-07,2024-11-13,Yes,Better pay elsewhere,64000,10.9,4,2,No,24,0,9
+E0810,Female,26,Marketing,Marketing Executive,L2,Pune,Office,2024-01-08,2024-05-10,Yes,Career growth,81000,6.1,2,2,Yes,1,2,11
+E0811,Male,34,Engineering,Software Engineer,L2,Hyderabad,Hybrid,2025-05-21,,No,,103000,17.7,4,3,Yes,11,0,5
+E0812,Male,29,Engineering,DevOps Engineer,L2,Hyderabad,Office,2022-06-25,2025-03-22,Yes,Career growth,106000,9.6,4,3,Yes,16,1,31
+E0813,Male,29,Engineering,QA Engineer,L2,Bengaluru,Hybrid,2024-04-27,,No,,112500,4.3,3,2,Yes,22,1,31
+E0814,Female,25,Engineering,Software Engineer,L1,Bengaluru,Office,2025-07-09,,No,,54000,10.4,3,2,No,14,0,27
+E0815,Male,35,Customer Support,Support Associate,L1,Gurugram,Office,2018-02-18,2025-03-01,Yes,Better pay elsewhere,30000,12.7,3,3,Yes,15,0,25
+E0816,Male,42,Customer Support,Team Lead,L3,Hyderabad,Office,2018-08-05,2024-05-04,Yes,Higher studies,65500,13.8,4,4,No,11,1,0
+E0817,Male,36,HR,HR Manager,L3,Gurugram,Remote,2021-10-13,,No,,89000,9.2,2,4,No,1,0,44
+E0818,Male,27,Finance,Accounts Executive,L1,Bengaluru,Office,2025-11-10,2026-03-22,Yes,Higher studies,59000,13.3,5,3,Yes,8,0,15
+E0819,Female,34,Customer Support,Support Associate,L2,Bengaluru,Office,2024-01-15,,No,,46000,7,2,3,No,7,2,16
+E0820,Male,31,Customer Support,Senior Support Associate,L2,Pune,Hybrid,2023-06-17,,No,,46000,14.8,4,4,No,21,1,16
+E0821,Female,27,Marketing,Content Specialist,L1,Hyderabad,Hybrid,2022-02-18,,No,,46500,6.7,3,3,No,17,3,13
+E0822,Male,31,Customer Support,Senior Support Associate,L2,Hyderabad,Hybrid,2022-12-12,,No,,45500,6.4,2,2,No,18,1,5
+E0823,Male,27,Customer Support,Senior Support Associate,L1,Hyderabad,Hybrid,2026-01-20,,No,,30500,7.7,4,2,No,27,0,45
+E0824,Male,26,Engineering,Software Engineer,L1,Bengaluru,Hybrid,2022-07-29,2024-11-14,Yes,Career growth,68500,8.2,1,2,No,28,1,7
+E0825,Male,34,Engineering,DevOps Engineer,L2,Pune,Remote,2019-09-26,,No,,95500,10.9,3,2,No,12,0,20
+E0826,Male,21,Data & Analytics,Data Analyst,L1,Hyderabad,Office,2026-02-28,,No,,67500,12.7,3,3,No,13,0,0
+E0827,Male,42,Customer Support,Senior Support Associate,L3,Pune,Office,2018-07-20,,No,,54000,8.4,2,3,No,10,2,28
+E0828,Male,32,Customer Support,Team Lead,L3,Bengaluru,Office,2025-09-17,,No,,52000,8.1,2,2,Yes,12,0,20
+E0829,Female,45,Finance,Finance Manager,L4,Gurugram,Remote,2021-09-02,,No,,153500,6.7,2,4,No,12,4,30
+E0830,Female,37,Sales,Sales Manager,L3,Bengaluru,Hybrid,2025-05-26,2026-02-08,Yes,Better pay elsewhere,77500,6.9,3,3,No,15,0,33
+E0831,Male,32,Sales,Sales Executive,L2,Hyderabad,Hybrid,2025-09-29,,No,,75000,9.5,3,4,Yes,20,0,37
+E0832,Female,24,Finance,Accounts Executive,L1,Gurugram,Office,2025-12-31,2026-03-21,Yes,Better pay elsewhere,59000,10.6,3,1,No,17,0,17
+E0833,Male,26,Engineering,Software Engineer,L1,Gurugram,Hybrid,2024-02-22,2025-08-08,Yes,Higher studies,56000,7.4,2,3,No,25,2,23
+E0834,Prefer not to say,34,Engineering,DevOps Engineer,L1,Bengaluru,Hybrid,2021-09-28,,No,,57500,7.7,3,4,No,17,2,10
+E0835,Female,29,Engineering,Software Engineer,L2,Pune,Remote,2022-03-10,,No,,100000,12.4,4,2,No,10,3,14
+E0836,Male,25,Engineering,QA Engineer,L1,Pune,Office,2023-03-21,,No,,63500,12.3,5,3,Yes,24,1,31
+E0837,Female,31,Engineering,Software Engineer,L2,Pune,Office,2025-02-15,,No,,113500,4,2,3,Yes,14,1,15
+E0838,Female,31,Customer Support,Support Associate,L2,Hyderabad,Office,2018-08-30,2026-01-30,Yes,Health/family,48500,12.7,4,4,No,9,3,14
+E0839,Male,36,Customer Support,Team Lead,L3,Gurugram,Office,2021-01-03,2026-03-16,Yes,Better pay elsewhere,60500,12.5,3,4,Yes,17,1,19
+E0840,Male,38,Customer Support,Support Associate,L2,Pune,Office,2024-09-18,2026-02-11,Yes,Better pay elsewhere,41500,11.5,3,3,No,13,0,30
+E0841,Male,27,Engineering,QA Engineer,L2,Pune,Remote,2020-10-05,,No,,101000,8.2,3,3,Yes,5,2,27
+E0842,Male,22,HR,HR Executive,L1,Gurugram,Hybrid,2025-05-03,,No,,39000,9.4,3,2,No,20,0,30
+E0843,Female,36,Sales,Sales Executive,L1,Bengaluru,Hybrid,2017-12-09,,No,,46500,9.2,4,1,No,7,1,21
+E0844,Male,27,Customer Support,Support Associate,L1,Bengaluru,Hybrid,2022-02-18,,No,,26000,8.5,3,3,No,9,0,24
+E0845,Female,26,Engineering,Software Engineer,L1,Pune,Office,2024-04-23,,No,,61500,10.5,2,3,Yes,18,1,18
+E0846,Male,27,Customer Support,Senior Support Associate,L2,Pune,Office,2020-11-18,,No,,49000,10.3,3,3,Yes,24,2,40
+E0847,Prefer not to say,37,Sales,Sales Executive,L2,Pune,Hybrid,2025-12-30,,No,,74000,9.1,2,3,Yes,25,0,7
+E0848,Male,29,Finance,Accounts Executive,L1,Pune,Hybrid,2021-03-15,,No,,51500,7.5,3,2,No,16,0,31
+E0849,Female,28,HR,Recruiter,L3,Bengaluru,Hybrid,2021-01-27,,No,,82000,11.3,3,4,Yes,14,2,25
+E0850,Male,34,Engineering,QA Engineer,L3,Bengaluru,Hybrid,2018-08-23,,No,,135500,3.6,2,4,No,22,2,50
+E0851,Male,23,Engineering,Software Engineer,L1,Bengaluru,Office,2026-01-11,,No,,73500,12.7,4,2,Yes,1,0,1
+E0852,Male,26,Customer Support,Support Associate,L2,Bengaluru,Hybrid,2025-02-05,,No,,51500,13.1,5,4,No,18,1,27
+E0853,Male,30,Customer Support,Senior Support Associate,L1,Bengaluru,Hybrid,2018-10-25,,No,,33500,14.3,4,2,Yes,10,0,38
+E0854,Male,24,Marketing,Marketing Executive,L1,Bengaluru,Hybrid,2024-04-27,,No,,47500,11.3,3,3,No,15,1,0
+E0855,Female,26,Engineering,Software Engineer,L1,Gurugram,Hybrid,2024-03-09,2025-06-22,Yes,Better pay elsewhere,64500,11,3,3,Yes,24,2,20
+E0856,Male,36,Sales,Account Manager,L3,Gurugram,Hybrid,2022-12-21,,No,,79500,4.4,2,3,No,1,2,40
+E0857,Male,31,Engineering,Software Engineer,L2,Hyderabad,Office,2019-06-25,2024-11-03,Yes,Career growth,108500,5,2,3,No,6,4,0
+E0858,Female,27,Marketing,Marketing Executive,L1,Pune,Hybrid,2026-02-02,2026-03-28,Yes,Manager issues,48500,10.1,4,2,Yes,1,0,6
+E0859,Male,31,HR,HR Executive,L2,Pune,Office,2025-10-22,,No,,67500,10.9,3,3,No,32,0,30
+E0860,Female,34,Engineering,QA Engineer,L2,Pune,Hybrid,2023-05-14,2025-04-23,Yes,Manager issues,102500,9.9,3,1,No,13,2,13
+E0861,Female,34,Engineering,Engineering Manager,L3,Gurugram,Hybrid,2018-07-02,2025-06-07,Yes,Better pay elsewhere,117000,8.5,3,3,No,2,0,12
+E0862,Female,27,Finance,Accounts Executive,L1,Gurugram,Hybrid,2025-04-01,,No,,58500,13.7,5,3,No,12,0,25
+E0863,Female,27,Sales,Sales Executive,L1,Pune,Remote,2024-01-13,,No,,41000,10.4,3,3,No,20,2,34
+E0864,Male,22,Engineering,QA Engineer,L1,Bengaluru,Hybrid,2025-08-06,,No,,72500,8.7,4,2,No,4,0,34
+E0865,Female,28,Data & Analytics,Data Engineer,L2,Gurugram,Office,2022-05-29,,No,,82000,5.7,2,2,No,8,0,20
+E0866,Male,35,Customer Support,Senior Support Associate,L2,Hyderabad,Office,2017-11-11,,No,,39500,8.4,3,3,No,10,1,28
+E0867,Male,22,Data & Analytics,Data Analyst,L1,Bengaluru,Hybrid,2025-11-21,,No,,50500,15.1,5,2,No,14,0,39
+E0868,Female,27,Sales,Sales Executive,L1,Gurugram,Office,2024-02-21,,No,,45500,10.7,3,3,No,4,2,26
+E0869,Male,33,Engineering,QA Engineer,L2,Pune,Hybrid,2020-12-20,,No,,88000,5.2,3,3,Yes,9,2,36
+E0870,Male,30,Customer Support,Senior Support Associate,L1,Bengaluru,Remote,2020-09-23,2024-10-28,Yes,Better pay elsewhere,33000,12.9,4,4,No,16,3,21
+E0871,Male,29,Data & Analytics,Data Analyst,L2,Pune,Hybrid,2022-03-21,,No,,94500,8.1,3,1,No,19,1,37
+E0872,Male,35,Engineering,Software Engineer,L2,Hyderabad,Remote,2020-09-13,,No,,83500,8,3,4,Yes,7,1,23
+E0873,Male,31,Customer Support,Support Associate,L2,Bengaluru,Office,2024-12-07,2026-02-22,Yes,Career growth,38000,3.6,2,1,Yes,22,0,20
+E0874,Female,31,Engineering,QA Engineer,L2,Hyderabad,Hybrid,2019-05-01,,No,,90500,8.7,4,3,No,10,2,32
+E0875,Male,24,Engineering,Software Engineer,L2,Hyderabad,Remote,2024-09-01,2024-11-21,Yes,Health/family,113500,12.6,3,2,No,15,1,42
+E0876,Male,32,Customer Support,Support Associate,L2,Gurugram,Office,2020-12-05,,No,,41500,11.3,3,4,Yes,1,0,27
+E0877,Male,23,Engineering,Software Engineer,L1,Pune,Hybrid,2024-08-20,,No,,60500,6.6,3,3,Yes,4,1,11
+E0878,Male,37,Customer Support,Senior Support Associate,L3,Hyderabad,Hybrid,2024-07-23,,No,,70500,12.8,4,2,No,2,1,0
+E0879,Male,32,Sales,Sales Executive,L1,Bengaluru,Remote,2016-09-15,,No,,40500,10.5,3,2,No,8,3,0
+E0880,Female,25,Customer Support,Support Associate,L1,Gurugram,Remote,2025-12-04,2026-03-17,Yes,Career growth,26500,8.6,3,3,No,9,0,28
+E0881,Male,21,Engineering,Software Engineer,L1,Pune,Office,2026-02-12,,No,,56000,10.3,4,3,No,8,0,30
+E0882,Male,23,Data & Analytics,Data Analyst,L1,Gurugram,Hybrid,2025-02-17,,No,,64000,12.6,4,2,Yes,12,0,19
+E0883,Male,24,Sales,Sales Executive,L1,Pune,Office,2026-01-29,,No,,38500,9.2,3,3,No,5,0,34
+E0884,Female,34,Finance,Financial Analyst,L2,Bengaluru,Office,2024-11-04,,No,,91500,11.7,3,3,No,35,1,30
+E0885,Female,42,Customer Support,Team Lead,L4,Pune,Hybrid,2019-10-12,2024-12-24,Yes,Better pay elsewhere,83000,10.8,3,4,Yes,18,1,17
+E0886,Female,30,Engineering,Software Engineer,L2,Hyderabad,Office,2024-11-18,,No,,86500,3.5,3,3,No,5,1,22
+E0887,Female,23,Finance,Accounts Executive,L1,Hyderabad,Office,2024-04-20,,No,,51500,11.8,5,2,No,12,1,18
+E0888,Female,30,Customer Support,Senior Support Associate,L2,Gurugram,Office,2023-07-05,2024-12-07,Yes,Better pay elsewhere,48000,6.8,3,2,No,10,1,25
+E0889,Prefer not to say,33,Engineering,Software Engineer,L1,Bengaluru,Hybrid,2023-09-18,,No,,71500,5.8,3,1,No,28,2,22
+E0890,Male,29,Engineering,Software Engineer,L2,Hyderabad,Hybrid,2023-07-30,,No,,85500,7.8,3,3,Yes,18,0,31
+E0891,Female,27,Customer Support,Support Associate,L2,Bengaluru,Office,2024-07-28,,No,,44500,11.9,3,2,No,16,1,22
+E0892,Male,28,HR,HR Executive,L1,Hyderabad,Office,2020-04-27,2025-08-24,Yes,Career growth,40500,11.8,4,3,No,8,3,24
+E0893,Male,27,Engineering,Software Engineer,L1,Pune,Hybrid,2023-03-08,,No,,63500,12.7,4,2,No,20,0,20
+E0894,Male,23,Customer Support,Support Associate,L1,Pune,Office,2024-09-16,,No,,27500,13.4,4,4,Yes,4,1,23
+E0895,Male,26,Engineering,Software Engineer,L1,Bengaluru,Hybrid,2022-08-03,2024-09-08,Yes,Terminated,73500,7,3,4,Yes,12,1,0
+E0896,Male,29,Engineering,QA Engineer,L2,Gurugram,Hybrid,2025-08-05,2025-09-26,Yes,Health/family,112500,9.3,3,4,No,20,0,36
+E0897,Female,29,Customer Support,Support Associate,L2,Hyderabad,Remote,2021-09-26,,No,,50000,6.9,3,2,Yes,7,0,30
+E0898,Male,37,Data & Analytics,Data Engineer,L3,Hyderabad,Office,2024-09-03,,No,,121500,13.3,5,3,No,21,1,44
+E0899,Male,26,Data & Analytics,Data Analyst,L2,Bengaluru,Remote,2024-11-02,,No,,93000,8,3,4,No,26,1,23
+E0900,Female,31,Engineering,DevOps Engineer,L2,Pune,Remote,2023-05-20,,No,,84000,9.1,2,3,No,13,2,22
+E0901,Female,30,Engineering,DevOps Engineer,L2,Hyderabad,Remote,2022-03-21,,No,,93500,11.7,2,4,No,13,2,34
+E0902,Male,33,Customer Support,Support Associate,L1,Gurugram,Office,2016-04-22,,No,,33000,8.6,2,2,Yes,14,3,9
+E0903,Female,28,Customer Support,Support Associate,L1,Bengaluru,Office,2022-03-26,2024-12-07,Yes,Better pay elsewhere,33500,7.1,3,3,Yes,16,1,22
+E0904,Male,27,Marketing,Marketing Executive,L1,Gurugram,Hybrid,2022-09-09,,No,,42500,11.4,1,3,Yes,23,0,17
+E0905,Male,27,Customer Support,Support Associate,L2,Bengaluru,Office,2025-09-11,,No,,42000,8.1,3,2,No,4,0,39
+E0906,Female,32,Engineering,Software Engineer,L1,Hyderabad,Office,2020-11-23,,No,,53000,8.4,3,3,No,1,1,12
+E0907,Male,39,HR,Recruiter,L2,Gurugram,Hybrid,2022-01-08,2026-03-24,Yes,Career growth,70500,2.2,2,3,No,11,3,28
+E0908,Male,28,Engineering,QA Engineer,L2,Bengaluru,Hybrid,2023-01-18,2025-09-10,Yes,Better pay elsewhere,88000,9.7,3,1,Yes,7,0,38
+E0909,Female,25,Engineering,Software Engineer,L1,Bengaluru,Hybrid,2024-07-03,2025-08-07,Yes,Better pay elsewhere,66500,8.2,3,1,No,1,1,4
+E0910,Male,26,Engineering,Software Engineer,L1,Bengaluru,Remote,2022-02-03,,No,,65000,6.9,4,1,Yes,4,1,32
+E0911,Female,21,Engineering,Software Engineer,L1,Pune,Hybrid,2026-02-10,,No,,62500,14.3,4,3,No,17,0,9
+E0912,Female,27,Engineering,Software Engineer,L1,Pune,Hybrid,2022-10-04,,No,,53500,12.2,4,4,No,11,3,2
+E0913,Male,27,Customer Support,Support Associate,L1,Gurugram,Hybrid,2022-04-05,,No,,32000,14,4,3,Yes,19,2,32
+E0914,Male,43,Sales,Account Manager,L4,Gurugram,Office,2017-10-13,,No,,128000,12,5,1,No,6,1,18
+E0915,Female,40,Customer Support,Team Lead,L3,Bengaluru,Hybrid,2017-01-05,,No,,63500,11,3,3,Yes,32,1,8
+E0916,Male,31,Engineering,QA Engineer,L3,Pune,Hybrid,2022-09-12,,No,,111500,11.8,4,2,Yes,25,0,3
+E0917,Female,32,Engineering,QA Engineer,L2,Hyderabad,Hybrid,2026-01-24,2026-03-11,Yes,Career growth,84000,10.7,3,2,No,1,0,16
+E0918,Male,41,Engineering,Software Engineer,L2,Hyderabad,Office,2021-06-26,,No,,108500,7.6,3,3,Yes,9,1,23
+E0919,Male,40,Sales,Account Manager,L3,Pune,Hybrid,2023-10-12,,No,,81000,8.3,1,2,No,19,1,39
+E0920,Female,33,Engineering,Software Engineer,L1,Gurugram,Hybrid,2022-12-19,,No,,53500,9.3,3,2,No,22,3,0
+E0921,Male,34,Sales,Account Manager,L3,Bengaluru,Hybrid,2025-03-04,,No,,96000,10.1,3,2,No,16,1,31
+E0922,Male,26,HR,HR Executive,L2,Bengaluru,Office,2022-11-19,2024-06-04,Yes,Career growth,65500,5.7,1,1,No,15,2,10
+E0923,Female,29,Marketing,Marketing Executive,L2,Hyderabad,Hybrid,2020-08-17,,No,,70000,8.1,3,2,Yes,21,1,8
+E0924,Female,30,Customer Support,Support Associate,L2,Gurugram,Office,2022-08-14,2025-10-21,Yes,Career growth,48000,14.5,4,4,No,23,3,25
+E0925,Female,24,Customer Support,Support Associate,L1,Bengaluru,Office,2024-05-29,,No,,25000,8.6,5,3,Yes,22,1,11
+E0926,Male,33,Customer Support,Senior Support Associate,L2,Pune,Office,2021-03-07,2024-04-10,Yes,Career growth,40500,7.7,2,4,Yes,21,2,24
+E0927,Male,42,Engineering,Engineering Manager,L4,Pune,Hybrid,2020-10-09,,No,,187500,7.6,3,4,Yes,22,2,14
+E0928,Female,32,Engineering,DevOps Engineer,L2,Bengaluru,Hybrid,2020-05-29,2025-01-14,Yes,Career growth,83500,12.6,5,1,Yes,32,4,27
+E0929,Male,22,Engineering,Software Engineer,L1,Pune,Hybrid,2026-02-28,,No,,53000,10,3,2,No,14,0,17
+E0930,Male,33,Customer Support,Support Associate,L1,Bengaluru,Office,2017-11-17,,No,,28000,13.6,5,4,No,8,0,0
+E0931,Male,25,Sales,Sales Executive,L1,Bengaluru,Office,2022-05-31,2026-01-08,Yes,Career growth,43000,11.6,5,4,No,7,2,33
+E0932,Female,36,Customer Support,Senior Support Associate,L3,Hyderabad,Office,2022-11-22,2024-10-08,Yes,Health/family,54000,13.2,4,3,Yes,16,2,19
+E0933,Female,40,Marketing,Content Specialist,L3,Hyderabad,Office,2022-05-21,,No,,109500,13.6,3,4,No,16,1,36
+E0934,Male,28,Sales,Sales Executive,L1,Bengaluru,Hybrid,2020-01-07,,No,,38500,11.4,3,4,Yes,1,2,3
+E0935,Female,35,Customer Support,Support Associate,L1,Pune,Office,2019-09-17,2024-11-27,Yes,Career growth,31000,11,3,4,No,13,2,36
+E0936,Female,28,Sales,Sales Executive,L1,Bengaluru,Hybrid,2022-09-25,,No,,37500,8.9,4,2,No,16,3,14
+E0937,Male,26,HR,HR Executive,L1,Bengaluru,Office,2023-01-29,,No,,35000,6.7,3,3,Yes,6,3,29
+E0938,Female,28,Engineering,DevOps Engineer,L1,Pune,Hybrid,2020-03-12,,No,,55000,12.6,4,4,Yes,14,4,37
+E0939,Female,22,Marketing,Content Specialist,L1,Gurugram,Office,2025-09-28,2025-12-18,Yes,Relocation,50500,12.3,3,3,No,27,0,29
+E0940,Male,29,Marketing,Marketing Executive,L2,Bengaluru,Hybrid,2024-05-19,,No,,73500,3.4,2,3,Yes,13,1,9
+E0941,Male,33,Customer Support,Senior Support Associate,L2,Hyderabad,Hybrid,2021-09-11,,No,,41500,9.3,2,3,Yes,9,4,55
+E0942,Male,29,HR,Recruiter,L1,Pune,Hybrid,2022-01-22,,No,,46000,8.3,3,3,No,1,0,26
+E0943,Female,25,Engineering,Software Engineer,L1,Gurugram,Hybrid,2024-02-19,2025-05-10,Yes,Better pay elsewhere,70500,6.6,2,2,No,11,1,38
+E0944,Female,24,Customer Support,Support Associate,L1,Hyderabad,Hybrid,2023-06-24,,No,,27500,11.7,1,4,Yes,22,2,35
+E0945,Female,28,Engineering,Software Engineer,L1,Bengaluru,Hybrid,2026-02-27,,No,,71500,6.7,2,3,No,11,0,14
+E0946,Male,29,Engineering,Software Engineer,L1,Pune,Hybrid,2020-07-05,,No,,59000,6.4,3,2,No,23,2,27
+E0947,Male,36,Engineering,Engineering Manager,L4,Pune,Office,2024-05-29,2025-01-27,Yes,Career growth,197000,13.7,2,3,No,6,0,11
+E0948,Male,43,Sales,Account Manager,L3,Hyderabad,Hybrid,2017-07-27,,No,,89000,10.9,4,2,No,16,5,40
+E0949,Male,30,Customer Support,Support Associate,L2,Pune,Office,2023-12-22,,No,,48000,8.5,3,4,No,24,1,12
+E0950,Male,32,Customer Support,Senior Support Associate,L2,Hyderabad,Office,2025-11-10,,No,,47000,12.4,4,1,No,4,0,7
+E0951,Male,35,Engineering,Software Engineer,L2,Hyderabad,Remote,2016-09-07,,No,,110000,11.7,5,3,No,23,1,12
+E0952,Male,30,Marketing,Content Specialist,L2,Hyderabad,Hybrid,2022-08-19,,No,,75500,7.8,3,2,No,1,2,25
+E0953,Male,26,Engineering,QA Engineer,L1,Pune,Hybrid,2023-02-13,,No,,70000,9.3,4,4,Yes,26,3,22
+E0954,Female,23,Engineering,Software Engineer,L1,Gurugram,Hybrid,2025-07-09,,No,,57500,6.4,3,4,No,10,0,20
+E0955,Female,27,Engineering,QA Engineer,L2,Pune,Hybrid,2023-10-22,,No,,104000,11.6,3,3,Yes,17,2,39
+E0956,Female,35,HR,HR Executive,L2,Hyderabad,Hybrid,2025-05-10,,No,,63000,5.9,2,4,No,26,0,45
+E0957,Male,21,Customer Support,Senior Support Associate,L1,Bengaluru,Office,2026-02-10,2026-03-30,Yes,Higher studies,28500,5.9,2,2,No,6,0,23
+E0958,Female,28,Engineering,QA Engineer,L2,Hyderabad,Office,2025-01-22,,No,,111500,10.4,4,3,No,7,1,8
+E0959,Female,27,HR,HR Executive,L2,Hyderabad,Hybrid,2021-07-30,,No,,53500,10,3,3,No,5,0,22
+E0960,Female,34,Sales,Account Manager,L3,Gurugram,Hybrid,2019-04-08,,No,,87000,4.2,2,3,No,20,1,21
+E0961,Male,35,Sales,Sales Executive,L2,Pune,Remote,2022-02-15,2024-06-05,Yes,Manager issues,61000,13.3,5,2,No,8,2,23
+E0962,Male,25,Engineering,QA Engineer,L1,Hyderabad,Remote,2022-04-05,,No,,69500,10.9,3,3,No,4,2,19
+E0963,Female,35,Sales,Sales Executive,L2,Pune,Office,2021-05-26,2026-02-07,Yes,Relocation,72000,1.8,1,2,No,6,0,28
+E0964,Male,30,Customer Support,Support Associate,L1,Pune,Hybrid,2021-10-14,2024-11-12,Yes,Career growth,29000,11.4,3,3,Yes,9,1,25
+E0965,Male,40,Customer Support,Team Lead,L4,Bengaluru,Office,2023-11-18,,No,,76000,5.2,3,3,No,25,2,22
+E0966,Male,31,Customer Support,Senior Support Associate,L2,Bengaluru,Office,2017-10-12,2024-11-16,Yes,Career growth,44500,7,3,2,Yes,18,2,18
+E0967,Male,42,Engineering,DevOps Engineer,L3,Gurugram,Office,2025-03-02,2025-07-26,Yes,Work-life balance,155000,11.8,3,3,Yes,16,1,0
+E0968,Male,37,Sales,Sales Manager,L3,Hyderabad,Office,2024-01-18,,No,,95000,10.2,3,4,No,14,2,36
+E0969,Female,32,Finance,Accounts Executive,L2,Hyderabad,Hybrid,2017-10-09,,No,,81000,5.5,3,3,No,2,2,16
+E0970,Male,30,Engineering,QA Engineer,L2,Pune,Hybrid,2021-06-09,2024-05-14,Yes,Higher studies,100000,11.2,4,1,No,11,0,32
+E0971,Female,27,Finance,Accounts Executive,L1,Hyderabad,Office,2021-03-05,,No,,45000,9.6,4,2,No,21,4,21
+E0972,Male,29,Engineering,QA Engineer,L1,Pune,Hybrid,2018-08-21,,No,,67000,11.8,3,3,No,16,3,0
+E0973,Female,34,Customer Support,Senior Support Associate,L2,Bengaluru,Office,2024-02-03,,No,,48500,14.9,4,3,Yes,21,2,23
+E0974,Male,30,Sales,Sales Executive,L2,Pune,Office,2018-02-11,2025-12-05,Yes,Work-life balance,70000,12,4,3,No,28,3,27
+E0975,Male,25,Engineering,Software Engineer,L1,Bengaluru,Office,2024-03-06,2026-01-23,Yes,Better pay elsewhere,59000,5.6,3,3,Yes,19,2,14
+E0976,Male,31,Engineering,DevOps Engineer,L2,Pune,Office,2025-11-12,,No,,109500,11.9,3,4,No,7,0,15
+E0977,Male,23,Customer Support,Support Associate,L1,Pune,Office,2024-11-22,,No,,30000,8.9,3,2,Yes,8,1,7
+E0978,Male,31,Sales,Account Manager,L3,Gurugram,Hybrid,2018-11-19,,No,,96500,12.5,5,3,No,21,2,25
+E0979,Male,28,Finance,Accounts Executive,L1,Bengaluru,Office,2022-07-25,,No,,48000,10.9,3,2,No,15,1,2
+E0980,Female,40,HR,Recruiter,L3,Gurugram,Hybrid,2018-08-23,2024-06-07,Yes,Career growth,97500,9.1,3,4,No,18,2,13
+E0981,Male,28,Engineering,Software Engineer,L1,Bengaluru,Hybrid,2020-01-20,2025-05-04,Yes,Better pay elsewhere,65500,10.6,3,1,No,10,1,19
+E0982,Male,26,Customer Support,Support Associate,L2,Pune,Office,2024-06-06,,No,,50000,11,4,3,Yes,22,0,14
+E0983,Male,32,Engineering,Software Engineer,L2,Bengaluru,Remote,2019-11-05,,No,,95500,9.8,3,4,No,8,1,11
+E0984,Female,39,Sales,Sales Manager,L3,Bengaluru,Office,2017-06-24,,No,,75500,6.9,2,4,No,11,2,22
+E0985,Female,26,Data & Analytics,Data Analyst,L1,Pune,Office,2022-07-07,2025-07-25,Yes,Better pay elsewhere,58500,5.8,2,3,No,2,2,3
+E0986,Female,37,Marketing,Content Specialist,L3,Pune,Office,2018-08-01,,No,,84500,11.5,3,3,No,14,4,19
+E0987,Male,28,HR,HR Executive,L1,Bengaluru,Office,2020-01-16,2025-04-30,Yes,Career growth,44500,12.3,2,3,No,24,4,24
+E0988,Male,40,Finance,Finance Manager,L3,Pune,Hybrid,2018-07-02,,No,,125000,11.3,3,3,No,13,5,6
+E0989,Female,33,HR,Recruiter,L2,Bengaluru,Hybrid,2016-05-04,,No,,62000,3.2,1,2,No,18,0,42
+E0990,Male,31,Sales,Sales Executive,L1,Pune,Remote,2020-08-09,,No,,46500,9.1,3,3,No,2,4,48
+E0991,Female,24,Sales,Sales Executive,L2,Hyderabad,Office,2024-05-26,2025-11-13,Yes,Career growth,66500,13.2,4,1,Yes,18,1,24
+E0992,Male,27,Sales,Sales Executive,L1,Hyderabad,Office,2020-06-06,,No,,40500,6.5,1,4,No,1,3,37
+E0993,Male,29,Engineering,DevOps Engineer,L2,Bengaluru,Office,2021-07-15,2024-05-07,Yes,Career growth,87500,8.1,3,4,No,1,4,29
+E0994,Male,34,Marketing,Marketing Executive,L2,Hyderabad,Office,2016-10-02,,No,,66500,6.5,4,4,No,8,4,20
+E0995,Male,22,Sales,Sales Executive,L1,Pune,Hybrid,2025-07-20,,No,,46000,7.9,3,3,No,19,0,26
+E0996,Male,27,Customer Support,Support Associate,L1,Bengaluru,Office,2023-06-18,,No,,24000,9.4,4,4,Yes,29,1,23
+E0997,Female,43,Customer Support,Team Lead,L3,Bengaluru,Office,2025-02-03,,No,,61000,4.6,2,3,No,11,1,28
+E0998,Male,35,Marketing,Content Specialist,L3,Bengaluru,Office,2018-12-24,2024-08-08,Yes,Manager issues,96000,3.9,3,2,Yes,15,4,21
+E0999,Male,34,Engineering,DevOps Engineer,L3,Pune,Hybrid,2019-09-18,,No,,113500,12.2,3,3,No,18,3,19
+E1000,Female,29,Sales,Sales Executive,L1,Gurugram,Hybrid,2020-03-20,2024-10-18,Yes,Work-life balance,45500,8.1,3,4,Yes,20,2,19

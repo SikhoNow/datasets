@@ -1,0 +1,61 @@
+restaurant_id,restaurant_name,city,cuisine,price_band,is_pure_veg,avg_prep_minutes,onboarded_on
+R001,Udupi House,Bengaluru,South Indian,Budget,Yes,15,2025-09-30
+R002,Dhaba Express,Bengaluru,North Indian,Mid,Yes,12,2024-04-14
+R003,Udupi Express,Bengaluru,South Indian,Mid,Yes,12,2023-06-29
+R004,Chaat Hub,Bengaluru,Street Food,Budget,No,10,2025-02-23
+R005,Pav Kitchen,Bengaluru,Street Food,Budget,Yes,16,2023-06-15
+R006,Tiffin House,Bengaluru,South Indian,Mid,Yes,10,2024-03-13
+R007,Chaat Adda,Bengaluru,Street Food,Budget,Yes,20,2025-03-23
+R008,Crust Co,Bengaluru,Pizza,Mid,No,16,2025-05-25
+R009,Pav Co,Bengaluru,Street Food,Budget,No,20,2025-10-14
+R010,Rolls Point,Bengaluru,Street Food,Budget,No,16,2023-10-13
+R011,Tiffin Cafe,Bengaluru,South Indian,Budget,Yes,9,2025-05-22
+R012,Idli Point,Bengaluru,South Indian,Budget,Yes,11,2023-11-28
+R013,Nawab House,Bengaluru,Biryani,Mid,No,19,2025-10-28
+R014,Nawab Kitchen,Bengaluru,Biryani,Mid,No,26,2024-03-16
+R015,Chaat Express,Bengaluru,Street Food,Budget,No,11,2025-02-23
+R016,Wok Kitchen,Hyderabad,Chinese,Mid,No,10,2025-05-08
+R017,Dhaba Cafe,Hyderabad,North Indian,Mid,No,9,2023-11-21
+R018,Sprout Corner,Hyderabad,Healthy,Mid,No,15,2024-06-27
+R019,Handi Co,Hyderabad,Biryani,Mid,No,20,2024-07-29
+R020,Noodle Express,Hyderabad,Chinese,Mid,No,17,2025-02-04
+R021,Rasoi House,Hyderabad,North Indian,Mid,Yes,12,2023-06-14
+R022,Slice Co,Hyderabad,Pizza,Mid,No,17,2023-10-20
+R023,Dragon Hub,Hyderabad,Chinese,Mid,No,15,2024-11-11
+R024,Sweet Junction,Hyderabad,Desserts,Budget,Yes,11,2024-08-11
+R025,Sundae Cafe,Hyderabad,Desserts,Mid,Yes,16,2024-10-02
+R026,Pav Hub,Hyderabad,Street Food,Budget,Yes,18,2024-01-21
+R027,Punjab Express,Hyderabad,North Indian,Premium,No,16,2024-10-16
+R028,Dragon Co,Hyderabad,Chinese,Mid,No,13,2023-11-17
+R029,Nawab Express,Hyderabad,Biryani,Mid,No,24,2025-10-18
+R030,Dum Junction,Hyderabad,Biryani,Premium,No,17,2024-04-18
+R031,Kulfi Corner,Pune,Desserts,Budget,Yes,14,2025-02-04
+R032,Punjab Hub,Pune,North Indian,Mid,No,11,2024-05-12
+R033,Kulfi Cafe,Pune,Desserts,Budget,Yes,11,2025-08-31
+R034,Punjab Co,Pune,North Indian,Budget,No,12,2024-04-13
+R035,Dhaba Point,Pune,North Indian,Premium,No,16,2023-06-02
+R036,Nawab Cafe,Pune,Biryani,Premium,No,17,2025-07-19
+R037,Idli Adda,Pune,South Indian,Mid,Yes,14,2024-09-22
+R038,Rasoi Junction,Pune,North Indian,Mid,No,18,2024-02-11
+R039,Sprout Point,Pune,Healthy,Premium,No,12,2023-11-11
+R040,Rolls House,Pune,Street Food,Budget,No,11,2024-07-20
+R041,Dum Express,Pune,Biryani,Premium,No,17,2025-08-15
+R042,Tandoor Kitchen,Pune,North Indian,Budget,Yes,16,2024-03-02
+R043,Rasoi Adda,Pune,North Indian,Premium,No,20,2023-11-01
+R044,Sundae Adda,Pune,Desserts,Budget,Yes,12,2025-03-26
+R045,Nawab Adda,Pune,Biryani,Mid,No,23,2025-05-28
+R046,Bowl Cafe,Delhi,Healthy,Mid,No,9,2025-05-31
+R047,Handi House,Delhi,Biryani,Mid,No,16,2024-03-03
+R048,Pav Point,Delhi,Street Food,Budget,No,14,2023-11-25
+R049,Tandoor Adda,Delhi,North Indian,Mid,No,9,2024-02-27
+R050,Oven Junction,Delhi,Pizza,Premium,No,11,2025-01-22
+R051,Pav Corner,Delhi,Street Food,Budget,No,16,2024-07-14
+R052,Rasoi Co,Delhi,North Indian,Budget,No,19,2023-11-02
+R053,Wok Cafe,Delhi,Chinese,Budget,No,12,2024-08-25
+R054,Punjab Kitchen,Delhi,North Indian,Mid,No,14,2025-01-14
+R055,Bowl Junction,Delhi,Healthy,Mid,Yes,11,2025-03-30
+R056,Handi Adda,Delhi,Biryani,Mid,No,14,2023-08-17
+R057,Sprout Cafe,Delhi,Healthy,Premium,No,13,2023-07-05
+R058,Tiffin Hub,Delhi,South Indian,Budget,Yes,8,2024-05-03
+R059,Punjab Corner,Delhi,North Indian,Mid,No,12,2023-08-30
+R060,Punjab Adda,Delhi,North Indian,Mid,No,17,2023-06-27

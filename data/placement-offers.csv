@@ -1,0 +1,605 @@
+offer_id,student_id,company_id,sector,role,ctc_lpa,offer_date,offer_status
+OF0001,ST0290,CMP024,IT Services,Support Engineer,4,2023-08-01,Accepted
+OF0002,ST0338,CMP005,Analytics,Data Analyst,3.7,2023-08-01,Accepted
+OF0003,ST0089,CMP022,Product,Software Engineer,10,2023-08-02,Accepted
+OF0004,ST0092,CMP008,EdTech,Academic Counsellor,4.2,2023-08-02,Declined
+OF0005,ST0258,CMP030,IT Services,Support Engineer,3.9,2023-08-03,Declined
+OF0006,ST0299,CMP005,Analytics,Data Analyst,5.2,2023-08-04,Accepted
+OF0007,ST0384,CMP012,BFSI,Business Analyst,4.9,2023-08-04,Accepted
+OF0008,ST0268,CMP028,Analytics,Data Analyst,4.1,2023-08-05,Accepted
+OF0009,ST0067,CMP065,IT Services,Software Engineer Trainee,3.8,2023-08-08,Accepted
+OF0010,ST0305,CMP035,Analytics,Business Analyst,4.2,2023-08-08,Declined
+OF0011,ST0318,CMP013,IT Services,Software Engineer Trainee,3.8,2023-08-08,Accepted
+OF0012,ST0130,CMP030,IT Services,Support Engineer,3.9,2023-08-11,Accepted
+OF0013,ST0005,CMP001,Core Engineering,Graduate Engineer Trainee,4,2023-08-13,Accepted
+OF0014,ST0033,CMP018,Product,Software Engineer,8.5,2023-08-13,Accepted
+OF0015,ST0108,CMP016,IT Services,Software Engineer Trainee,3.8,2023-08-15,Accepted
+OF0016,ST0298,CMP011,Core Engineering,Site Engineer,3.3,2023-08-15,Declined
+OF0017,ST0030,CMP032,Core Engineering,Site Engineer,5,2023-08-16,Accepted
+OF0018,ST0042,CMP064,Product,Software Engineer,12,2023-08-16,Accepted
+OF0019,ST0207,CMP030,IT Services,Support Engineer,4.7,2023-08-16,Accepted
+OF0020,ST0235,CMP031,IT Services,Associate Consultant,3.2,2023-08-16,Declined
+OF0021,ST0254,CMP035,Analytics,Business Analyst,6,2023-08-17,Declined
+OF0022,ST0069,CMP013,IT Services,Associate Consultant,4.9,2023-08-19,Accepted
+OF0023,ST0368,CMP067,Product,Software Engineer,11.7,2023-08-22,Declined
+OF0024,ST0196,CMP002,IT Services,Software Engineer Trainee,4.2,2023-08-23,Accepted
+OF0025,ST0011,CMP023,IT Services,Software Engineer Trainee,4,2023-08-25,Accepted
+OF0026,ST0373,CMP028,Analytics,Data Analyst,6.2,2023-08-25,Accepted
+OF0027,ST0309,CMP054,Analytics,Data Analyst,5.9,2023-08-26,Accepted
+OF0028,ST0229,CMP063,BFSI,Business Analyst,5.7,2023-09-02,Accepted
+OF0029,ST0311,CMP025,Analytics,Business Analyst,4.5,2023-09-04,Accepted
+OF0030,ST0214,CMP061,IT Services,Software Engineer Trainee,4.4,2023-09-05,Accepted
+OF0031,ST0164,CMP049,Product,Data Analyst,6.9,2023-09-07,Accepted
+OF0032,ST0189,CMP014,Consulting,Associate Consultant,4.7,2023-09-07,Accepted
+OF0033,ST0251,CMP068,IT Services,Support Engineer,4.5,2023-09-07,Accepted
+OF0034,ST0180,CMP017,IT Services,Support Engineer,3.8,2023-09-08,Accepted
+OF0035,ST0110,CMP031,IT Services,Support Engineer,4.2,2023-09-11,Declined
+OF0036,ST0399,CMP042,Product,Software Engineer,7.4,2023-09-11,Declined
+OF0037,ST0326,CMP027,IT Services,Associate Consultant,3.1,2023-09-12,Accepted
+OF0038,ST0075,CMP052,Consulting,Associate Consultant,7.3,2023-09-13,Accepted
+OF0039,ST0273,CMP037,IT Services,Associate Consultant,3.3,2023-09-13,Accepted
+OF0040,ST0313,CMP003,Analytics,Business Analyst,3.4,2023-09-14,Accepted
+OF0041,ST0070,CMP067,Product,Software Engineer,8.2,2023-09-17,Accepted
+OF0042,ST0184,CMP060,BFSI,Business Analyst,6.9,2023-09-18,Declined
+OF0043,ST0176,CMP025,Analytics,Business Analyst,6.5,2023-09-21,Declined
+OF0044,ST0161,CMP043,EdTech,Academic Counsellor,3.4,2023-09-22,Accepted
+OF0045,ST0199,CMP020,Core Engineering,Graduate Engineer Trainee,4.5,2023-09-22,Declined
+OF0046,ST0252,CMP043,EdTech,Academic Counsellor,5.6,2023-09-22,Accepted
+OF0047,ST0236,CMP026,IT Services,Associate Consultant,3.2,2023-09-24,Declined
+OF0048,ST0130,CMP037,IT Services,Associate Consultant,4.6,2023-09-25,Declined
+OF0049,ST0022,CMP029,BFSI,Business Analyst,4.7,2023-09-27,Accepted
+OF0050,ST0342,CMP019,IT Services,Software Engineer Trainee,4.1,2023-09-28,Accepted
+OF0051,ST0203,CMP055,Consulting,Business Analyst,7.1,2023-09-29,Declined
+OF0052,ST0104,CMP050,Core Engineering,Site Engineer,4.3,2023-09-30,Accepted
+OF0053,ST0178,CMP036,IT Services,Support Engineer,3.7,2023-10-01,Accepted
+OF0054,ST0375,CMP043,EdTech,Sales Trainee,3.7,2023-10-02,Accepted
+OF0055,ST0257,CMP042,Product,Data Analyst,12.6,2023-10-03,Accepted
+OF0056,ST0385,CMP044,IT Services,Support Engineer,3.6,2023-10-06,Accepted
+OF0057,ST0079,CMP065,IT Services,Software Engineer Trainee,4.7,2023-10-07,Accepted
+OF0058,ST0092,CMP023,IT Services,Software Engineer Trainee,3.4,2023-10-07,Accepted
+OF0059,ST0204,CMP037,IT Services,Support Engineer,3.8,2023-10-07,Accepted
+OF0060,ST0084,CMP064,Product,Software Engineer,9.9,2023-10-08,Accepted
+OF0061,ST0199,CMP013,IT Services,Software Engineer Trainee,3.9,2023-10-08,Accepted
+OF0062,ST0329,CMP031,IT Services,Software Engineer Trainee,3.8,2023-10-08,Accepted
+OF0063,ST0230,CMP007,BFSI,Business Analyst,5.9,2023-10-09,Declined
+OF0064,ST0220,CMP068,IT Services,Associate Consultant,3.5,2023-10-13,Accepted
+OF0065,ST0386,CMP063,BFSI,Operations Analyst,5.6,2023-10-14,Accepted
+OF0066,ST0300,CMP048,IT Services,Support Engineer,3.5,2023-10-15,Declined
+OF0067,ST0169,CMP065,IT Services,Software Engineer Trainee,3.9,2023-10-16,Declined
+OF0068,ST0267,CMP048,IT Services,Support Engineer,3.9,2023-10-22,Accepted
+OF0069,ST0371,CMP065,IT Services,Software Engineer Trainee,3.3,2023-10-23,Accepted
+OF0070,ST0222,CMP033,IT Services,Software Engineer Trainee,3.8,2023-10-27,Accepted
+OF0071,ST0304,CMP029,BFSI,Operations Analyst,3.9,2023-10-27,Accepted
+OF0072,ST0035,CMP064,Product,Data Analyst,4.7,2023-10-29,Accepted
+OF0073,ST0107,CMP021,Core Engineering,Site Engineer,4.8,2023-10-29,Accepted
+OF0074,ST0195,CMP028,Analytics,Business Analyst,4.4,2023-10-29,Accepted
+OF0075,ST0301,CMP019,IT Services,Software Engineer Trainee,3.3,2023-10-29,Accepted
+OF0076,ST0165,CMP005,Analytics,Business Analyst,7.5,2023-10-30,Accepted
+OF0077,ST0358,CMP064,Product,Data Analyst,14.7,2023-10-30,Accepted
+OF0078,ST0278,CMP052,Consulting,Business Analyst,6,2023-11-01,Declined
+OF0079,ST0108,CMP061,IT Services,Associate Consultant,3.6,2023-11-03,Declined
+OF0080,ST0039,CMP055,Consulting,Associate Consultant,7.5,2023-11-06,Accepted
+OF0081,ST0098,CMP050,Core Engineering,Site Engineer,4.6,2023-11-06,Accepted
+OF0082,ST0264,CMP056,Core Engineering,Graduate Engineer Trainee,5.2,2023-11-06,Accepted
+OF0083,ST0400,CMP024,IT Services,Software Engineer Trainee,4.3,2023-11-06,Declined
+OF0084,ST0344,CMP039,EdTech,Sales Trainee,4.3,2023-11-07,Accepted
+OF0085,ST0209,CMP055,Consulting,Business Analyst,8.5,2023-11-09,Accepted
+OF0086,ST0134,CMP061,IT Services,Software Engineer Trainee,3.8,2023-11-11,Accepted
+OF0087,ST0020,CMP065,IT Services,Support Engineer,4.2,2023-11-15,Declined
+OF0088,ST0235,CMP015,IT Services,Associate Consultant,4.1,2023-11-15,Declined
+OF0089,ST0361,CMP067,Product,Software Engineer,14.1,2023-11-15,Declined
+OF0090,ST0237,CMP007,BFSI,Business Analyst,5.2,2023-11-17,Declined
+OF0091,ST0297,CMP024,IT Services,Associate Consultant,3.2,2023-11-17,Accepted
+OF0092,ST0378,CMP013,IT Services,Support Engineer,4.2,2023-11-17,Accepted
+OF0093,ST0383,CMP015,IT Services,Software Engineer Trainee,3.9,2023-11-20,Accepted
+OF0094,ST0112,CMP009,Core Engineering,Site Engineer,5,2023-11-21,Accepted
+OF0095,ST0014,CMP068,IT Services,Software Engineer Trainee,4.2,2023-11-23,Accepted
+OF0096,ST0192,CMP013,IT Services,Support Engineer,4.3,2023-11-23,Accepted
+OF0097,ST0223,CMP016,IT Services,Associate Consultant,3.4,2023-11-23,Accepted
+OF0098,ST0048,CMP028,Analytics,Data Analyst,6.5,2023-11-24,Accepted
+OF0099,ST0225,CMP044,IT Services,Associate Consultant,3.6,2023-11-27,Accepted
+OF0100,ST0245,CMP066,BFSI,Operations Analyst,4.7,2023-11-27,Accepted
+OF0101,ST0261,CMP060,BFSI,Data Analyst,6.8,2023-11-27,Declined
+OF0102,ST0317,CMP058,Consulting,Associate Consultant,8.7,2023-11-27,Accepted
+OF0103,ST0038,CMP013,IT Services,Support Engineer,3.7,2023-11-29,Accepted
+OF0104,ST0120,CMP017,IT Services,Associate Consultant,3.9,2023-11-30,Declined
+OF0105,ST0221,CMP041,BFSI,Business Analyst,5.4,2023-12-01,Accepted
+OF0106,ST0109,CMP031,IT Services,Support Engineer,4.8,2023-12-02,Declined
+OF0107,ST0356,CMP056,Core Engineering,Design Engineer,3.7,2023-12-02,Accepted
+OF0108,ST0263,CMP039,EdTech,Sales Trainee,4.8,2023-12-05,Accepted
+OF0109,ST0329,CMP030,IT Services,Support Engineer,3.3,2023-12-05,Declined
+OF0110,ST0333,CMP035,Analytics,Data Analyst,7.2,2023-12-05,Accepted
+OF0111,ST0046,CMP023,IT Services,Support Engineer,3.7,2023-12-09,Accepted
+OF0112,ST0096,CMP023,IT Services,Software Engineer Trainee,3.2,2023-12-09,Accepted
+OF0113,ST0184,CMP040,EdTech,Sales Trainee,4.7,2023-12-09,Accepted
+OF0114,ST0124,CMP070,IT Services,Support Engineer,4.4,2023-12-11,Accepted
+OF0115,ST0284,CMP045,Analytics,Data Analyst,6.3,2023-12-12,Declined
+OF0116,ST0364,CMP049,Product,Software Engineer,7.2,2023-12-12,Accepted
+OF0117,ST0067,CMP001,Core Engineering,Graduate Engineer Trainee,3.5,2023-12-14,Declined
+OF0118,ST0102,CMP064,Product,Data Analyst,9.9,2023-12-14,Accepted
+OF0119,ST0288,CMP053,Core Engineering,Design Engineer,3.6,2023-12-15,Accepted
+OF0120,ST0111,CMP067,Product,Data Analyst,12.8,2023-12-16,Accepted
+OF0121,ST0110,CMP036,IT Services,Associate Consultant,4,2023-12-21,Accepted
+OF0122,ST0246,CMP037,IT Services,Software Engineer Trainee,3.3,2023-12-22,Accepted
+OF0123,ST0396,CMP042,Product,Data Analyst,8.7,2024-01-01,Accepted
+OF0124,ST0030,CMP035,Analytics,Business Analyst,5.8,2024-01-04,Declined
+OF0125,ST0149,CMP065,IT Services,Associate Consultant,3.8,2024-01-04,Accepted
+OF0126,ST0322,CMP002,IT Services,Software Engineer Trainee,5.4,2024-01-05,Accepted
+OF0127,ST0218,CMP015,IT Services,Associate Consultant,3.3,2024-01-07,Accepted
+OF0128,ST0296,CMP044,IT Services,Software Engineer Trainee,4.6,2024-01-07,Accepted
+OF0129,ST0325,CMP046,IT Services,Support Engineer,3.2,2024-01-07,Accepted
+OF0130,ST0389,CMP018,Product,Software Engineer,8.2,2024-01-07,Accepted
+OF0131,ST0326,CMP030,IT Services,Software Engineer Trainee,3.3,2024-01-08,Declined
+OF0132,ST0391,CMP003,Analytics,Data Analyst,6.5,2024-01-09,Declined
+OF0133,ST0088,CMP031,IT Services,Support Engineer,4.6,2024-01-10,Accepted
+OF0134,ST0210,CMP018,Product,Data Analyst,6.9,2024-01-11,Accepted
+OF0135,ST0182,CMP033,IT Services,Associate Consultant,3.7,2024-01-13,Declined
+OF0136,ST0253,CMP014,Consulting,Associate Consultant,7.3,2024-01-14,Declined
+OF0137,ST0400,CMP035,Analytics,Data Analyst,6.6,2024-01-14,Accepted
+OF0138,ST0047,CMP054,Analytics,Business Analyst,7.1,2024-01-15,Accepted
+OF0139,ST0284,CMP026,IT Services,Software Engineer Trainee,4.5,2024-01-15,Accepted
+OF0140,ST0183,CMP007,BFSI,Operations Analyst,4.5,2024-01-18,Accepted
+OF0141,ST0366,CMP037,IT Services,Software Engineer Trainee,4.3,2024-01-19,Accepted
+OF0142,ST0200,CMP005,Analytics,Data Analyst,4.3,2024-01-25,Accepted
+OF0143,ST0310,CMP054,Analytics,Data Analyst,6.3,2024-01-25,Accepted
+OF0144,ST0380,CMP046,IT Services,Associate Consultant,3.7,2024-01-29,Accepted
+OF0145,ST0236,CMP014,Consulting,Associate Consultant,6.4,2024-01-30,Accepted
+OF0146,ST0002,CMP001,Core Engineering,Site Engineer,4.9,2024-01-31,Declined
+OF0147,ST0202,CMP046,IT Services,Software Engineer Trainee,3.9,2024-01-31,Accepted
+OF0148,ST0013,CMP011,Core Engineering,Graduate Engineer Trainee,4.7,2024-02-02,Accepted
+OF0149,ST0150,CMP040,EdTech,Academic Counsellor,4,2024-02-02,Accepted
+OF0150,ST0205,CMP061,IT Services,Associate Consultant,5.1,2024-02-02,Accepted
+OF0151,ST0298,CMP001,Core Engineering,Site Engineer,4.2,2024-02-03,Accepted
+OF0152,ST0274,CMP068,IT Services,Support Engineer,3.7,2024-02-04,Declined
+OF0153,ST0365,CMP048,IT Services,Support Engineer,3.5,2024-02-05,Accepted
+OF0154,ST0063,CMP019,IT Services,Support Engineer,3.9,2024-02-06,Accepted
+OF0155,ST0082,CMP044,IT Services,Software Engineer Trainee,3.7,2024-02-07,Accepted
+OF0156,ST0305,CMP066,BFSI,Operations Analyst,6.8,2024-02-07,Declined
+OF0157,ST0039,CMP048,IT Services,Software Engineer Trainee,3.3,2024-02-10,Declined
+OF0158,ST0120,CMP047,BFSI,Data Analyst,5.6,2024-02-10,Declined
+OF0159,ST0191,CMP022,Product,Software Engineer,11.9,2024-02-11,Accepted
+OF0160,ST0248,CMP024,IT Services,Software Engineer Trainee,4.8,2024-02-11,Accepted
+OF0161,ST0354,CMP070,IT Services,Associate Consultant,2.9,2024-02-11,Accepted
+OF0162,ST0242,CMP020,Core Engineering,Graduate Engineer Trainee,3.4,2024-02-12,Accepted
+OF0163,ST0269,CMP046,IT Services,Associate Consultant,2.9,2024-02-12,Accepted
+OF0164,ST0225,CMP044,IT Services,Support Engineer,3.4,2024-02-15,Declined
+OF0165,ST0258,CMP070,IT Services,Software Engineer Trainee,4.4,2024-02-15,Accepted
+OF0166,ST0341,CMP049,Product,Software Engineer,12.2,2024-02-15,Accepted
+OF0167,ST0052,CMP046,IT Services,Associate Consultant,4.7,2024-02-17,Accepted
+OF0168,ST0162,CMP018,Product,Data Analyst,10.6,2024-02-19,Accepted
+OF0169,ST0291,CMP027,IT Services,Software Engineer Trainee,3.5,2024-02-19,Accepted
+OF0170,ST0336,CMP023,IT Services,Software Engineer Trainee,3.7,2024-02-19,Accepted
+OF0171,ST0171,CMP015,IT Services,Associate Consultant,4,2024-02-22,Accepted
+OF0172,ST0041,CMP001,Core Engineering,Site Engineer,3.4,2024-02-24,Accepted
+OF0173,ST0254,CMP040,EdTech,Sales Trainee,5.2,2024-02-24,Accepted
+OF0174,ST0271,CMP017,IT Services,Support Engineer,4.4,2024-02-24,Accepted
+OF0175,ST0382,CMP006,Consulting,Associate Consultant,9.6,2024-02-24,Accepted
+OF0176,ST0244,CMP047,BFSI,Operations Analyst,6.8,2024-02-25,Declined
+OF0177,ST0087,CMP037,IT Services,Software Engineer Trainee,4.5,2024-02-26,Accepted
+OF0178,ST0163,CMP036,IT Services,Associate Consultant,3.8,2024-02-28,Declined
+OF0179,ST0182,CMP013,IT Services,Software Engineer Trainee,3.2,2024-02-29,Accepted
+OF0180,ST0293,CMP023,IT Services,Software Engineer Trainee,4.1,2024-03-01,Accepted
+OF0181,ST0318,CMP058,Consulting,Business Analyst,7.1,2024-03-01,Declined
+OF0182,ST0279,CMP054,Analytics,Data Analyst,6.1,2024-03-03,Accepted
+OF0183,ST0237,CMP061,IT Services,Support Engineer,2.9,2024-03-04,Accepted
+OF0184,ST0344,CMP061,IT Services,Support Engineer,4.8,2024-03-04,Declined
+OF0185,ST0359,CMP023,IT Services,Software Engineer Trainee,2.9,2024-03-04,Accepted
+OF0186,ST0244,CMP067,Product,Data Analyst,12.2,2024-03-06,Accepted
+OF0187,ST0179,CMP008,EdTech,Sales Trainee,4.4,2024-03-07,Accepted
+OF0188,ST0338,CMP018,Product,Data Analyst,9.5,2024-03-07,Declined
+OF0189,ST0358,CMP056,Core Engineering,Site Engineer,4.8,2024-03-09,Declined
+OF0190,ST0143,CMP002,IT Services,Software Engineer Trainee,2.9,2024-03-10,Declined
+OF0191,ST0278,CMP026,IT Services,Associate Consultant,3.3,2024-03-11,Accepted
+OF0192,ST0078,CMP023,IT Services,Associate Consultant,4.2,2024-03-14,Declined
+OF0193,ST0149,CMP066,BFSI,Data Analyst,4.1,2024-03-14,Declined
+OF0194,ST0072,CMP068,IT Services,Software Engineer Trainee,5.2,2024-03-16,Accepted
+OF0195,ST0368,CMP034,Core Engineering,Design Engineer,4.6,2024-03-18,Accepted
+OF0196,ST0256,CMP066,BFSI,Business Analyst,4.8,2024-03-19,Accepted
+OF0197,ST0111,CMP013,IT Services,Support Engineer,4.6,2024-03-20,Declined
+OF0198,ST0203,CMP032,Core Engineering,Graduate Engineer Trainee,3.7,2024-03-20,Accepted
+OF0199,ST0320,CMP057,BFSI,Operations Analyst,5.5,2024-03-20,Accepted
+OF0200,ST0059,CMP045,Analytics,Data Analyst,6.9,2024-03-22,Declined
+OF0201,ST0363,CMP016,IT Services,Associate Consultant,3.9,2024-03-23,Accepted
+OF0202,ST0103,CMP059,Analytics,Data Analyst,5.2,2024-03-24,Accepted
+OF0203,ST0006,CMP046,IT Services,Associate Consultant,3.8,2024-03-25,Accepted
+OF0204,ST0157,CMP041,BFSI,Operations Analyst,5.3,2024-03-26,Accepted
+OF0205,ST0011,CMP022,Product,Data Analyst,9.3,2024-03-28,Declined
+OF0206,ST0373,CMP056,Core Engineering,Design Engineer,6,2024-03-28,Declined
+OF0207,ST0226,CMP021,Core Engineering,Site Engineer,5.5,2024-03-29,Accepted
+OF0208,ST0165,CMP068,IT Services,Software Engineer Trainee,3.9,2024-04-02,Declined
+OF0209,ST0105,CMP022,Product,Software Engineer,11.1,2024-04-03,Accepted
+OF0210,ST0010,CMP002,IT Services,Support Engineer,3.5,2024-04-04,Accepted
+OF0211,ST0145,CMP016,IT Services,Associate Consultant,4.5,2024-04-04,Accepted
+OF0212,ST0308,CMP023,IT Services,Software Engineer Trainee,4.7,2024-04-04,Accepted
+OF0213,ST0212,CMP060,BFSI,Business Analyst,6.5,2024-04-06,Accepted
+OF0214,ST0289,CMP059,Analytics,Business Analyst,5.6,2024-04-07,Accepted
+OF0215,ST0133,CMP025,Analytics,Business Analyst,5.5,2024-04-09,Accepted
+OF0216,ST0334,CMP021,Core Engineering,Graduate Engineer Trainee,5.3,2024-04-09,Declined
+OF0217,ST0341,CMP027,IT Services,Support Engineer,4.4,2024-04-11,Declined
+OF0218,ST0151,CMP013,IT Services,Support Engineer,4.2,2024-04-12,Accepted
+OF0219,ST0169,CMP037,IT Services,Support Engineer,4.5,2024-04-14,Accepted
+OF0220,ST0217,CMP024,IT Services,Support Engineer,2.9,2024-04-14,Accepted
+OF0221,ST0377,CMP020,Core Engineering,Graduate Engineer Trainee,5,2024-04-15,Accepted
+OF0222,ST0118,CMP003,Analytics,Data Analyst,5.4,2024-04-16,Accepted
+OF0223,ST0188,CMP002,IT Services,Software Engineer Trainee,3.2,2024-04-16,Accepted
+OF0224,ST0369,CMP037,IT Services,Support Engineer,4.3,2024-04-16,Accepted
+OF0225,ST0049,CMP016,IT Services,Support Engineer,5.3,2024-04-17,Accepted
+OF0226,ST0391,CMP022,Product,Data Analyst,6.5,2024-04-17,Accepted
+OF0227,ST0093,CMP068,IT Services,Software Engineer Trainee,4,2024-04-20,Accepted
+OF0228,ST0091,CMP067,Product,Software Engineer,11.5,2024-04-21,Accepted
+OF0229,ST0198,CMP070,IT Services,Software Engineer Trainee,3.1,2024-04-27,Declined
+OF0230,ST0498,CMP013,IT Services,Software Engineer Trainee,2.9,2024-08-01,Declined
+OF0231,ST0516,CMP030,IT Services,Software Engineer Trainee,4.5,2024-08-01,Accepted
+OF0232,ST0634,CMP023,IT Services,Software Engineer Trainee,3.7,2024-08-01,Accepted
+OF0233,ST0646,CMP065,IT Services,Support Engineer,4,2024-08-01,Accepted
+OF0234,ST0413,CMP007,BFSI,Business Analyst,5.5,2024-08-04,Accepted
+OF0235,ST0681,CMP006,Consulting,Associate Consultant,7.7,2024-08-07,Accepted
+OF0236,ST0698,CMP001,Core Engineering,Site Engineer,3.1,2024-08-08,Declined
+OF0237,ST0620,CMP056,Core Engineering,Graduate Engineer Trainee,4,2024-08-09,Accepted
+OF0238,ST0454,CMP050,Core Engineering,Graduate Engineer Trainee,6,2024-08-10,Accepted
+OF0239,ST0505,CMP017,IT Services,Support Engineer,3.9,2024-08-13,Accepted
+OF0240,ST0426,CMP046,IT Services,Software Engineer Trainee,3.6,2024-08-14,Accepted
+OF0241,ST0462,CMP022,Product,Data Analyst,12.3,2024-08-15,Accepted
+OF0242,ST0762,CMP030,IT Services,Support Engineer,3.6,2024-08-15,Accepted
+OF0243,ST0592,CMP014,Consulting,Associate Consultant,6,2024-08-17,Declined
+OF0244,ST0621,CMP043,EdTech,Sales Trainee,4.6,2024-08-17,Accepted
+OF0245,ST0667,CMP028,Analytics,Data Analyst,3.8,2024-08-18,Accepted
+OF0246,ST0775,CMP031,IT Services,Support Engineer,4.5,2024-08-20,Accepted
+OF0247,ST0421,CMP059,Analytics,Data Analyst,6.1,2024-08-22,Accepted
+OF0248,ST0449,CMP029,BFSI,Business Analyst,5.3,2024-08-29,Accepted
+OF0249,ST0785,CMP036,IT Services,Associate Consultant,4.2,2024-08-31,Accepted
+OF0250,ST0710,CMP046,IT Services,Support Engineer,4.4,2024-09-01,Declined
+OF0251,ST0666,CMP064,Product,Software Engineer,7.9,2024-09-03,Accepted
+OF0252,ST0599,CMP039,EdTech,Sales Trainee,4.1,2024-09-05,Declined
+OF0253,ST0589,CMP003,Analytics,Data Analyst,8.4,2024-09-06,Accepted
+OF0254,ST0663,CMP063,BFSI,Operations Analyst,5.4,2024-09-06,Declined
+OF0255,ST0745,CMP015,IT Services,Associate Consultant,3.6,2024-09-06,Accepted
+OF0256,ST0433,CMP063,BFSI,Data Analyst,4.6,2024-09-08,Accepted
+OF0257,ST0436,CMP030,IT Services,Associate Consultant,4.2,2024-09-08,Accepted
+OF0258,ST0465,CMP007,BFSI,Data Analyst,5.8,2024-09-09,Declined
+OF0259,ST0722,CMP050,Core Engineering,Site Engineer,6.1,2024-09-09,Accepted
+OF0260,ST0752,CMP046,IT Services,Software Engineer Trainee,3.6,2024-09-09,Accepted
+OF0261,ST0641,CMP070,IT Services,Associate Consultant,3.4,2024-09-10,Accepted
+OF0262,ST0464,CMP019,IT Services,Support Engineer,3.5,2024-09-11,Accepted
+OF0263,ST0526,CMP047,BFSI,Operations Analyst,7.4,2024-09-12,Accepted
+OF0264,ST0580,CMP056,Core Engineering,Design Engineer,5.2,2024-09-12,Accepted
+OF0265,ST0588,CMP026,IT Services,Associate Consultant,4.3,2024-09-12,Accepted
+OF0266,ST0598,CMP021,Core Engineering,Site Engineer,2.8,2024-09-12,Accepted
+OF0267,ST0578,CMP034,Core Engineering,Graduate Engineer Trainee,5.6,2024-09-13,Accepted
+OF0268,ST0726,CMP044,IT Services,Support Engineer,5,2024-09-13,Accepted
+OF0269,ST0751,CMP046,IT Services,Support Engineer,4.5,2024-09-13,Accepted
+OF0270,ST0755,CMP060,BFSI,Data Analyst,5.9,2024-09-13,Accepted
+OF0271,ST0678,CMP042,Product,Data Analyst,9.9,2024-09-16,Declined
+OF0272,ST0741,CMP052,Consulting,Associate Consultant,8.2,2024-09-19,Accepted
+OF0273,ST0572,CMP044,IT Services,Support Engineer,4,2024-09-20,Accepted
+OF0274,ST0618,CMP061,IT Services,Support Engineer,4,2024-09-26,Accepted
+OF0275,ST0656,CMP042,Product,Software Engineer,10.1,2024-09-27,Accepted
+OF0276,ST0410,CMP061,IT Services,Support Engineer,3.5,2024-09-28,Declined
+OF0277,ST0748,CMP017,IT Services,Support Engineer,4.2,2024-09-29,Accepted
+OF0278,ST0498,CMP063,BFSI,Business Analyst,4.9,2024-10-02,Declined
+OF0279,ST0594,CMP005,Analytics,Data Analyst,4.2,2024-10-04,Declined
+OF0280,ST0432,CMP065,IT Services,Support Engineer,3.4,2024-10-05,Accepted
+OF0281,ST0655,CMP026,IT Services,Associate Consultant,3.9,2024-10-06,Accepted
+OF0282,ST0564,CMP002,IT Services,Software Engineer Trainee,4.4,2024-10-10,Accepted
+OF0283,ST0621,CMP047,BFSI,Data Analyst,5.2,2024-10-11,Declined
+OF0284,ST0614,CMP068,IT Services,Software Engineer Trainee,4.2,2024-10-12,Declined
+OF0285,ST0436,CMP013,IT Services,Support Engineer,4.1,2024-10-16,Declined
+OF0286,ST0658,CMP050,Core Engineering,Design Engineer,4.1,2024-10-16,Declined
+OF0287,ST0571,CMP025,Analytics,Data Analyst,6.9,2024-10-20,Accepted
+OF0288,ST0591,CMP043,EdTech,Academic Counsellor,4.3,2024-10-20,Accepted
+OF0289,ST0800,CMP047,BFSI,Business Analyst,5.2,2024-10-20,Declined
+OF0290,ST0560,CMP070,IT Services,Software Engineer Trainee,4.3,2024-10-24,Accepted
+OF0291,ST0615,CMP001,Core Engineering,Site Engineer,4.9,2024-10-26,Accepted
+OF0292,ST0679,CMP027,IT Services,Software Engineer Trainee,3.8,2024-10-28,Accepted
+OF0293,ST0686,CMP047,BFSI,Business Analyst,3.4,2024-11-02,Accepted
+OF0294,ST0471,CMP024,IT Services,Software Engineer Trainee,3.8,2024-11-04,Accepted
+OF0295,ST0592,CMP052,Consulting,Associate Consultant,5.7,2024-11-04,Accepted
+OF0296,ST0645,CMP027,IT Services,Associate Consultant,4,2024-11-04,Accepted
+OF0297,ST0448,CMP045,Analytics,Data Analyst,7.3,2024-11-05,Declined
+OF0298,ST0443,CMP026,IT Services,Software Engineer Trainee,4.9,2024-11-06,Accepted
+OF0299,ST0464,CMP016,IT Services,Software Engineer Trainee,3.9,2024-11-06,Declined
+OF0300,ST0571,CMP048,IT Services,Support Engineer,3.5,2024-11-09,Declined
+OF0301,ST0623,CMP054,Analytics,Data Analyst,7,2024-11-09,Declined
+OF0302,ST0778,CMP013,IT Services,Associate Consultant,3.1,2024-11-13,Accepted
+OF0303,ST0556,CMP018,Product,Software Engineer,8.2,2024-11-14,Accepted
+OF0304,ST0579,CMP068,IT Services,Software Engineer Trainee,3.4,2024-11-14,Accepted
+OF0305,ST0651,CMP032,Core Engineering,Design Engineer,4,2024-11-14,Declined
+OF0306,ST0739,CMP034,Core Engineering,Design Engineer,3.9,2024-11-14,Accepted
+OF0307,ST0576,CMP027,IT Services,Associate Consultant,3.6,2024-11-18,Accepted
+OF0308,ST0603,CMP036,IT Services,Support Engineer,4.4,2024-11-26,Accepted
+OF0309,ST0800,CMP025,Analytics,Data Analyst,4,2024-11-27,Accepted
+OF0310,ST0508,CMP005,Analytics,Data Analyst,5.8,2024-11-29,Declined
+OF0311,ST0425,CMP002,IT Services,Software Engineer Trainee,3.3,2024-12-01,Accepted
+OF0312,ST0685,CMP013,IT Services,Support Engineer,4.3,2024-12-01,Accepted
+OF0313,ST0521,CMP003,Analytics,Business Analyst,7.3,2024-12-02,Accepted
+OF0314,ST0515,CMP030,IT Services,Associate Consultant,3.3,2024-12-05,Accepted
+OF0315,ST0683,CMP036,IT Services,Software Engineer Trainee,4.4,2024-12-06,Accepted
+OF0316,ST0669,CMP044,IT Services,Support Engineer,4.1,2024-12-07,Accepted
+OF0317,ST0445,CMP065,IT Services,Associate Consultant,3.7,2024-12-08,Declined
+OF0318,ST0406,CMP034,Core Engineering,Site Engineer,3.7,2024-12-10,Accepted
+OF0319,ST0599,CMP008,EdTech,Academic Counsellor,4,2024-12-10,Accepted
+OF0320,ST0790,CMP062,BFSI,Operations Analyst,3.6,2024-12-10,Accepted
+OF0321,ST0646,CMP054,Analytics,Data Analyst,5.5,2024-12-12,Declined
+OF0322,ST0466,CMP024,IT Services,Associate Consultant,3.5,2024-12-13,Accepted
+OF0323,ST0669,CMP047,BFSI,Business Analyst,6.4,2024-12-15,Declined
+OF0324,ST0452,CMP055,Consulting,Associate Consultant,6.9,2024-12-16,Accepted
+OF0325,ST0468,CMP065,IT Services,Associate Consultant,3.8,2024-12-17,Accepted
+OF0326,ST0422,CMP022,Product,Software Engineer,11.8,2024-12-18,Declined
+OF0327,ST0783,CMP047,BFSI,Data Analyst,5.2,2024-12-18,Accepted
+OF0328,ST0797,CMP046,IT Services,Associate Consultant,2.6,2024-12-18,Accepted
+OF0329,ST0476,CMP070,IT Services,Associate Consultant,4.4,2024-12-20,Declined
+OF0330,ST0704,CMP062,BFSI,Operations Analyst,5.5,2024-12-20,Accepted
+OF0331,ST0775,CMP013,IT Services,Support Engineer,3.8,2024-12-20,Declined
+OF0332,ST0410,CMP067,Product,Software Engineer,10.8,2024-12-21,Declined
+OF0333,ST0457,CMP012,BFSI,Operations Analyst,4.2,2024-12-22,Accepted
+OF0334,ST0693,CMP058,Consulting,Business Analyst,6.6,2024-12-23,Accepted
+OF0335,ST0713,CMP046,IT Services,Software Engineer Trainee,3.2,2024-12-24,Accepted
+OF0336,ST0590,CMP031,IT Services,Software Engineer Trainee,4.1,2024-12-25,Accepted
+OF0337,ST0516,CMP030,IT Services,Software Engineer Trainee,4.8,2024-12-26,Declined
+OF0338,ST0701,CMP027,IT Services,Software Engineer Trainee,3.7,2024-12-26,Accepted
+OF0339,ST0541,CMP065,IT Services,Associate Consultant,3.7,2024-12-27,Accepted
+OF0340,ST0610,CMP013,IT Services,Software Engineer Trainee,3.8,2024-12-28,Accepted
+OF0341,ST0789,CMP033,IT Services,Associate Consultant,3.6,2024-12-28,Accepted
+OF0342,ST0601,CMP056,Core Engineering,Site Engineer,5.3,2024-12-29,Accepted
+OF0343,ST0630,CMP018,Product,Data Analyst,7.4,2024-12-29,Declined
+OF0344,ST0481,CMP010,BFSI,Business Analyst,2.8,2024-12-31,Accepted
+OF0345,ST0556,CMP025,Analytics,Data Analyst,6.3,2025-01-02,Declined
+OF0346,ST0783,CMP031,IT Services,Software Engineer Trainee,4.2,2025-01-02,Declined
+OF0347,ST0441,CMP045,Analytics,Data Analyst,7,2025-01-05,Accepted
+OF0348,ST0658,CMP030,IT Services,Support Engineer,4.4,2025-01-06,Accepted
+OF0349,ST0527,CMP039,EdTech,Academic Counsellor,4.1,2025-01-09,Declined
+OF0350,ST0470,CMP038,EdTech,Academic Counsellor,3.7,2025-01-10,Accepted
+OF0351,ST0511,CMP039,EdTech,Sales Trainee,4.3,2025-01-10,Accepted
+OF0352,ST0527,CMP018,Product,Software Engineer,10.2,2025-01-10,Accepted
+OF0353,ST0463,CMP035,Analytics,Data Analyst,7.4,2025-01-11,Accepted
+OF0354,ST0476,CMP028,Analytics,Data Analyst,7.6,2025-01-12,Accepted
+OF0355,ST0723,CMP009,Core Engineering,Site Engineer,4.6,2025-01-14,Accepted
+OF0356,ST0530,CMP027,IT Services,Support Engineer,4.2,2025-01-15,Accepted
+OF0357,ST0583,CMP065,IT Services,Support Engineer,3.5,2025-01-15,Accepted
+OF0358,ST0685,CMP048,IT Services,Associate Consultant,3.5,2025-01-16,Declined
+OF0359,ST0738,CMP070,IT Services,Support Engineer,4.4,2025-01-17,Accepted
+OF0360,ST0451,CMP022,Product,Data Analyst,11.6,2025-01-20,Declined
+OF0361,ST0675,CMP028,Analytics,Data Analyst,3.8,2025-01-20,Accepted
+OF0362,ST0632,CMP027,IT Services,Associate Consultant,4.1,2025-01-21,Accepted
+OF0363,ST0661,CMP050,Core Engineering,Site Engineer,5.4,2025-01-24,Accepted
+OF0364,ST0418,CMP059,Analytics,Data Analyst,4.9,2025-01-25,Accepted
+OF0365,ST0445,CMP040,EdTech,Academic Counsellor,4.8,2025-01-28,Accepted
+OF0366,ST0594,CMP015,IT Services,Support Engineer,4.4,2025-01-30,Declined
+OF0367,ST0453,CMP034,Core Engineering,Site Engineer,2.9,2025-02-02,Accepted
+OF0368,ST0781,CMP025,Analytics,Business Analyst,6.8,2025-02-02,Declined
+OF0369,ST0545,CMP010,BFSI,Data Analyst,4.9,2025-02-03,Declined
+OF0370,ST0465,CMP023,IT Services,Support Engineer,4.5,2025-02-04,Accepted
+OF0371,ST0657,CMP036,IT Services,Associate Consultant,3.3,2025-02-05,Declined
+OF0372,ST0657,CMP013,IT Services,Associate Consultant,4,2025-02-05,Accepted
+OF0373,ST0451,CMP014,Consulting,Business Analyst,5.4,2025-02-09,Accepted
+OF0374,ST0604,CMP064,Product,Data Analyst,9.6,2025-02-09,Accepted
+OF0375,ST0718,CMP067,Product,Data Analyst,8.4,2025-02-09,Declined
+OF0376,ST0519,CMP020,Core Engineering,Site Engineer,5.2,2025-02-10,Declined
+OF0377,ST0402,CMP016,IT Services,Support Engineer,4.2,2025-02-11,Declined
+OF0378,ST0506,CMP063,BFSI,Data Analyst,4.2,2025-02-12,Accepted
+OF0379,ST0552,CMP023,IT Services,Software Engineer Trainee,4.3,2025-02-14,Accepted
+OF0380,ST0522,CMP036,IT Services,Associate Consultant,3.7,2025-02-18,Accepted
+OF0381,ST0699,CMP061,IT Services,Software Engineer Trainee,4.5,2025-02-19,Accepted
+OF0382,ST0614,CMP067,Product,Data Analyst,10,2025-02-21,Accepted
+OF0383,ST0662,CMP058,Consulting,Business Analyst,5.6,2025-02-23,Accepted
+OF0384,ST0482,CMP044,IT Services,Support Engineer,4.5,2025-02-28,Accepted
+OF0385,ST0717,CMP020,Core Engineering,Design Engineer,5.7,2025-03-04,Accepted
+OF0386,ST0780,CMP046,IT Services,Software Engineer Trainee,3.9,2025-03-05,Accepted
+OF0387,ST0781,CMP036,IT Services,Software Engineer Trainee,3.7,2025-03-05,Accepted
+OF0388,ST0497,CMP029,BFSI,Business Analyst,4.5,2025-03-08,Accepted
+OF0389,ST0674,CMP036,IT Services,Associate Consultant,3.7,2025-03-10,Accepted
+OF0390,ST0501,CMP015,IT Services,Support Engineer,4.1,2025-03-12,Accepted
+OF0391,ST0764,CMP031,IT Services,Associate Consultant,4.8,2025-03-12,Accepted
+OF0392,ST0698,CMP056,Core Engineering,Graduate Engineer Trainee,3.1,2025-03-14,Accepted
+OF0393,ST0735,CMP061,IT Services,Associate Consultant,3.1,2025-03-14,Accepted
+OF0394,ST0767,CMP056,Core Engineering,Graduate Engineer Trainee,4.1,2025-03-18,Accepted
+OF0395,ST0718,CMP065,IT Services,Support Engineer,4.6,2025-03-24,Accepted
+OF0396,ST0555,CMP036,IT Services,Support Engineer,4.6,2025-03-28,Accepted
+OF0397,ST0601,CMP006,Consulting,Business Analyst,6.9,2025-03-28,Declined
+OF0398,ST0623,CMP022,Product,Software Engineer,6,2025-03-28,Accepted
+OF0399,ST0693,CMP042,Product,Data Analyst,8.3,2025-03-28,Declined
+OF0400,ST0752,CMP028,Analytics,Data Analyst,6.2,2025-03-28,Declined
+OF0401,ST0712,CMP052,Consulting,Business Analyst,6.4,2025-03-29,Accepted
+OF0402,ST0747,CMP019,IT Services,Software Engineer Trainee,4.6,2025-03-29,Accepted
+OF0403,ST0525,CMP049,Product,Software Engineer,9,2025-03-30,Accepted
+OF0404,ST0749,CMP062,BFSI,Business Analyst,6.7,2025-03-30,Accepted
+OF0405,ST0413,CMP001,Core Engineering,Design Engineer,4.6,2025-04-01,Declined
+OF0406,ST0611,CMP024,IT Services,Associate Consultant,2.8,2025-04-03,Accepted
+OF0407,ST0682,CMP056,Core Engineering,Site Engineer,3.5,2025-04-05,Accepted
+OF0408,ST0508,CMP019,IT Services,Support Engineer,4,2025-04-08,Accepted
+OF0409,ST0533,CMP054,Analytics,Data Analyst,4.6,2025-04-08,Accepted
+OF0410,ST0712,CMP003,Analytics,Business Analyst,7.3,2025-04-10,Declined
+OF0411,ST0536,CMP029,BFSI,Operations Analyst,2.9,2025-04-11,Accepted
+OF0412,ST0453,CMP038,EdTech,Sales Trainee,4.8,2025-04-12,Declined
+OF0413,ST0670,CMP019,IT Services,Software Engineer Trainee,4.3,2025-04-12,Declined
+OF0414,ST0678,CMP007,BFSI,Business Analyst,2.4,2025-04-14,Accepted
+OF0415,ST0706,CMP032,Core Engineering,Site Engineer,5.7,2025-04-16,Accepted
+OF0416,ST0716,CMP044,IT Services,Support Engineer,4.8,2025-04-17,Accepted
+OF0417,ST0461,CMP044,IT Services,Support Engineer,3.4,2025-04-20,Accepted
+OF0418,ST0519,CMP012,BFSI,Business Analyst,4.6,2025-04-20,Declined
+OF0419,ST0502,CMP002,IT Services,Associate Consultant,4.1,2025-04-21,Accepted
+OF0420,ST0727,CMP046,IT Services,Software Engineer Trainee,3.6,2025-04-21,Accepted
+OF0421,ST0789,CMP031,IT Services,Software Engineer Trainee,4.8,2025-04-22,Declined
+OF0422,ST0706,CMP007,BFSI,Business Analyst,5.5,2025-04-23,Declined
+OF0423,ST0792,CMP002,IT Services,Associate Consultant,3.4,2025-04-24,Accepted
+OF0424,ST0540,CMP068,IT Services,Support Engineer,4.7,2025-04-25,Declined
+OF0425,ST0715,CMP017,IT Services,Support Engineer,3.1,2025-04-26,Accepted
+OF0426,ST0822,CMP061,IT Services,Associate Consultant,3.5,2025-08-02,Accepted
+OF0427,ST1199,CMP064,Product,Software Engineer,12.4,2025-08-03,Accepted
+OF0428,ST1101,CMP048,IT Services,Support Engineer,4.1,2025-08-04,Declined
+OF0429,ST0838,CMP012,BFSI,Business Analyst,6.8,2025-08-05,Declined
+OF0430,ST1049,CMP036,IT Services,Associate Consultant,3.5,2025-08-05,Accepted
+OF0431,ST0830,CMP015,IT Services,Software Engineer Trainee,4.1,2025-08-06,Pending
+OF0432,ST0886,CMP060,BFSI,Data Analyst,4.2,2025-08-06,Accepted
+OF0433,ST0962,CMP005,Analytics,Business Analyst,5.7,2025-08-06,Declined
+OF0434,ST0921,CMP048,IT Services,Associate Consultant,4.5,2025-08-13,Declined
+OF0435,ST1030,CMP001,Core Engineering,Graduate Engineer Trainee,4.8,2025-08-17,Accepted
+OF0436,ST0854,CMP026,IT Services,Support Engineer,4.6,2025-08-18,Accepted
+OF0437,ST0909,CMP065,IT Services,Support Engineer,3.9,2025-08-20,Accepted
+OF0438,ST0845,CMP051,Core Engineering,Site Engineer,6.8,2025-08-24,Declined
+OF0439,ST0905,CMP068,IT Services,Software Engineer Trainee,3.9,2025-08-27,Accepted
+OF0440,ST0910,CMP001,Core Engineering,Site Engineer,5.1,2025-08-27,Accepted
+OF0441,ST0972,CMP016,IT Services,Software Engineer Trainee,3.9,2025-08-29,Accepted
+OF0442,ST1107,CMP005,Analytics,Data Analyst,5.4,2025-08-31,Accepted
+OF0443,ST0935,CMP053,Core Engineering,Site Engineer,3.4,2025-09-01,Declined
+OF0444,ST1155,CMP029,BFSI,Data Analyst,3.8,2025-09-02,Declined
+OF0445,ST1055,CMP069,Consulting,Associate Consultant,5.2,2025-09-06,Pending
+OF0446,ST0845,CMP044,IT Services,Support Engineer,3.5,2025-09-07,Accepted
+OF0447,ST1140,CMP034,Core Engineering,Graduate Engineer Trainee,3.9,2025-09-07,Declined
+OF0448,ST0925,CMP001,Core Engineering,Site Engineer,3.1,2025-09-09,Declined
+OF0449,ST0989,CMP036,IT Services,Associate Consultant,3.6,2025-09-09,Accepted
+OF0450,ST1134,CMP003,Analytics,Data Analyst,6.7,2025-09-09,Pending
+OF0451,ST1178,CMP005,Analytics,Data Analyst,4.9,2025-09-09,Accepted
+OF0452,ST1127,CMP039,EdTech,Academic Counsellor,4.6,2025-09-11,Pending
+OF0453,ST0970,CMP023,IT Services,Software Engineer Trainee,3.5,2025-09-12,Accepted
+OF0454,ST0874,CMP059,Analytics,Business Analyst,4.9,2025-09-13,Pending
+OF0455,ST1066,CMP022,Product,Data Analyst,13.2,2025-09-13,Pending
+OF0456,ST0899,CMP016,IT Services,Associate Consultant,4.9,2025-09-17,Accepted
+OF0457,ST1047,CMP023,IT Services,Support Engineer,3.5,2025-09-18,Accepted
+OF0458,ST1090,CMP033,IT Services,Software Engineer Trainee,4,2025-09-19,Accepted
+OF0459,ST0881,CMP013,IT Services,Support Engineer,3.2,2025-09-24,Declined
+OF0460,ST0912,CMP046,IT Services,Support Engineer,4,2025-09-28,Declined
+OF0461,ST1155,CMP063,BFSI,Data Analyst,5.8,2025-09-28,Accepted
+OF0462,ST0921,CMP068,IT Services,Software Engineer Trainee,4.3,2025-09-29,Declined
+OF0463,ST1104,CMP002,IT Services,Software Engineer Trainee,3.4,2025-09-29,Accepted
+OF0464,ST0935,CMP062,BFSI,Business Analyst,6.7,2025-10-02,Accepted
+OF0465,ST0946,CMP035,Analytics,Business Analyst,4.7,2025-10-02,Accepted
+OF0466,ST0913,CMP060,BFSI,Operations Analyst,5.1,2025-10-04,Accepted
+OF0467,ST0925,CMP031,IT Services,Associate Consultant,3.9,2025-10-06,Accepted
+OF0468,ST1121,CMP002,IT Services,Support Engineer,5.2,2025-10-07,Accepted
+OF0469,ST1139,CMP031,IT Services,Support Engineer,4.1,2025-10-10,Declined
+OF0470,ST0821,CMP044,IT Services,Software Engineer Trainee,4.2,2025-10-12,Declined
+OF0471,ST0860,CMP046,IT Services,Support Engineer,4.2,2025-10-14,Accepted
+OF0472,ST0994,CMP062,BFSI,Data Analyst,3.3,2025-10-15,Accepted
+OF0473,ST1189,CMP065,IT Services,Associate Consultant,4.7,2025-10-18,Declined
+OF0474,ST0951,CMP043,EdTech,Sales Trainee,5,2025-10-20,Accepted
+OF0475,ST1124,CMP006,Consulting,Associate Consultant,4.9,2025-10-22,Declined
+OF0476,ST1054,CMP012,BFSI,Data Analyst,6.9,2025-10-24,Accepted
+OF0477,ST0815,CMP036,IT Services,Support Engineer,3.8,2025-10-25,Accepted
+OF0478,ST1000,CMP025,Analytics,Business Analyst,5.6,2025-10-26,Declined
+OF0479,ST1015,CMP034,Core Engineering,Graduate Engineer Trainee,3.5,2025-10-26,Accepted
+OF0480,ST1074,CMP024,IT Services,Software Engineer Trainee,4.4,2025-10-27,Declined
+OF0481,ST1166,CMP015,IT Services,Associate Consultant,4.7,2025-10-29,Accepted
+OF0482,ST1008,CMP052,Consulting,Associate Consultant,6.9,2025-11-01,Pending
+OF0483,ST0966,CMP013,IT Services,Associate Consultant,4,2025-11-03,Accepted
+OF0484,ST1195,CMP044,IT Services,Associate Consultant,4.8,2025-11-04,Pending
+OF0485,ST1083,CMP019,IT Services,Associate Consultant,3.7,2025-11-05,Accepted
+OF0486,ST0988,CMP048,IT Services,Associate Consultant,4.3,2025-11-08,Accepted
+OF0487,ST0992,CMP015,IT Services,Associate Consultant,4.1,2025-11-08,Accepted
+OF0488,ST0929,CMP066,BFSI,Operations Analyst,5.5,2025-11-13,Pending
+OF0489,ST0968,CMP017,IT Services,Associate Consultant,4.8,2025-11-14,Accepted
+OF0490,ST1051,CMP061,IT Services,Support Engineer,4.8,2025-11-14,Accepted
+OF0491,ST1034,CMP044,IT Services,Support Engineer,4.8,2025-11-17,Accepted
+OF0492,ST0855,CMP042,Product,Software Engineer,11.2,2025-11-20,Pending
+OF0493,ST0881,CMP024,IT Services,Software Engineer Trainee,3.2,2025-11-21,Pending
+OF0494,ST1183,CMP037,IT Services,Support Engineer,3.9,2025-11-23,Pending
+OF0495,ST0835,CMP024,IT Services,Software Engineer Trainee,4,2025-11-24,Pending
+OF0496,ST0819,CMP033,IT Services,Support Engineer,4.2,2025-12-01,Pending
+OF0497,ST0977,CMP009,Core Engineering,Design Engineer,6.4,2025-12-03,Accepted
+OF0498,ST1114,CMP027,IT Services,Software Engineer Trainee,4.5,2025-12-05,Accepted
+OF0499,ST0976,CMP067,Product,Data Analyst,10,2025-12-06,Accepted
+OF0500,ST0889,CMP001,Core Engineering,Graduate Engineer Trainee,4.1,2025-12-07,Accepted
+OF0501,ST1088,CMP038,EdTech,Sales Trainee,4.9,2025-12-07,Pending
+OF0502,ST0824,CMP015,IT Services,Software Engineer Trainee,4.6,2025-12-09,Accepted
+OF0503,ST1139,CMP068,IT Services,Support Engineer,3.5,2025-12-09,Declined
+OF0504,ST1189,CMP033,IT Services,Support Engineer,4.8,2025-12-12,Accepted
+OF0505,ST0920,CMP020,Core Engineering,Graduate Engineer Trainee,4.8,2025-12-13,Accepted
+OF0506,ST0923,CMP032,Core Engineering,Graduate Engineer Trainee,3.4,2025-12-19,Accepted
+OF0507,ST1048,CMP001,Core Engineering,Site Engineer,3.6,2025-12-19,Pending
+OF0508,ST1094,CMP062,BFSI,Operations Analyst,4.5,2025-12-19,Declined
+OF0509,ST1173,CMP007,BFSI,Operations Analyst,5.7,2025-12-21,Accepted
+OF0510,ST1187,CMP019,IT Services,Support Engineer,3.1,2025-12-21,Accepted
+OF0511,ST0894,CMP011,Core Engineering,Site Engineer,4.6,2025-12-23,Accepted
+OF0512,ST1103,CMP030,IT Services,Associate Consultant,4.4,2025-12-23,Accepted
+OF0513,ST1141,CMP028,Analytics,Business Analyst,5.4,2025-12-23,Accepted
+OF0514,ST0820,CMP048,IT Services,Associate Consultant,3.7,2025-12-26,Accepted
+OF0515,ST1104,CMP067,Product,Data Analyst,15.4,2025-12-26,Declined
+OF0516,ST0944,CMP036,IT Services,Associate Consultant,4.7,2025-12-27,Accepted
+OF0517,ST0826,CMP035,Analytics,Data Analyst,4.9,2026-01-01,Accepted
+OF0518,ST1109,CMP068,IT Services,Software Engineer Trainee,4.1,2026-01-01,Declined
+OF0519,ST0961,CMP013,IT Services,Associate Consultant,3.8,2026-01-02,Pending
+OF0520,ST0992,CMP030,IT Services,Support Engineer,4.4,2026-01-02,Declined
+OF0521,ST0879,CMP011,Core Engineering,Design Engineer,5.8,2026-01-06,Accepted
+OF0522,ST1162,CMP047,BFSI,Business Analyst,3.7,2026-01-06,Accepted
+OF0523,ST0847,CMP053,Core Engineering,Graduate Engineer Trainee,4.3,2026-01-07,Declined
+OF0524,ST1124,CMP002,IT Services,Associate Consultant,4.8,2026-01-08,Pending
+OF0525,ST1164,CMP033,IT Services,Software Engineer Trainee,4.8,2026-01-12,Pending
+OF0526,ST0956,CMP027,IT Services,Support Engineer,3.1,2026-01-13,Accepted
+OF0527,ST0824,CMP013,IT Services,Associate Consultant,4.5,2026-01-14,Declined
+OF0528,ST1116,CMP038,EdTech,Academic Counsellor,5.4,2026-01-15,Accepted
+OF0529,ST1074,CMP066,BFSI,Business Analyst,7.8,2026-01-18,Declined
+OF0530,ST0802,CMP061,IT Services,Software Engineer Trainee,3,2026-01-19,Pending
+OF0531,ST0804,CMP028,Analytics,Data Analyst,5.9,2026-01-19,Declined
+OF0532,ST1027,CMP048,IT Services,Software Engineer Trainee,4.2,2026-01-22,Accepted
+OF0533,ST0915,CMP024,IT Services,Associate Consultant,3.2,2026-01-24,Declined
+OF0534,ST1076,CMP024,IT Services,Support Engineer,4.8,2026-01-24,Accepted
+OF0535,ST1166,CMP017,IT Services,Associate Consultant,3.2,2026-01-25,Declined
+OF0536,ST1141,CMP038,EdTech,Sales Trainee,4.3,2026-01-26,Declined
+OF0537,ST0975,CMP046,IT Services,Software Engineer Trainee,2.9,2026-01-31,Accepted
+OF0538,ST1035,CMP023,IT Services,Software Engineer Trainee,3,2026-02-02,Pending
+OF0539,ST1094,CMP048,IT Services,Software Engineer Trainee,4,2026-02-04,Pending
+OF0540,ST1112,CMP062,BFSI,Data Analyst,6.6,2026-02-04,Declined
+OF0541,ST0990,CMP023,IT Services,Software Engineer Trainee,3.6,2026-02-10,Accepted
+OF0542,ST1185,CMP028,Analytics,Data Analyst,6.5,2026-02-14,Accepted
+OF0543,ST0863,CMP022,Product,Data Analyst,11.1,2026-02-16,Accepted
+OF0544,ST0864,CMP030,IT Services,Software Engineer Trainee,3.8,2026-02-16,Declined
+OF0545,ST1157,CMP046,IT Services,Associate Consultant,4.1,2026-02-16,Accepted
+OF0546,ST1072,CMP061,IT Services,Software Engineer Trainee,4.1,2026-02-22,Accepted
+OF0547,ST1076,CMP002,IT Services,Associate Consultant,3.2,2026-02-23,Declined
+OF0548,ST0859,CMP019,IT Services,Software Engineer Trainee,4,2026-02-27,Pending
+OF0549,ST0945,CMP024,IT Services,Associate Consultant,3.6,2026-02-27,Pending
+OF0550,ST0850,CMP009,Core Engineering,Site Engineer,3.8,2026-02-28,Accepted
+OF0551,ST1121,CMP061,IT Services,Software Engineer Trainee,4.5,2026-02-28,Declined
+OF0552,ST0958,CMP050,Core Engineering,Graduate Engineer Trainee,3.5,2026-03-01,Accepted
+OF0553,ST1140,CMP019,IT Services,Software Engineer Trainee,5.2,2026-03-01,Accepted
+OF0554,ST0964,CMP052,Consulting,Associate Consultant,4.4,2026-03-02,Declined
+OF0555,ST1169,CMP045,Analytics,Business Analyst,6.3,2026-03-02,Pending
+OF0556,ST0891,CMP044,IT Services,Software Engineer Trainee,4.2,2026-03-03,Pending
+OF0557,ST1088,CMP049,Product,Software Engineer,7.8,2026-03-03,Declined
+OF0558,ST0993,CMP031,IT Services,Support Engineer,3.2,2026-03-04,Accepted
+OF0559,ST1101,CMP048,IT Services,Associate Consultant,3.5,2026-03-05,Accepted
+OF0560,ST0918,CMP068,IT Services,Associate Consultant,4.1,2026-03-07,Accepted
+OF0561,ST1071,CMP068,IT Services,Support Engineer,3.3,2026-03-07,Accepted
+OF0562,ST0942,CMP036,IT Services,Software Engineer Trainee,4.1,2026-03-10,Accepted
+OF0563,ST0871,CMP065,IT Services,Associate Consultant,3.7,2026-03-12,Accepted
+OF0564,ST0963,CMP017,IT Services,Support Engineer,3.2,2026-03-14,Accepted
+OF0565,ST1093,CMP003,Analytics,Business Analyst,6.1,2026-03-16,Pending
+OF0566,ST1199,CMP067,Product,Software Engineer,9.6,2026-03-19,Declined
+OF0567,ST1116,CMP025,Analytics,Data Analyst,7.2,2026-03-21,Declined
+OF0568,ST1157,CMP008,EdTech,Sales Trainee,4.4,2026-03-22,Declined
+OF0569,ST0938,CMP050,Core Engineering,Site Engineer,3.1,2026-03-23,Accepted
+OF0570,ST0887,CMP023,IT Services,Software Engineer Trainee,3.6,2026-03-25,Declined
+OF0571,ST0899,CMP023,IT Services,Support Engineer,4.2,2026-03-25,Declined
+OF0572,ST0964,CMP043,EdTech,Academic Counsellor,4.9,2026-03-25,Accepted
+OF0573,ST1108,CMP042,Product,Data Analyst,11.1,2026-03-25,Accepted
+OF0574,ST0928,CMP007,BFSI,Business Analyst,5,2026-03-26,Accepted
+OF0575,ST0982,CMP052,Consulting,Business Analyst,5.2,2026-03-27,Pending
+OF0576,ST1118,CMP033,IT Services,Support Engineer,3.1,2026-03-27,Pending
+OF0577,ST1040,CMP012,BFSI,Business Analyst,5.1,2026-03-28,Declined
+OF0578,ST0816,CMP063,BFSI,Operations Analyst,6.4,2026-03-29,Pending
+OF0579,ST1154,CMP048,IT Services,Software Engineer Trainee,4.2,2026-03-30,Pending
+OF0580,ST1126,CMP069,Consulting,Business Analyst,5.7,2026-03-31,Accepted
+OF0581,ST0867,CMP005,Analytics,Data Analyst,5.3,2026-04-01,Accepted
+OF0582,ST0915,CMP053,Core Engineering,Design Engineer,4.7,2026-04-02,Accepted
+OF0583,ST0951,CMP028,Analytics,Data Analyst,6.8,2026-04-02,Declined
+OF0584,ST1089,CMP038,EdTech,Academic Counsellor,4,2026-04-02,Pending
+OF0585,ST1145,CMP018,Product,Data Analyst,14.8,2026-04-02,Accepted
+OF0586,ST0869,CMP009,Core Engineering,Graduate Engineer Trainee,5.9,2026-04-03,Pending
+OF0587,ST1178,CMP002,IT Services,Associate Consultant,5.1,2026-04-05,Declined
+OF0588,ST1066,CMP043,EdTech,Academic Counsellor,2.9,2026-04-06,Declined
+OF0589,ST1165,CMP068,IT Services,Software Engineer Trainee,4.7,2026-04-07,Pending
+OF0590,ST0862,CMP014,Consulting,Associate Consultant,7.9,2026-04-10,Accepted
+OF0591,ST1081,CMP010,BFSI,Data Analyst,4,2026-04-14,Pending
+OF0592,ST0914,CMP013,IT Services,Associate Consultant,3.6,2026-04-15,Accepted
+OF0593,ST0814,CMP004,Core Engineering,Graduate Engineer Trainee,5.2,2026-04-17,Accepted
+OF0594,ST1170,CMP002,IT Services,Software Engineer Trainee,3.6,2026-04-17,Accepted
+OF0595,ST1196,CMP036,IT Services,Support Engineer,4,2026-04-17,Accepted
+OF0596,ST0860,CMP046,IT Services,Associate Consultant,3.5,2026-04-19,Declined
+OF0597,ST0971,CMP032,Core Engineering,Site Engineer,4,2026-04-20,Accepted
+OF0598,ST0916,CMP059,Analytics,Business Analyst,6.5,2026-04-21,Accepted
+OF0599,ST1112,CMP057,BFSI,Operations Analyst,4.7,2026-04-22,Pending
+OF0600,ST1040,CMP002,IT Services,Associate Consultant,4,2026-04-23,Declined
+OF0601,ST1177,CMP039,EdTech,Academic Counsellor,5.6,2026-04-23,Accepted
+OF0602,ST0887,CMP042,Product,Data Analyst,10.8,2026-04-24,Accepted
+OF0603,ST1001,CMP025,Analytics,Business Analyst,6,2026-04-26,Pending
+OF0604,ST0865,CMP024,IT Services,Support Engineer,4.3,2026-04-27,Accepted
